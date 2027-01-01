@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "true-when-sent"
+version = "1.0.0"
+description = "Does a true sum in a Hebrew or Persian message still read true on the reader's screen?"
+readme = "README.md"
+license = "MIT AND Unicode-3.0"
+license-files = ["LICENSE", "tests/unicode/UNICODE-LICENSE.txt"]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+true-when-sent = "true_when_sent.__main__:main"
+
+[tool.setuptools]
+packages = ["true_when_sent"]
+
+[tool.setuptools.package-data]
+true_when_sent = ["page.html", "unicode_tables.json"]
+
+[tool.ruff]
+line-length = 180
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E741"]
