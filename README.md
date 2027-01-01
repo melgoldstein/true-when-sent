@@ -113,7 +113,7 @@ The effect is old: a [Microsoft patent](https://patents.google.com/patent/US6944
 | every number of the real chats from the saved sums | `python real-chats/count.py` |
 | the real chats from the start (downloads 86 files, needs `pyarrow`) | `python real-chats/fetch.py FOLDER`, then `python real-chats/count.py FOLDER` |
 
-Tested on Windows with Python 3.10 to 3.14. Linux: not tested yet.
+Tested with Python 3.10 to 3.14 on Windows, and by GitHub on Windows and Linux.
 
 **The records:** [`experiment/runs`](experiment/runs) holds the task, all messages and all tool calls of the runs that count, [`experiment/not-counted`](experiment/not-counted) those of the others. User names, addresses and folder paths were replaced by `<folder>` or `<outside>`. For the real chats, only the sums and the hash of each chat are saved, no chat text.
 
