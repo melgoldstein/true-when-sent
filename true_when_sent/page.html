@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>true when sent</title>
+<style>
+  :root { --ink: #20242c; --soft: #5b6270; --paper: #f3f0e9; --card: #fffdf8; --line: #ddd6c8; --good: #177048; --bad: #d1372c; --mark: #5f35b5; --odd: #e39b2d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 26px 20px 60px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -.02em; }
+  h2 { font-size: 21px; margin: 44px 0 6px; }
+  p { margin: 6px 0; max-width: 80ch; }
+  .soft { color: var(--soft); } .good { color: var(--good); } .bad { color: var(--bad); }
+  button, select, input { font: inherit; color: inherit; border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 6px 12px; }
+  select { max-width: 100%; } button { cursor: pointer; } button:hover { border-color: var(--ink); }
+  button[aria-pressed=true] { background: var(--good); color: #fff; border-color: var(--good); }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0; }
+  #stage { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px 22px; overflow: hidden; }
+  #threads { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  #threads path { fill: none; stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .9s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  #verdicts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+  #verdicts > div { border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; }
+  #verdicts bdo { font: 600 24px/1.4 ui-monospace, Consolas, Menlo, monospace; overflow-wrap: anywhere; }
+  .label { font-size: 13px; color: var(--soft); }
+  #sent { position: relative; display: flex; gap: 6px; direction: ltr; width: max-content; font: 20px/1.35 ui-monospace, Consolas, Menlo, monospace; margin-top: 6px; }
+  #sent span { padding: 1px 7px; border-radius: 6px; background: #ece7db; white-space: pre; }
+  #sent .sum { background: #cdebdb; color: #10573a; } #sent .sign { background: #e8defb; color: var(--mark); font-size: 13px; padding-top: 6px; }
+  #gap { height: 110px; }
+  #line, #bubble { background: #dff3e6; border-radius: 14px; padding: 10px 18px; }
+  #line { white-space: pre; overflow: hidden; margin-bottom: 6px; }
+  #bubble { max-height: 300px; overflow-y: auto; }
+  .text { font: 20px/1.65 "Segoe UI", Arial, "Noto Sans Hebrew", "Noto Naskh Arabic", sans-serif; white-space: pre-wrap; } .text > div { min-height: 1.65em; }
+  ::highlight(sums) { background-color: #ffcdc6; } ::highlight(right) { background-color: #a9dfc1; }
+  #wall { display: grid; grid-template-columns: 88px repeat(3, 1fr); gap: 14px 22px; align-items: center; margin-top: 14px; }
+  .field { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; }
+  .field button { padding: 0; aspect-ratio: 1; border: 0; border-radius: 3px; background: #d9d3c5; }
+  .field .t { background: #7cc4a0; } .field .f { background: var(--bad); } .field .u { background: var(--odd); }
+  .field button:hover, .field .now { outline: 2px solid var(--ink); }
+  .phone { display: none; } .head { font-weight: 600; text-align: center; } .count { text-align: center; font-size: 14px; color: var(--soft); }
+  #witness { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin-top: 12px; }
+  #witness strong { font-size: 24px; } progress { width: 100%; height: 8px; accent-color: var(--good); }
+  #own { width: 100%; font-size: 20px; padding: 10px 14px; margin-top: 8px; }
+  #three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 12px; }
+  #three > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; overflow: hidden; }
+  #clip { position: absolute; left: 0; top: 0; width: 0; height: 0; overflow: hidden; } #room { visibility: hidden; white-space: pre; width: 6000px; font: 16px/1.4 "Segoe UI", Arial, sans-serif; }
+  @media (max-width: 760px) {
+    #verdicts, #three, #wall { grid-template-columns: 1fr; } #wall .head { display: none; } .phone { display: inline; }
+    #wall .side { font-weight: 600; } #sent { font-size: 14px; gap: 3px; } #sent span { padding: 1px 4px; }
+  }
+  @media (prefers-reduced-motion: reduce) { #threads path { animation: none; stroke-dashoffset: 0; } }
+</style>
+<main>
+  <h1>The AI sent a true sum.<br>The reader's screen shows a false one.</h1>
+  <p>Hebrew and Persian run from right to left, numbers from left to right. Every screen sorts this out by a rule of
+    Unicode, and that rule can turn a sum round. The text in your log stays correct, so no test notices it.</p>
+
+  <div class="bar">
+    <button id="back" aria-label="previous false sum">&larr;</button><button id="next">next false sum &rarr;</button>
+    <button id="fix" aria-pressed="false">repair it</button>
+    <select id="kind" aria-label="kind of screen">
+      <option value="chat">chat: one direction for the whole message</option>
+      <option value="line">line: every line takes the direction of its own first letter</option>
+      <option value="ltr">ltr: everything from left to right</option>
+    </select>
+    <span id="who" class="soft" aria-live="polite">If this line stays, your browser is too old for this page.</span>
+  </div>
+  <div id="stage">
+    <svg id="threads" aria-hidden="true"></svg>
+    <div id="verdicts"></div>
+    <div class="label">Sent: the line in the order in which your log and your tests see it</div>
+    <div id="sent"></div>
+    <div id="gap"></div>
+    <div id="line" class="text"></div>
+    <div class="label">Shown: the same line, painted by your own browser</div>
+  </div>
+  <p id="why" class="soft" aria-live="polite"></p>
+  <details open><summary class="soft">The whole message on this screen</summary><div id="bubble"><div id="shown" class="text"></div></div></details>
+
+  <h2 id="wallhead"></h2>
+  <p class="soft">One square is one message, one row is one run. <b class="bad">Red</b>: at least one true sum with a minus
+    or a division reads false. <b class="good">Green</b>: all of them read true. Orange: such a sum cannot be read any more. Grey: the message has no such sum.
+    Click a square to see its message above (or use the arrow keys and Enter).</p>
+  <div id="wall"></div>
+
+  <h2>Your browser is the witness</h2>
+  <div id="witness">
+    <strong id="agree">&hellip;</strong> lines stand in your browser exactly as the program had predicted.<br>
+    <strong id="healed">&hellip;</strong> sums read as they were sent, after the repair.
+    <progress id="progress" value="0" max="1" aria-label="painted messages"></progress>
+    <div class="soft">All messages are painted on all three kinds of screens, and the place of every sign is measured.</div>
+    <div id="differ" class="bad"></div>
+  </div>
+
+  <h2>Try your own message</h2>
+  <p class="soft">Your browser paints it three times. Below each one stands the sum as it can be read there from left to right.</p>
+  <input id="own" dir="auto" aria-label="your own message">
+  <div id="three"></div>
+  <div id="clip" aria-hidden="true"><div id="room"></div></div>
+</main>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const data = JSON.parse(document.getElementById("data").textContent), $ = id => document.getElementById(id);
+const KINDS = { chat: "one direction for the message", line: "every line for itself", ltr: "everything left to right" };
+const UNSEEN = /[\p{Cf}\p{M}\s]/u, SIGN = /[\u200e\u200f\u2066-\u2069]/;
+const NAMES = { "\u200e": "LRM", "\u200f": "RLM", "\u2066": "LRI", "\u2067": "RLI", "\u2068": "FSI", "\u2069": "PDI" };
+let now = 0, fixed = false;
+
+function paint(box, text, kind) {           // the browser does the painting, we only say who chooses the direction
+  box.dir = kind == "chat" ? "auto" : "ltr";
+  box.replaceChildren(...text.split("\n").map(line => {
+    const row = el("div", "", line);
+    if (kind == "line") row.style.unicodeBidi = "plaintext";
+    return row;
+  }));
+  return [...box.children].map(row => row.firstChild);
+}
+const range = document.createRange();
+function place(node, at, size) {
+  range.setStart(node, at); range.setEnd(node, at + size);
+  const boxes = range.getClientRects();
+  return boxes[boxes.length - 1];
+}
+function readBack(node, from, to) {         // what stands on the screen, from left to right?
+  const found = [];
+  for (let i = from; i < to;) {
+    const c = String.fromCodePoint(node.data.codePointAt(i)), box = UNSEEN.test(c) ? null : place(node, i, c.length);
+    if (box) found.push([box.left + box.width / 2, c]);
+    i += c.length;
+  }
+  return found.sort((a, b) => a[0] - b[0]).map(f => f[1]).join("");
+}
+const spaced = text => text.replace(/[=+\u2212\u2013*\u00d7\u00f7]/g, " $& ").replace(/(\p{Nd})([-\/:])(?=\p{Nd})/gu, "$1 $2 ");
+const el = (tag, cls, text = "") => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e; };
+const asRead = (cls, text) => { const e = el("bdo", cls, text); e.dir = "ltr"; return e; };  // never let the browser turn it round once more
+
+function mark(rows, sums, kind) {           // colour the sums that arithmetic can judge
+  if (!window.Highlight) return;
+  for (const [name, wanted] of [["sums", false], ["right", true]])
+    CSS.highlights.set(name, new Highlight(...sums.filter(s => s.swap && s.true[kind] === wanted && rows[s.line]).map(s => { const r = new Range(); r.setStart(rows[s.line], s.at); r.setEnd(rows[s.line], s.at + s.size); return r; })));
+}
+
+function show(k) {
+  now = k;
+  const m = data.messages[k], kind = $("kind").value, text = fixed ? m.repaired : m.text, sums = fixed ? m.sums_repaired : m.sums;
+  const rows = paint($("shown"), text, kind);
+  $("who").textContent = `${m.model}, ${m.language}, ${m.wording == "plain" ? "plain task" : "task with a warning"}, run ${m.run}, message ${m.number}`;
+  let pick = m.sums.findIndex(s => s.swap && s.true[kind] === false);
+  if (pick < 0) pick = Math.max(0, m.sums.findIndex(s => s.swap));
+  const main = sums[pick], big = $("line");
+  $("shown").lang = big.lang = m.language == "Hebrew" ? "he" : "fa";
+  for (const id of ["sent", "threads", "verdicts", "line"]) $(id).replaceChildren();
+  $("stage").hidden = !main; mark(rows, sums, kind);
+  $("why").textContent = main ? "" : "This message has no sum that the program can check.";
+  if (!main) return;
+  big.dir = main.rtl[kind] ? "rtl" : "ltr"; big.textContent = rows[main.line].data;
+  for (let size = 30; size > 12; size--) { big.style.fontSize = size + "px"; if (big.scrollWidth <= big.clientWidth) break; }
+  const middle = boxes => (Math.min(...boxes.map(b => b.left)) + Math.max(...boxes.map(b => b.right))) / 2;
+  const node = big.firstChild, end = main.at + main.size, good = main.true[kind] === true, threads = [];
+  const parts = [...node.data.matchAll(/[\u200e\u200f\u2066-\u2069]|\p{Nd}(?:[.,\u066b\u066c]?\p{Nd})*|[^\s\u200e\u200f\u2066-\u2069\p{Nd}]+/gu)];
+  const inside = part => part.index >= main.at && part.index < end, first = parts.findIndex(inside), last = parts.findLastIndex(inside);
+  const tell = (cls, t) => { const span = el("span", cls, t); $("sent").append(span); return span; };
+  big.scrollLeft += middle([place(node, main.at, 1), place(node, end - 1, 1)]) - middle([big.getBoundingClientRect()]);
+  for (let around = 4; around >= 0; around--) {   // as many neighbours as there is room for
+    $("sent").replaceChildren(); threads.length = 0;
+    if (first > around) tell("", "\u2026");
+    for (const part of parts.slice(Math.max(0, first - around), last + 1 + around)) {
+      const sign = SIGN.test(part[0]), span = tell(sign ? "sign" : inside(part) ? "sum" : "", NAMES[part[0]] || part[0]);
+      if (inside(part) && !sign) threads.push([span, part.index, part[0].length]);
+    }
+    if (last + around + 1 < parts.length) tell("", "\u2026");
+    if ($("sent").offsetWidth <= big.offsetWidth) break;
+  }
+  const read = readBack(node, main.at, end), moved = read != main.sent.replace(/\s/g, "");
+  for (const [label, value, state] of [["sent", main.sent, true], ["on the reader's screen, from left to right", spaced(read), main.true[kind]]]) {
+    const card = el("div", ""), sum = asRead(state ? "good" : "bad", value + (state ? "  \u2713" : state === false ? "  \u2717" : "  ?"));
+    card.append(el("div", "label", label + (state ? ": true" : state === false ? ": false" : ": not a sum any more")), sum); $("verdicts").append(card);
+  }
+  const base = $("stage").getBoundingClientRect();
+  $("sent").style.left = 0;                 // put the sent sum straight above the painted one
+  const shift = middle(threads.map(t => place(node, t[1], t[2]))) - middle(threads.map(t => t[0].getBoundingClientRect())), row = $("sent").getBoundingClientRect();
+  $("sent").style.left = Math.max(0, Math.min(shift, base.right - 22 - row.right)) + "px";
+  threads.forEach(([span, at, size], n) => {
+    const a = span.getBoundingClientRect(), b = place(node, at, size), path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    const x1 = a.left + a.width / 2 - base.left, y1 = a.bottom - base.top + 2, x2 = b.left + b.width / 2 - base.left, y2 = b.top - base.top - 1, h = (y2 - y1) / 2;
+    path.setAttribute("d", `M${x1} ${y1} C${x1} ${y1 + h} ${x2} ${y2 - h} ${x2} ${y2}`); path.setAttribute("pathLength", 1);
+    path.style.stroke = good ? "var(--good)" : "var(--bad)"; path.style.animationDelay = n * 60 + "ms";
+    $("threads").append(path);
+  });
+  const added = [...text].length - [...m.text].length;
+  $("why").textContent = fixed ? `The repair added ${added} invisible signs to the whole message (violet in the row above). Every sum now reads as it was sent on all three kinds of screens, and no other word has moved.`
+    : good && moved ? "This sum is turned round too, but it is also true in the new order. Arithmetic cannot see such a swap, so the message is not red."
+    : good ? "Nothing is turned round here. Either the line runs from left to right like the sum, or invisible signs or Latin letters keep the sum together."
+    : big.dir == "rtl" ? "Why? The line runs from right to left. Every number keeps its own direction, but the signs and spaces between the numbers run with the line. So the numbers change places."
+    : "Why? The line runs from left to right, but the sum stands behind Hebrew or Persian words. Their part of the line runs from right to left, and the signs between the numbers run with it. So the numbers change places.";
+}
+
+function step(d) {                          // to the next message that reads false on this kind of screen
+  const kind = $("kind").value, n = data.messages.length;
+  for (let i = 1; i <= n; i++) { const k = (now + d * i + n * i) % n; if (data.messages[k].sums.some(s => s.swap && s.true[kind] === false)) return choose(k); }
+}
+const squares = [];
+function choose(k) { document.querySelector(".now")?.classList.remove("now"); squares[k].classList.add("now"); show(k); }
+
+function wall() {
+  const kind = $("kind").value, box = $("wall"), add = (cls, text) => { const e = el("div", cls, text); box.append(e); return e; };
+  box.replaceChildren(); add("side", ""); data.models.forEach(m => add("head", m));
+  let red = 0;
+  for (const wording of ["plain", "warned"]) {
+    add("side", wording == "plain" ? "plain task" : "with one sentence of warning");
+    for (const model of data.models) {
+      const field = el("div", "field"), cell = add("", ""); let bad = 0, n = 0;
+      data.messages.forEach((m, k) => {
+        if (m.model != model || m.wording != wording) return;
+        const truths = m.sums.filter(s => s.swap).map(s => s.true[kind]), b = el("button", truths.includes(false) ? "f" : truths.includes(null) ? "u" : truths.length ? "t" : "");
+        b.title = `run ${m.run}, message ${m.number}: ` + ({ f: "a sum reads false", u: "a sum cannot be read", t: "all sums read true" }[b.className] || "no such sum");
+        b.setAttribute("aria-label", b.title); b.tabIndex = n ? -1 : 0;
+        b.onclick = () => { choose(k); scrollTo({ top: 0, behavior: "smooth" }); };
+        n++; bad += b.className == "f"; squares[k] = b; field.append(b);
+      });
+      field.onkeydown = e => {
+        const all = [...field.children], to = all[all.indexOf(e.target) + ({ ArrowLeft: -1, ArrowRight: 1, ArrowUp: -10, ArrowDown: 10 }[e.key] || 0)];
+        if (to && to != e.target) { e.preventDefault(); e.target.tabIndex = -1; to.tabIndex = 0; to.focus(); }
+      };
+      const count = el("div", "count"); count.append(el("span", "phone", model + ": "), `${bad} of ${n} messages show a false sum`);
+      cell.append(field, count); red += bad;
+    }
+  }
+  $("wallhead").textContent = `${red} of ${data.messages.length} messages show a false sum on this kind of screen`;
+}
+
+async function witness() {                  // paint everything and compare with the program
+  const jobs = data.messages.flatMap(m => Object.keys(KINDS).map(kind => [m, kind])), differ = [], n = { lines: 0, same: 0, sums: 0, healed: 0 };
+  const tell = done => { $("progress").value = done; $("agree").textContent = `${n.same.toLocaleString("en")} of ${n.lines.toLocaleString("en")}`; $("healed").textContent = `${n.healed.toLocaleString("en")} of ${n.sums.toLocaleString("en")}`; };
+  $("progress").max = jobs.length;
+  for (let j = 0; j < jobs.length; j++) {
+    const [m, kind] = jobs[j];
+    paint($("room"), m.text, kind).forEach((node, i) => {
+      const read = node ? readBack(node, 0, node.length) : "", wanted = m.painted[kind][i];
+      if (!read && !wanted) return;         // an empty line
+      n.lines++;
+      if (read === wanted) n.same++; else differ.push({ run: m.run, message: m.number, kind, line: node?.data, read, wanted });
+    });
+    const lines = paint($("room"), m.repaired, kind);
+    for (const s of m.sums_repaired) {
+      const read = readBack(lines[s.line], s.at, s.at + s.size), wanted = s.sent.replace(/\s/g, ""); n.sums++;
+      if (read === wanted) n.healed++; else differ.push({ run: m.run, message: m.number, kind: kind + ", repaired", line: s.sent, read, wanted });
+    }
+    if (j % 10 == 9) { tell(j); await new Promise(r => setTimeout(r)); }
+  }
+  tell(jobs.length); $("room").replaceChildren();
+  $("differ").textContent = differ.length ? "Your browser differs from the program here: " + differ.slice(0, 5).map(d => `run ${d.run}, message ${d.message}: ${d.line}`).join(" | ") : "";
+  window.result = { browser: navigator.userAgent, ...n, differ };
+}
+
+function own() {
+  $("three").replaceChildren(...Object.entries(KINDS).map(([kind, name]) => {
+    const card = el("div", ""), text = el("div", "text"); card.append(el("div", "label", name), text); card.dataset.kind = kind; return card;
+  }));
+  for (const card of $("three").children) {
+    paint(card.lastChild, $("own").value, card.dataset.kind);
+    const [node] = paint($("room"), $("own").value, card.dataset.kind), read = el("div", "soft");  // a copy that does not wrap
+    const sum = node?.data.match(/(?:^|[^\p{L}\p{Nd}])([\u2212-]?[\p{Nd}(](?:[\p{Nd}\s.,()%+*\/\u00d7\u00f7\u2212\u2013-]|:(?=\p{Nd})| : )*=[\s(\u2212-]*\p{Nd}(?:[.,]?\p{Nd})*)/u);
+    const end = sum && sum.index + sum[0].length;
+    read.append(...sum ? ["from left to right: ", asRead("", spaced(readBack(node, end - sum[1].length, end)))] : ["no sum found"]);
+    card.append(read);
+  }
+}
+
+$("next").onclick = () => step(1); $("back").onclick = () => step(-1); $("own").oninput = own;
+let width = innerWidth; onresize = () => { if (innerWidth != width) { width = innerWidth; show(now); } };  // a phone also changes the height while it scrolls
+$("fix").onclick = () => { fixed = !fixed; $("fix").setAttribute("aria-pressed", fixed); $("fix").textContent = fixed ? "repaired \u2713" : "repair it"; show(now); };
+$("kind").onchange = () => { wall(); choose(now); };
+$("own").value = "\u05e0\u05e9\u05d0\u05e8\u05d5 16 - 3 = 13 \u05ea\u05e4\u05d5\u05d7\u05d9\u05dd";
+wall(); choose(data.first); own(); document.fonts.ready.then(() => setTimeout(witness, 600));
+</script>
+</html>
