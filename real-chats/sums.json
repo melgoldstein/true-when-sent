@@ -1,0 +1,5692 @@
+{
+ "chats": {
+  "Persian": 22880,
+  "Hebrew": 1364
+ },
+ "answers": {
+  "Persian": 65096,
+  "Hebrew": 3954
+ },
+ "sums": [
+  {
+   "hash": "7624c7c2d530cd1bb2b2687bece14fb3",
+   "turn": 1,
+   "model": "gpt-4-0314",
+   "language": "Persian",
+   "sent": "۶۰ ÷ ۱۲ = ۵",
+   "chat": "۵ = ۱۲ ÷ ۶۰",
+   "line": "۶۰ ÷ ۱۲ = ۵",
+   "ltr": "۶۰ ÷ ۱۲ = ۵"
+  },
+  {
+   "hash": "881e4af631c64f6282bfab9e12912152",
+   "turn": 1,
+   "model": "gpt-4-0314",
+   "language": "Persian",
+   "sent": "0.50 x 0.70=0.35",
+   "chat": "x 0.70=0.35 0.50",
+   "line": "0.50 x 0.70=0.35",
+   "ltr": "0.50 x 0.70=0.35"
+  },
+  {
+   "hash": "881e4af631c64f6282bfab9e12912152",
+   "turn": 1,
+   "model": "gpt-4-0314",
+   "language": "Persian",
+   "sent": "0.40 x 0.50=0.20",
+   "chat": "x 0.50=0.20 0.40",
+   "line": "0.40 x 0.50=0.20",
+   "ltr": "0.40 x 0.50=0.20"
+  },
+  {
+   "hash": "410f635575d8ad52f28b77c4b07ead0b",
+   "turn": 1,
+   "model": "gpt-4-0314",
+   "language": "Persian",
+   "sent": "9000 - 7500 = 1500",
+   "chat": "1500 = 7500 - 9000",
+   "line": "9000 - 7500 = 1500",
+   "ltr": "9000 - 7500 = 1500"
+  },
+  {
+   "hash": "410f635575d8ad52f28b77c4b07ead0b",
+   "turn": 3,
+   "model": "gpt-4-0314",
+   "language": "Persian",
+   "sent": "(50/100) * 70 = 35",
+   "chat": "35 = 70 * (50/100)",
+   "line": "35 = 70 * (50/100)",
+   "ltr": "35 = 70 * (50/100)"
+  },
+  {
+   "hash": "410f635575d8ad52f28b77c4b07ead0b",
+   "turn": 3,
+   "model": "gpt-4-0314",
+   "language": "Persian",
+   "sent": "(40/100) * 30 = 12",
+   "chat": "12 = 30 * (40/100)",
+   "line": "12 = 30 * (40/100)",
+   "ltr": "12 = 30 * (40/100)"
+  },
+  {
+   "hash": "c3d09d732c439e9ff9eba1800a24a18f",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0301",
+   "language": "Persian",
+   "sent": "15 × 1000 / 250 = 60",
+   "chat": "60 = 250 / 1000 × 15",
+   "line": "60 = 250 / 1000 × 15",
+   "ltr": "60 = 250 / 1000 × 15"
+  },
+  {
+   "hash": "c3d09d732c439e9ff9eba1800a24a18f",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0301",
+   "language": "Persian",
+   "sent": "25 × 60 = 1500",
+   "chat": "1500 = 60 × 25",
+   "line": "1500 = 60 × 25",
+   "ltr": "1500 = 60 × 25"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "1 + 1 + 0 = 2",
+   "chat": "1 + 1 + 0 = 2",
+   "line": "1 + 1 + 0 = 2",
+   "ltr": "1 + 1 + 0 = 2"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "1 + 1 + 1 = 3",
+   "chat": "1 + 1 + 1 = 3",
+   "line": "1 + 1 + 1 = 3",
+   "ltr": "1 + 1 + 1 = 3"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "2 + 1 + 1 = 4",
+   "chat": "2 + 1 + 1 = 4",
+   "line": "2 + 1 + 1 = 4",
+   "ltr": "2 + 1 + 1 = 4"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "3 + 2 + 1 = 6",
+   "chat": "3 + 2 + 1 = 6",
+   "line": "3 + 2 + 1 = 6",
+   "ltr": "3 + 2 + 1 = 6"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "4 + 3 + 2 = 9",
+   "chat": "4 + 3 + 2 = 9",
+   "line": "4 + 3 + 2 = 9",
+   "ltr": "4 + 3 + 2 = 9"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "6 + 4 + 3 = 13",
+   "chat": "6 + 4 + 3 = 13",
+   "line": "6 + 4 + 3 = 13",
+   "ltr": "6 + 4 + 3 = 13"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "9 + 6 + 4 = 19",
+   "chat": "9 + 6 + 4 = 19",
+   "line": "9 + 6 + 4 = 19",
+   "ltr": "9 + 6 + 4 = 19"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "13 + 9 + 6 = 28",
+   "chat": "13 + 9 + 6 = 28",
+   "line": "13 + 9 + 6 = 28",
+   "ltr": "13 + 9 + 6 = 28"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "19 + 13 + 9 = 41",
+   "chat": "19 + 13 + 9 = 41",
+   "line": "19 + 13 + 9 = 41",
+   "ltr": "19 + 13 + 9 = 41"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "28 + 19 + 13 = 60",
+   "chat": "28 + 19 + 13 = 60",
+   "line": "28 + 19 + 13 = 60",
+   "ltr": "28 + 19 + 13 = 60"
+  },
+  {
+   "hash": "63579afdcb258244404bbc3f549666c4",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "41 + 28 + 19 = 88",
+   "chat": "41 + 28 + 19 = 88",
+   "line": "41 + 28 + 19 = 88",
+   "ltr": "41 + 28 + 19 = 88"
+  },
+  {
+   "hash": "ee9b40c6902aa395b4bc628c8e7f5f2e",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "29400 = 1000 × 9.8 × 3",
+   "chat": "3 × 9.8 × 1000 = 29400",
+   "line": "29400 = 1000 × 9.8 × 3",
+   "ltr": "29400 = 1000 × 9.8 × 3"
+  },
+  {
+   "hash": "f0ff4578e1db35d80f8e4acef8194e0f",
+   "turn": 11,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۷۰ = ۲ × ۵ × ۷",
+   "chat": "۷ × ۵ × ۲ = ۷۰",
+   "line": "۷۰ = ۲ × ۵ × ۷",
+   "ltr": "۷۰ = ۲ × ۵ × ۷"
+  },
+  {
+   "hash": "d06ed18de4961b3c41d22459d2006e33",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۱ × ۱ = ۱",
+   "chat": "۱ = ۱ × ۱",
+   "line": "۱ × ۱ = ۱",
+   "ltr": "۱ × ۱ = ۱"
+  },
+  {
+   "hash": "d06ed18de4961b3c41d22459d2006e33",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۲ × ۲ = ۴",
+   "chat": "۴ = ۲ × ۲",
+   "line": "۲ × ۲ = ۴",
+   "ltr": "۲ × ۲ = ۴"
+  },
+  {
+   "hash": "d06ed18de4961b3c41d22459d2006e33",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۳ × ۳ = ۹",
+   "chat": "۹ = ۳ × ۳",
+   "line": "۳ × ۳ = ۹",
+   "ltr": "۳ × ۳ = ۹"
+  },
+  {
+   "hash": "d06ed18de4961b3c41d22459d2006e33",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۴ × ۴ = ۱۶",
+   "chat": "۱۶ = ۴ × ۴",
+   "line": "۴ × ۴ = ۱۶",
+   "ltr": "۴ × ۴ = ۱۶"
+  },
+  {
+   "hash": "d06ed18de4961b3c41d22459d2006e33",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۵ × ۵ = ۲۵",
+   "chat": "۲۵ = ۵ × ۵",
+   "line": "۵ × ۵ = ۲۵",
+   "ltr": "۵ × ۵ = ۲۵"
+  },
+  {
+   "hash": "dfcaba01a9d3cc609eb1b14e6ebca3f1",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "24 × 1 = 24",
+   "chat": "24 = 1 × 24",
+   "line": "24 × 1 = 24",
+   "ltr": "24 × 1 = 24"
+  },
+  {
+   "hash": "dfcaba01a9d3cc609eb1b14e6ebca3f1",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "24 × 2 = 48",
+   "chat": "48 = 2 × 24",
+   "line": "24 × 2 = 48",
+   "ltr": "24 × 2 = 48"
+  },
+  {
+   "hash": "dfcaba01a9d3cc609eb1b14e6ebca3f1",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "24 × 3 = 72",
+   "chat": "72 = 3 × 24",
+   "line": "24 × 3 = 72",
+   "ltr": "24 × 3 = 72"
+  },
+  {
+   "hash": "dfcaba01a9d3cc609eb1b14e6ebca3f1",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "24 × 4 = 96",
+   "chat": "96 = 4 × 24",
+   "line": "24 × 4 = 96",
+   "ltr": "24 × 4 = 96"
+  },
+  {
+   "hash": "dfcaba01a9d3cc609eb1b14e6ebca3f1",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "24 × 5 = 120",
+   "chat": "120 = 5 × 24",
+   "line": "24 × 5 = 120",
+   "ltr": "24 × 5 = 120"
+  },
+  {
+   "hash": "dfcaba01a9d3cc609eb1b14e6ebca3f1",
+   "turn": 15,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۳ × ۳ × ۳ = ۲۷",
+   "chat": "۲۷ = ۳ × ۳ × ۳",
+   "line": "۲۷ = ۳ × ۳ × ۳",
+   "ltr": "۲۷ = ۳ × ۳ × ۳"
+  },
+  {
+   "hash": "9fe1fddc9c9c5c11d44a0b197d17c3e9",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "686 ÷ 2 = 343",
+   "chat": "343 = 2 ÷ 686",
+   "line": "686 ÷ 2 = 343",
+   "ltr": "686 ÷ 2 = 343"
+  },
+  {
+   "hash": "9fe1fddc9c9c5c11d44a0b197d17c3e9",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "343 ÷ 7 = 49",
+   "chat": "49 = 7 ÷ 343",
+   "line": "343 ÷ 7 = 49",
+   "ltr": "343 ÷ 7 = 49"
+  },
+  {
+   "hash": "9fe1fddc9c9c5c11d44a0b197d17c3e9",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "49 ÷ 7 = 7",
+   "chat": "7 = 7 ÷ 49",
+   "line": "49 ÷ 7 = 7",
+   "ltr": "49 ÷ 7 = 7"
+  },
+  {
+   "hash": "9fe1fddc9c9c5c11d44a0b197d17c3e9",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "7 ÷ 7 = 1",
+   "chat": "1 = 7 ÷ 7",
+   "line": "7 ÷ 7 = 1",
+   "ltr": "7 ÷ 7 = 1"
+  },
+  {
+   "hash": "4e11f41c2babff1df2035ee931bc5793",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "3 + 4 = 7",
+   "chat": "3 + 4 = 7",
+   "line": "3 + 4 = 7",
+   "ltr": "3 + 4 = 7"
+  },
+  {
+   "hash": "1d3333b949a8fabe1ae06a278e6021f6",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "((9.5 - 10) / 10) × 100 = -5",
+   "chat": "5- = 100 × (10 / (10 - 9.5))",
+   "line": "((9.5 - 10) / 10) × 100 = -5",
+   "ltr": "((9.5 - 10) / 10) × 100 = -5"
+  },
+  {
+   "hash": "4252728c9d4a228bbed8ae498e67b4ee",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "504 = 2 × 2 × 2 × 3 × 3 × 7",
+   "chat": "7 × 3 × 3 × 2 × 2 × 2 = 504",
+   "line": "504 = 2 × 2 × 2 × 3 × 3 × 7",
+   "ltr": "504 = 2 × 2 × 2 × 3 × 3 × 7"
+  },
+  {
+   "hash": "4252728c9d4a228bbed8ae498e67b4ee",
+   "turn": 7,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(23 * (23-1)) / 2 = 253",
+   "chat": "253 = 2 / ((1-23) * 23)",
+   "line": "253 = 2 / ((1-23) * 23)",
+   "ltr": "253 = 2 / ((1-23) * 23)"
+  },
+  {
+   "hash": "4252728c9d4a228bbed8ae498e67b4ee",
+   "turn": 17,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۳۰ = ۲ × ۳ × ۵",
+   "chat": "۵ × ۳ × ۲ = ۳۰",
+   "line": "۳۰ = ۲ × ۳ × ۵",
+   "ltr": "۳۰ = ۲ × ۳ × ۵"
+  },
+  {
+   "hash": "4252728c9d4a228bbed8ae498e67b4ee",
+   "turn": 17,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "۱ + ۲ + ۳ + ۵ + ۶ + ۱۰ + ۱۵ + ۳۰ = ۷۲",
+   "chat": "۷۲ = ۳۰ + ۱۵ + ۱۰ + ۶ + ۵ + ۳ + ۲ + ۱",
+   "line": "۱ + ۲ + ۳ + ۵ + ۶ + ۱۰ + ۱۵ + ۳۰ = ۷۲",
+   "ltr": "۱ + ۲ + ۳ + ۵ + ۶ + ۱۰ + ۱۵ + ۳۰ = ۷۲"
+  },
+  {
+   "hash": "aa805f64ce6fc516ff7270fcf457bfb7",
+   "turn": 7,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "3 * 4 = 12",
+   "chat": "12 = 4 * 3",
+   "line": "12 = 4 * 3",
+   "ltr": "12 = 4 * 3"
+  },
+  {
+   "hash": "aa805f64ce6fc516ff7270fcf457bfb7",
+   "turn": 13,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "2/4 = 1/2",
+   "chat": "1/2 = 2/4",
+   "line": "1/2 = 2/4",
+   "ltr": "1/2 = 2/4"
+  },
+  {
+   "hash": "aa805f64ce6fc516ff7270fcf457bfb7",
+   "turn": 13,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(3/5) * (1/2) = 3/10",
+   "chat": "(3/5) * (1/2) = 3/10",
+   "line": "(3/5) * (1/2) = 3/10",
+   "ltr": "(3/5) * (1/2) = 3/10"
+  },
+  {
+   "hash": "298107b1b427bd6b9ab02f396b00387c",
+   "turn": 7,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "1 / 2 = 0.5",
+   "chat": "0.5 = 2 / 1",
+   "line": "0.5 = 2 / 1",
+   "ltr": "0.5 = 2 / 1"
+  },
+  {
+   "hash": "e54d70669a3832c932bb18d15f0d12d7",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "1 - 0.1 * (2 * 1 - 1) = 0.9",
+   "chat": "1 - 0.1 * (2 * 1 - 1) = 0.9",
+   "line": "1 - 0.1 * (2 * 1 - 1) = 0.9",
+   "ltr": "1 - 0.1 * (2 * 1 - 1) = 0.9"
+  },
+  {
+   "hash": "e54d70669a3832c932bb18d15f0d12d7",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "1 - 0.1 * (2 * 1 - 1) = 0.9",
+   "chat": "1 - 0.1 * (2 * 1 - 1) = 0.9",
+   "line": "1 - 0.1 * (2 * 1 - 1) = 0.9",
+   "ltr": "1 - 0.1 * (2 * 1 - 1) = 0.9"
+  },
+  {
+   "hash": "802277de22ce0ebeab37e2eb806dfc66",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(10/20) * 100 = 50",
+   "chat": "50 = 100 * (10/20)",
+   "line": "50 = 100 * (10/20)",
+   "ltr": "50 = 100 * (10/20)"
+  },
+  {
+   "hash": "5e6eda610581357ebe3e73c30edff3c9",
+   "turn": 9,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(1 + 2 + 3 + 00000 + 29) / 5 = 35 / 5 = 7",
+   "chat": "7 = 5 / 35 = 5 / (29 + 00000 + 3 + 2 + 1)",
+   "line": "(1 + 2 + 3 + 00000 + 29) / 5 = 35 / 5 = 7",
+   "ltr": "(1 + 2 + 3 + 00000 + 29) / 5 = 35 / 5 = 7"
+  },
+  {
+   "hash": "5e6eda610581357ebe3e73c30edff3c9",
+   "turn": 11,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(1 + 2 + 3 + 0 + 29) / 5 = 35 / 5 = 7",
+   "chat": "7 = 5 / 35 = 5 / (29 + 0 + 3 + 2 + 1)",
+   "line": "(1 + 2 + 3 + 0 + 29) / 5 = 35 / 5 = 7",
+   "ltr": "(1 + 2 + 3 + 0 + 29) / 5 = 35 / 5 = 7"
+  },
+  {
+   "hash": "5e6eda610581357ebe3e73c30edff3c9",
+   "turn": 17,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(70٪ × (180 - 70)) + 70 = 0.7 × 110 + 70 = 77 + 70 = 147",
+   "chat": "147 = 70 + 77 = 70 + 110 × 0.7 = 70 + ((70 - 180) × 70٪)",
+   "line": "(70٪ × (180 - 70)) + 70 = 0.7 × 110 + 70 = 77 + 70 = 147",
+   "ltr": "(70٪ × (180 - 70)) + 70 = 0.7 × 110 + 70 = 77 + 70 = 147"
+  },
+  {
+   "hash": "2c7531eac6c1ed9637a446b854f9886d",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "1619 + 202 = 1821",
+   "chat": "1821 = 202 + 1619",
+   "line": "1821 = 202 + 1619",
+   "ltr": "1821 = 202 + 1619"
+  },
+  {
+   "hash": "56f7f84a99b3d90b956d8855ee9d6b09",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "5*(-1) + 2*0 + 10*(-0.5) = -10.0",
+   "chat": "5*(-1) + 2*0 + 10*(-0.5) = -10.0",
+   "line": "5*(-1) + 2*0 + 10*(-0.5) = -10.0",
+   "ltr": "5*(-1) + 2*0 + 10*(-0.5) = -10.0"
+  },
+  {
+   "hash": "56f7f84a99b3d90b956d8855ee9d6b09",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "5*(-1) + 2*0 + 10*(-0.5) = -10.0",
+   "chat": "5*(-1) + 2*0 + 10*(-0.5) = -10.0",
+   "line": "5*(-1) + 2*0 + 10*(-0.5) = -10.0",
+   "ltr": "5*(-1) + 2*0 + 10*(-0.5) = -10.0"
+  },
+  {
+   "hash": "b0cda29bc30cfce90ee964a0a441f300",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "5*(-1) + 2*0 + 10*(-1/2) = -5 -5 = -10",
+   "chat": "5*(-1) + 2*0 + 10*(-1/2) = -5 -5 = -10",
+   "line": "5*(-1) + 2*0 + 10*(-1/2) = -5 -5 = -10",
+   "ltr": "5*(-1) + 2*0 + 10*(-1/2) = -5 -5 = -10"
+  },
+  {
+   "hash": "3d64953bfa3a8fb67e24b7510be74d1c",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(1 - 1) / (1 + 1) = 0/2 = 0",
+   "chat": "(1 - 1) / (1 + 1) = 0/2 = 0",
+   "line": "(1 - 1) / (1 + 1) = 0/2 = 0",
+   "ltr": "(1 - 1) / (1 + 1) = 0/2 = 0"
+  },
+  {
+   "hash": "07339cdf640dc0b684f038a812ab5c1d",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "chat": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "line": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "ltr": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10"
+  },
+  {
+   "hash": "07339cdf640dc0b684f038a812ab5c1d",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "chat": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "line": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "ltr": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10"
+  },
+  {
+   "hash": "07339cdf640dc0b684f038a812ab5c1d",
+   "turn": 7,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "chat": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "line": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10",
+   "ltr": "5 * (-1) + 2 * 0 + 10 * (-1/2) = -5 - 5 = -10"
+  },
+  {
+   "hash": "72591fbceea20105e22a8f80c7ed9afc",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "1 - (-1) = 2",
+   "chat": "1 - (-1) = 2",
+   "line": "1 - (-1) = 2",
+   "ltr": "1 - (-1) = 2"
+  },
+  {
+   "hash": "eaddfa88a6bd8f2dd478643c760bf3dc",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(34 - 40) / 5 = -1.2",
+   "chat": "(34 - 40) / 5 = -1.2",
+   "line": "(34 - 40) / 5 = -1.2",
+   "ltr": "(34 - 40) / 5 = -1.2"
+  },
+  {
+   "hash": "eaddfa88a6bd8f2dd478643c760bf3dc",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(34 - 40) / 5 = -1.2",
+   "chat": "(34 - 40) / 5 = -1.2",
+   "line": "(34 - 40) / 5 = -1.2",
+   "ltr": "(34 - 40) / 5 = -1.2"
+  },
+  {
+   "hash": "eaddfa88a6bd8f2dd478643c760bf3dc",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(46 - 40) / 5 = 1.2",
+   "chat": "(46 - 40) / 5 = 1.2",
+   "line": "(46 - 40) / 5 = 1.2",
+   "ltr": "(46 - 40) / 5 = 1.2"
+  },
+  {
+   "hash": "eaddfa88a6bd8f2dd478643c760bf3dc",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "0.1151 + 0.1151 = 0.2302",
+   "chat": "0.2302 = 0.1151 + 0.1151",
+   "line": "0.2302 = 0.1151 + 0.1151",
+   "ltr": "0.2302 = 0.1151 + 0.1151"
+  },
+  {
+   "hash": "eaddfa88a6bd8f2dd478643c760bf3dc",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(40 - 50) / 5 = -2",
+   "chat": "(40 - 50) / 5 = -2",
+   "line": "(40 - 50) / 5 = -2",
+   "ltr": "(40 - 50) / 5 = -2"
+  },
+  {
+   "hash": "eaddfa88a6bd8f2dd478643c760bf3dc",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(50 - 50) / 5 = 0",
+   "chat": "(50 - 50) / 5 = 0",
+   "line": "(50 - 50) / 5 = 0",
+   "ltr": "(50 - 50) / 5 = 0"
+  },
+  {
+   "hash": "eaddfa88a6bd8f2dd478643c760bf3dc",
+   "turn": 5,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "(48 - 40) / 5 = 1.6",
+   "chat": "(48 - 40) / 5 = 1.6",
+   "line": "(48 - 40) / 5 = 1.6",
+   "ltr": "(48 - 40) / 5 = 1.6"
+  },
+  {
+   "hash": "d5f331ad046a9ba32c603ee304edde8b",
+   "turn": 3,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "2 + 0 = 2",
+   "chat": "2 = 0 + 2",
+   "line": "2 = 0 + 2",
+   "ltr": "2 = 0 + 2"
+  },
+  {
+   "hash": "72883b3a9c7f135d07cfe430a61d1e33",
+   "turn": 9,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "28 × 100 / 1000 = 2.8",
+   "chat": "2.8 = 1000 / 100 × 28",
+   "line": "2.8 = 1000 / 100 × 28",
+   "ltr": "28 × 100 / 1000 = 2.8"
+  },
+  {
+   "hash": "72883b3a9c7f135d07cfe430a61d1e33",
+   "turn": 11,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "110 × 28 / 100 = 30.8",
+   "chat": "30.8 = 100 / 28 × 110",
+   "line": "30.8 = 100 / 28 × 110",
+   "ltr": "110 × 28 / 100 = 30.8"
+  },
+  {
+   "hash": "72883b3a9c7f135d07cfe430a61d1e33",
+   "turn": 13,
+   "model": "gpt-3.5-turbo-0613",
+   "language": "Persian",
+   "sent": "31.6 × 28 / 100 = 8.848",
+   "chat": "8.848 = 100 / 28 × 31.6",
+   "line": "8.848 = 100 / 28 × 31.6",
+   "ltr": "31.6 × 28 / 100 = 8.848"
+  },
+  {
+   "hash": "10853da447b064ccf26712541e2b3eb6",
+   "turn": 9,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "1.00 + 0.02 = 1.02",
+   "chat": "1.02 = 0.02 + 1.00",
+   "line": "1.02 = 0.02 + 1.00",
+   "ltr": "1.00 + 0.02 = 1.02"
+  },
+  {
+   "hash": "10853da447b064ccf26712541e2b3eb6",
+   "turn": 9,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "1.00 - 0.01 = 0.99",
+   "chat": "0.99 = 0.01 - 1.00",
+   "line": "0.99 = 0.01 - 1.00",
+   "ltr": "1.00 - 0.01 = 0.99"
+  },
+  {
+   "hash": "abf1d5bd3040d771ecfaf6d1143fbcd6",
+   "turn": 9,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "132 + 236 + 202 = 570",
+   "chat": "570 = 202 + 236 + 132",
+   "line": "570 = 202 + 236 + 132",
+   "ltr": "570 = 202 + 236 + 132"
+  },
+  {
+   "hash": "0228413fe70911a69d78668a85321e4d",
+   "turn": 1,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "۷x۷=۴۹",
+   "chat": "۷x۷=۴۹",
+   "line": "۷x۷=۴۹",
+   "ltr": "۷x۷=۴۹"
+  },
+  {
+   "hash": "0228413fe70911a69d78668a85321e4d",
+   "turn": 1,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "۶x۶=۳۶",
+   "chat": "۶x۶=۳۶",
+   "line": "۶x۶=۳۶",
+   "ltr": "۶x۶=۳۶"
+  },
+  {
+   "hash": "0228413fe70911a69d78668a85321e4d",
+   "turn": 1,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "۵x۵=۲۵",
+   "chat": "۵x۵=۲۵",
+   "line": "۵x۵=۲۵",
+   "ltr": "۵x۵=۲۵"
+  },
+  {
+   "hash": "0228413fe70911a69d78668a85321e4d",
+   "turn": 1,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "۴x۴=۱۶",
+   "chat": "۴x۴=۱۶",
+   "line": "۴x۴=۱۶",
+   "ltr": "۴x۴=۱۶"
+  },
+  {
+   "hash": "0228413fe70911a69d78668a85321e4d",
+   "turn": 1,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "۳x۳=۹",
+   "chat": "۳x۳=۹",
+   "line": "۳x۳=۹",
+   "ltr": "۳x۳=۹"
+  },
+  {
+   "hash": "0228413fe70911a69d78668a85321e4d",
+   "turn": 1,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "۲x۲=۴",
+   "chat": "۲x۲=۴",
+   "line": "۲x۲=۴",
+   "ltr": "۲x۲=۴"
+  },
+  {
+   "hash": "0228413fe70911a69d78668a85321e4d",
+   "turn": 1,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "۱x۱=۱",
+   "chat": "۱x۱=۱",
+   "line": "۱x۱=۱",
+   "ltr": "۱x۱=۱"
+  },
+  {
+   "hash": "0228413fe70911a69d78668a85321e4d",
+   "turn": 1,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "۶۴ + ۴۹ + ۳۶ + ۲۵ + ۱۶ + ۹ + ۴ + ۱ = ۲۰۴",
+   "chat": "۲۰۴ = ۱ + ۴ + ۹ + ۱۶ + ۲۵ + ۳۶ + ۴۹ + ۶۴",
+   "line": "۶۴ + ۴۹ + ۳۶ + ۲۵ + ۱۶ + ۹ + ۴ + ۱ = ۲۰۴",
+   "ltr": "۶۴ + ۴۹ + ۳۶ + ۲۵ + ۱۶ + ۹ + ۴ + ۱ = ۲۰۴"
+  },
+  {
+   "hash": "cf911f3fdbab77407e0c491124f45eb9",
+   "turn": 7,
+   "model": "gpt-4-1106-preview",
+   "language": "Persian",
+   "sent": "(۱+۱)/۲ = ۱",
+   "chat": "۱ = ۲/(۱+۱)",
+   "line": "(۱+۱)/۲ = ۱",
+   "ltr": "(۱+۱)/۲ = ۱"
+  },
+  {
+   "hash": "543af927115757d2df96b4e5eb8100ef",
+   "turn": 1,
+   "model": "gpt-3.5-turbo-0125",
+   "language": "Persian",
+   "sent": "80 - 6 = 74",
+   "chat": "80 - 6 = 74",
+   "line": "80 - 6 = 74",
+   "ltr": "80 - 6 = 74"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 11,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "65 * 0% = 0%",
+   "chat": "%0 = %0 * 65",
+   "line": "%0 = %0 * 65",
+   "ltr": "0 = %0 * 65%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 11,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "35 * -3% = -105%",
+   "chat": "%105- = %3- * 35",
+   "line": "%105- = %3- * 35",
+   "ltr": "105- = %3- * 35%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 13,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "3% - 1.5% = 1.5%",
+   "chat": "%1.5 = %1.5 - %3",
+   "line": "%1.5 = %1.5 - %3",
+   "ltr": "1.5 = %1.5 - %3%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 13,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "(1.5% + 1.5%) = 3%",
+   "chat": "%3 = (%1.5 + %1.5)",
+   "line": "%3 = (%1.5 + %1.5)",
+   "ltr": "3 = (%1.5 + %1.5)%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 13,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "65 * 1.5% = 97.5%",
+   "chat": "%97.5 = %1.5 * 65",
+   "line": "%97.5 = %1.5 * 65",
+   "ltr": "97.5 = %1.5 * 65%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 13,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "35 * 3% = 105%",
+   "chat": "%105 = %3 * 35",
+   "line": "%105 = %3 * 35",
+   "ltr": "105 = %3 * 35%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 13,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "97.5% - 105% = -7.5%",
+   "chat": "7.5%- = 105% - 97.5%",
+   "line": "97.5% - 105% = -7.5%",
+   "ltr": "97.5% - 105% = -7.5%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 15,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "65 * 3% = 195%",
+   "chat": "%195 = %3 * 65",
+   "line": "%195 = %3 * 65",
+   "ltr": "195 = %3 * 65%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 15,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "35 * 3% = 105%",
+   "chat": "%105 = %3 * 35",
+   "line": "%105 = %3 * 35",
+   "ltr": "105 = %3 * 35%"
+  },
+  {
+   "hash": "ae3f10dea4b2f86057120560ebeab353",
+   "turn": 15,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "195% - 105% = 90%",
+   "chat": "90% = 105% - 195%",
+   "line": "195% - 105% = 90%",
+   "ltr": "195% - 105% = 90%"
+  },
+  {
+   "hash": "01541b7791beae5dae59e02ab6aa79e7",
+   "turn": 1,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "(8 + 3) /2 = 5.5",
+   "chat": "5.5 = 2/ (3 + 8)",
+   "line": "5.5 = 2/ (3 + 8)",
+   "ltr": "5.5 = 2/ (3 + 8)"
+  },
+  {
+   "hash": "01541b7791beae5dae59e02ab6aa79e7",
+   "turn": 1,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "5.5 * 2 = 11",
+   "chat": "11 = 2 * 5.5",
+   "line": "11 = 2 * 5.5",
+   "ltr": "11 = 2 * 5.5"
+  },
+  {
+   "hash": "01541b7791beae5dae59e02ab6aa79e7",
+   "turn": 1,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "(2 + 7) = 9",
+   "chat": "9 = (7 + 2)",
+   "line": "9 = (7 + 2)",
+   "ltr": "9 = (7 + 2)"
+  },
+  {
+   "hash": "01541b7791beae5dae59e02ab6aa79e7",
+   "turn": 1,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "9*2 = 18",
+   "chat": "18 = 2*9",
+   "line": "18 = 2*9",
+   "ltr": "18 = 2*9"
+  },
+  {
+   "hash": "01541b7791beae5dae59e02ab6aa79e7",
+   "turn": 1,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "(8 * 3) + (8 + 3) = 24 + 11 = 35",
+   "chat": "35 = 11 + 24 = (3 + 8) + (3 * 8)",
+   "line": "35 = 11 + 24 = (3 + 8) + (3 * 8)",
+   "ltr": "(8 * 3) + (8 + 3) = 24 + 11 = 35"
+  },
+  {
+   "hash": "01541b7791beae5dae59e02ab6aa79e7",
+   "turn": 1,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "(2 * 7) + (2 + 7) = 14 + 9 = 23",
+   "chat": "23 = 9 + 14 = (7 + 2) + (7 * 2)",
+   "line": "23 = 9 + 14 = (7 + 2) + (7 * 2)",
+   "ltr": "(2 * 7) + (2 + 7) = 14 + 9 = 23"
+  },
+  {
+   "hash": "01541b7791beae5dae59e02ab6aa79e7",
+   "turn": 1,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "(1 * 9) + (1 + 9) = 9 + 10 = 19",
+   "chat": "19 = 10 + 9 = (9 + 1) + (9 * 1)",
+   "line": "19 = 10 + 9 = (9 + 1) + (9 * 1)",
+   "ltr": "(1 * 9) + (1 + 9) = 9 + 10 = 19"
+  },
+  {
+   "hash": "1c7f7801afa61d2e779e47afe972f89f",
+   "turn": 1,
+   "model": "gpt-4-0125-preview",
+   "language": "Persian",
+   "sent": "2 + 2 + 1 = 5",
+   "chat": "5 = 1 + 2 + 2",
+   "line": "5 = 1 + 2 + 2",
+   "ltr": "5 = 1 + 2 + 2"
+  },
+  {
+   "hash": "792f93fff308cb60a8cb651e3c5ed5a7",
+   "turn": 7,
+   "model": "gpt-4-turbo-2024-04-09",
+   "language": "Persian",
+   "sent": "1500 - 1450 = 50",
+   "chat": "50 = 1450 - 1500",
+   "line": "50 = 1450 - 1500",
+   "ltr": "50 = 1450 - 1500"
+  },
+  {
+   "hash": "b6abca85397ae5ed83d94e1faf0c0686",
+   "turn": 1,
+   "model": "gpt-4-turbo-2024-04-09",
+   "language": "Persian",
+   "sent": "1.2000 + 0.0001 = 1.2001",
+   "chat": "1.2001 = 0.0001 + 1.2000",
+   "line": "1.2001 = 0.0001 + 1.2000",
+   "ltr": "1.2001 = 0.0001 + 1.2000"
+  },
+  {
+   "hash": "b6abca85397ae5ed83d94e1faf0c0686",
+   "turn": 1,
+   "model": "gpt-4-turbo-2024-04-09",
+   "language": "Persian",
+   "sent": "1.1980 - 0.0002 = 1.1978",
+   "chat": "1.1978 = 0.0002 - 1.1980",
+   "line": "1.1978 = 0.0002 - 1.1980",
+   "ltr": "1.1978 = 0.0002 - 1.1980"
+  },
+  {
+   "hash": "b6abca85397ae5ed83d94e1faf0c0686",
+   "turn": 1,
+   "model": "gpt-4-turbo-2024-04-09",
+   "language": "Persian",
+   "sent": "1.2001 - 1.1978 = 0.0023",
+   "chat": "0.0023 = 1.1978 - 1.2001",
+   "line": "0.0023 = 1.1978 - 1.2001",
+   "ltr": "0.0023 = 1.1978 - 1.2001"
+  },
+  {
+   "hash": "b6abca85397ae5ed83d94e1faf0c0686",
+   "turn": 1,
+   "model": "gpt-4-turbo-2024-04-09",
+   "language": "Persian",
+   "sent": "1.2001 + 0.0035 = 1.2036",
+   "chat": "1.2036 = 0.0035 + 1.2001",
+   "line": "1.2036 = 0.0035 + 1.2001",
+   "ltr": "1.2036 = 0.0035 + 1.2001"
+  },
+  {
+   "hash": "6a5f419c845aa58dbc7118a796ce710b",
+   "turn": 9,
+   "model": "gpt-4o-2024-05-13",
+   "language": "Persian",
+   "sent": "100 - 85 = 15",
+   "chat": "15 = 85 - 100",
+   "line": "15 = 85 - 100",
+   "ltr": "100 - 85 = 15"
+  },
+  {
+   "hash": "da0c800ca822f4de0862fad3c91bc389",
+   "turn": 41,
+   "model": "gpt-4o-2024-05-13",
+   "language": "Persian",
+   "sent": "0.5 * 1500 = 750",
+   "chat": "750 = 1500 * 0.5",
+   "line": "750 = 1500 * 0.5",
+   "ltr": "750 = 1500 * 0.5"
+  },
+  {
+   "hash": "da0c800ca822f4de0862fad3c91bc389",
+   "turn": 41,
+   "model": "gpt-4o-2024-05-13",
+   "language": "Persian",
+   "sent": "100 - (0.5 * 1500) = -650",
+   "chat": "650- = (1500 * 0.5) - 100",
+   "line": "100 - (0.5 * 1500) = -650",
+   "ltr": "100 - (0.5 * 1500) = -650"
+  },
+  {
+   "hash": "e12fbd20b40d2abe7d574a4ca34762c4",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Hebrew",
+   "sent": "0 + 1 + 30 = 31",
+   "chat": "31 = 30 + 1 + 0",
+   "line": "31 = 30 + 1 + 0",
+   "ltr": "31 = 30 + 1 + 0"
+  },
+  {
+   "hash": "e12fbd20b40d2abe7d574a4ca34762c4",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Hebrew",
+   "sent": "9 + 1 + 30 = 40",
+   "chat": "40 = 30 + 1 + 9",
+   "line": "40 = 30 + 1 + 9",
+   "ltr": "40 = 30 + 1 + 9"
+  },
+  {
+   "hash": "e12fbd20b40d2abe7d574a4ca34762c4",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Hebrew",
+   "sent": "31 + 30 = 61",
+   "chat": "61 = 30 + 31",
+   "line": "61 = 30 + 31",
+   "ltr": "61 = 30 + 31"
+  },
+  {
+   "hash": "e12fbd20b40d2abe7d574a4ca34762c4",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Hebrew",
+   "sent": "40 + 30 = 70",
+   "chat": "70 = 30 + 40",
+   "line": "70 = 30 + 40",
+   "ltr": "70 = 30 + 40"
+  },
+  {
+   "hash": "e12fbd20b40d2abe7d574a4ca34762c4",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Hebrew",
+   "sent": "61 + 1 + 30 = 92",
+   "chat": "92 = 30 + 1 + 61",
+   "line": "92 = 30 + 1 + 61",
+   "ltr": "92 = 30 + 1 + 61"
+  },
+  {
+   "hash": "e12fbd20b40d2abe7d574a4ca34762c4",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Hebrew",
+   "sent": "92 + 30 = 122",
+   "chat": "122 = 30 + 92",
+   "line": "122 = 30 + 92",
+   "ltr": "122 = 30 + 92"
+  },
+  {
+   "hash": "c6e499d4f400ff5d91d22118bea1caf2",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "700 + 750 = 1450",
+   "chat": "1450 = 750 + 700",
+   "line": "1450 = 750 + 700",
+   "ltr": "1450 = 750 + 700"
+  },
+  {
+   "hash": "c6e499d4f400ff5d91d22118bea1caf2",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "300 + 1500 = 1800",
+   "chat": "1800 = 1500 + 300",
+   "line": "1800 = 1500 + 300",
+   "ltr": "1800 = 1500 + 300"
+  },
+  {
+   "hash": "c6e499d4f400ff5d91d22118bea1caf2",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "1800 - 1450 = 350",
+   "chat": "350 = 1450 - 1800",
+   "line": "350 = 1450 - 1800",
+   "ltr": "350 = 1450 - 1800"
+  },
+  {
+   "hash": "2518c7907d8082eac5a4f05c0bbcb180",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "700 * 1,000 = 700,000",
+   "chat": "700 * 1,000 = 700,000",
+   "line": "700 * 1,000 = 700,000",
+   "ltr": "700 * 1,000 = 700,000"
+  },
+  {
+   "hash": "99b93d930e18251f6949d10da4a61bf3",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "10/1 = 10",
+   "chat": "10 = 10/1",
+   "line": "10 = 10/1",
+   "ltr": "10 = 10/1"
+  },
+  {
+   "hash": "dd9999c1fa63ed56b243211ce0f54345",
+   "turn": 11,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "9 + 4 = 13",
+   "chat": "13 = 4 + 9",
+   "line": "13 = 4 + 9",
+   "ltr": "13 = 4 + 9"
+  },
+  {
+   "hash": "da3d076cd06ae3b568811ec8e5fdccc9",
+   "turn": 15,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "12 ÷ 2 = 6",
+   "chat": "6 = 2 ÷ 12",
+   "line": "6 = 2 ÷ 12",
+   "ltr": "12 ÷ 2 = 6"
+  },
+  {
+   "hash": "da3d076cd06ae3b568811ec8e5fdccc9",
+   "turn": 15,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "6 ÷ 2 = 3",
+   "chat": "3 = 2 ÷ 6",
+   "line": "3 = 2 ÷ 6",
+   "ltr": "6 ÷ 2 = 3"
+  },
+  {
+   "hash": "400fa2df715464d50a44cf43a7d38cea",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "45.8 + 30 = 75.8",
+   "chat": "45.8 + 30 = 75.8",
+   "line": "45.8 + 30 = 75.8",
+   "ltr": "45.8 + 30 = 75.8"
+  },
+  {
+   "hash": "a97f1eb50552c658f8a723982f30f13a",
+   "turn": 25,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "143 - 128 = 15",
+   "chat": "15 = 128 - 143",
+   "line": "15 = 128 - 143",
+   "ltr": "15 = 128 - 143"
+  },
+  {
+   "hash": "a97f1eb50552c658f8a723982f30f13a",
+   "turn": 25,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "15 - 8 = 7",
+   "chat": "7 = 8 - 15",
+   "line": "7 = 8 - 15",
+   "ltr": "7 = 8 - 15"
+  },
+  {
+   "hash": "a97f1eb50552c658f8a723982f30f13a",
+   "turn": 25,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "7 - 4 = 3",
+   "chat": "3 = 4 - 7",
+   "line": "3 = 4 - 7",
+   "ltr": "3 = 4 - 7"
+  },
+  {
+   "hash": "a97f1eb50552c658f8a723982f30f13a",
+   "turn": 25,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "3 - 2 = 1",
+   "chat": "1 = 2 - 3",
+   "line": "1 = 2 - 3",
+   "ltr": "1 = 2 - 3"
+  },
+  {
+   "hash": "a97f1eb50552c658f8a723982f30f13a",
+   "turn": 25,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 - 1 = 0",
+   "chat": "0 = 1 - 1",
+   "line": "0 = 1 - 1",
+   "ltr": "0 = 1 - 1"
+  },
+  {
+   "hash": "3fb7e3271375988a34bc6ce2b13754b0",
+   "turn": 13,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "2 × 3 = 6",
+   "chat": "6 = 3 × 2",
+   "line": "6 = 3 × 2",
+   "ltr": "6 = 3 × 2"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.15 * 4 = 0.60",
+   "chat": "0.15 * 4 = 0.60",
+   "line": "0.15 * 4 = 0.60",
+   "ltr": "0.15 * 4 = 0.60"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.10 * 3 = 0.30",
+   "chat": "0.30 = 3 * 0.10",
+   "line": "0.30 = 3 * 0.10",
+   "ltr": "0.30 = 3 * 0.10"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.12 * 4 = 0.48",
+   "chat": "0.48 = 4 * 0.12",
+   "line": "0.48 = 4 * 0.12",
+   "ltr": "0.48 = 4 * 0.12"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.08 * 3 = 0.24",
+   "chat": "0.24 = 3 * 0.08",
+   "line": "0.24 = 3 * 0.08",
+   "ltr": "0.24 = 3 * 0.08"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.10 * 4 = 0.40",
+   "chat": "0.40 = 4 * 0.10",
+   "line": "0.40 = 4 * 0.10",
+   "ltr": "0.40 = 4 * 0.10"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.12 * 2 = 0.24",
+   "chat": "0.24 = 2 * 0.12",
+   "line": "0.24 = 2 * 0.12",
+   "ltr": "0.24 = 2 * 0.12"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.10 * 3 = 0.30",
+   "chat": "0.30 = 3 * 0.10",
+   "line": "0.30 = 3 * 0.10",
+   "ltr": "0.30 = 3 * 0.10"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.08 * 3 = 0.24",
+   "chat": "0.24 = 3 * 0.08",
+   "line": "0.24 = 3 * 0.08",
+   "ltr": "0.24 = 3 * 0.08"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.08 * 2 = 0.16",
+   "chat": "0.16 = 2 * 0.08",
+   "line": "0.16 = 2 * 0.08",
+   "ltr": "0.16 = 2 * 0.08"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.07 * 3 = 0.21",
+   "chat": "0.21 = 3 * 0.07",
+   "line": "0.21 = 3 * 0.07",
+   "ltr": "0.21 = 3 * 0.07"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.60 + 0.30 + 0.48 + 0.24 + 0.40 + 0.24 + 0.30 + 0.24 + 0.16 + 0.21 = 3.17",
+   "chat": "3.17 = 0.21 + 0.16 + 0.24 + 0.30 + 0.24 + 0.40 + 0.24 + 0.48 + 0.30 + 0.60",
+   "line": "3.17 = 0.21 + 0.16 + 0.24 + 0.30 + 0.24 + 0.40 + 0.24 + 0.48 + 0.30 + 0.60",
+   "ltr": "3.17 = 0.21 + 0.16 + 0.24 + 0.30 + 0.24 + 0.40 + 0.24 + 0.48 + 0.30 + 0.60"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.12 * 3 = 0.36",
+   "chat": "0.36 = 3 * 0.12",
+   "line": "0.36 = 3 * 0.12",
+   "ltr": "0.36 = 3 * 0.12"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.10 * 4 = 0.40",
+   "chat": "0.40 = 4 * 0.10",
+   "line": "0.40 = 4 * 0.10",
+   "ltr": "0.40 = 4 * 0.10"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.11 * 4 = 0.44",
+   "chat": "0.44 = 4 * 0.11",
+   "line": "0.44 = 4 * 0.11",
+   "ltr": "0.44 = 4 * 0.11"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.09 * 3 = 0.27",
+   "chat": "0.27 = 3 * 0.09",
+   "line": "0.27 = 3 * 0.09",
+   "ltr": "0.27 = 3 * 0.09"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.08 * 4 = 0.32",
+   "chat": "0.32 = 4 * 0.08",
+   "line": "0.32 = 4 * 0.08",
+   "ltr": "0.32 = 4 * 0.08"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.13 * 2 = 0.26",
+   "chat": "0.26 = 2 * 0.13",
+   "line": "0.26 = 2 * 0.13",
+   "ltr": "0.26 = 2 * 0.13"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.10 * 3 = 0.30",
+   "chat": "0.30 = 3 * 0.10",
+   "line": "0.30 = 3 * 0.10",
+   "ltr": "0.30 = 3 * 0.10"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.09 * 2 = 0.18",
+   "chat": "0.18 = 2 * 0.09",
+   "line": "0.18 = 2 * 0.09",
+   "ltr": "0.18 = 2 * 0.09"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.10 * 3 = 0.30",
+   "chat": "0.30 = 3 * 0.10",
+   "line": "0.30 = 3 * 0.10",
+   "ltr": "0.30 = 3 * 0.10"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.08 * 3 = 0.24",
+   "chat": "0.24 = 3 * 0.08",
+   "line": "0.24 = 3 * 0.08",
+   "ltr": "0.24 = 3 * 0.08"
+  },
+  {
+   "hash": "12dd698bb99344bf965951ab994771bb",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.36 + 0.40 + 0.44 + 0.27 + 0.32 + 0.26 + 0.30 + 0.18 + 0.30 + 0.24 = 3.07",
+   "chat": "3.07 = 0.24 + 0.30 + 0.18 + 0.30 + 0.26 + 0.32 + 0.27 + 0.44 + 0.40 + 0.36",
+   "line": "3.07 = 0.24 + 0.30 + 0.18 + 0.30 + 0.26 + 0.32 + 0.27 + 0.44 + 0.40 + 0.36",
+   "ltr": "3.07 = 0.24 + 0.30 + 0.18 + 0.30 + 0.26 + 0.32 + 0.27 + 0.44 + 0.40 + 0.36"
+  },
+  {
+   "hash": "918aefed3aad5152e409be02c8e76479",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "168 - 154 = 14",
+   "chat": "14 = 154 - 168",
+   "line": "14 = 154 - 168",
+   "ltr": "14 = 154 - 168"
+  },
+  {
+   "hash": "918aefed3aad5152e409be02c8e76479",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "14 / 5 = 2.8",
+   "chat": "2.8 = 5 / 14",
+   "line": "2.8 = 5 / 14",
+   "ltr": "2.8 = 5 / 14"
+  },
+  {
+   "hash": "918aefed3aad5152e409be02c8e76479",
+   "turn": 9,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "2 + 6 = 8",
+   "chat": "8 = 6 + 2",
+   "line": "8 = 6 + 2",
+   "ltr": "8 = 6 + 2"
+  },
+  {
+   "hash": "918aefed3aad5152e409be02c8e76479",
+   "turn": 9,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "8 + 6 = 14",
+   "chat": "14 = 6 + 8",
+   "line": "14 = 6 + 8",
+   "ltr": "14 = 6 + 8"
+  },
+  {
+   "hash": "918aefed3aad5152e409be02c8e76479",
+   "turn": 9,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "14 + 9 = 23",
+   "chat": "23 = 9 + 14",
+   "line": "23 = 9 + 14",
+   "ltr": "23 = 9 + 14"
+  },
+  {
+   "hash": "918aefed3aad5152e409be02c8e76479",
+   "turn": 9,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "23 + 7 = 30",
+   "chat": "30 = 7 + 23",
+   "line": "30 = 7 + 23",
+   "ltr": "30 = 7 + 23"
+  },
+  {
+   "hash": "cad744c555dc64810ed8c614a80a5d98",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "27 - 2*11 = 5",
+   "chat": "5 = 11*2 - 27",
+   "line": "5 = 11*2 - 27",
+   "ltr": "5 = 11*2 - 27"
+  },
+  {
+   "hash": "cad744c555dc64810ed8c614a80a5d98",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "48 - 2*21 = 6",
+   "chat": "6 = 21*2 - 48",
+   "line": "6 = 21*2 - 48",
+   "ltr": "6 = 21*2 - 48"
+  },
+  {
+   "hash": "35778ec4591bd50706fb88234fa8ece5",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۱۵۰ ÷ ۲ = ۷۵",
+   "chat": "۷۵ = ۲ ÷ ۱۵۰",
+   "line": "۱۵۰ ÷ ۲ = ۷۵",
+   "ltr": "۱۵۰ ÷ ۲ = ۷۵"
+  },
+  {
+   "hash": "35778ec4591bd50706fb88234fa8ece5",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۷۵ ÷ ۳ = ۲۵",
+   "chat": "۲۵ = ۳ ÷ ۷۵",
+   "line": "۷۵ ÷ ۳ = ۲۵",
+   "ltr": "۷۵ ÷ ۳ = ۲۵"
+  },
+  {
+   "hash": "35778ec4591bd50706fb88234fa8ece5",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۲۵ ÷ ۵ = ۵",
+   "chat": "۵ = ۵ ÷ ۲۵",
+   "line": "۲۵ ÷ ۵ = ۵",
+   "ltr": "۲۵ ÷ ۵ = ۵"
+  },
+  {
+   "hash": "35778ec4591bd50706fb88234fa8ece5",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۵ ÷ ۵ = ۱",
+   "chat": "۱ = ۵ ÷ ۵",
+   "line": "۵ ÷ ۵ = ۱",
+   "ltr": "۵ ÷ ۵ = ۱"
+  },
+  {
+   "hash": "e35dfaf6a1bd6113786e43084d0b56f3",
+   "turn": 17,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "2 + 3 + 7 + 1 + 9 + 8 + 7 = 37",
+   "chat": "37 = 7 + 8 + 9 + 1 + 7 + 3 + 2",
+   "line": "2 + 3 + 7 + 1 + 9 + 8 + 7 = 37",
+   "ltr": "2 + 3 + 7 + 1 + 9 + 8 + 7 = 37"
+  },
+  {
+   "hash": "e35dfaf6a1bd6113786e43084d0b56f3",
+   "turn": 17,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "3 + 7 = 10",
+   "chat": "10 = 7 + 3",
+   "line": "3 + 7 = 10",
+   "ltr": "3 + 7 = 10"
+  },
+  {
+   "hash": "e35dfaf6a1bd6113786e43084d0b56f3",
+   "turn": 17,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 + 0 = 1",
+   "chat": "1 = 0 + 1",
+   "line": "1 + 0 = 1",
+   "ltr": "1 + 0 = 1"
+  },
+  {
+   "hash": "e35dfaf6a1bd6113786e43084d0b56f3",
+   "turn": 19,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 + 1 + 1 + 1 + 9 + 9 + 7 = 29",
+   "chat": "29 = 7 + 9 + 9 + 1 + 1 + 1 + 1",
+   "line": "1 + 1 + 1 + 1 + 9 + 9 + 7 = 29",
+   "ltr": "1 + 1 + 1 + 1 + 9 + 9 + 7 = 29"
+  },
+  {
+   "hash": "e35dfaf6a1bd6113786e43084d0b56f3",
+   "turn": 19,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "2 + 9 = 11",
+   "chat": "11 = 9 + 2",
+   "line": "2 + 9 = 11",
+   "ltr": "2 + 9 = 11"
+  },
+  {
+   "hash": "e35dfaf6a1bd6113786e43084d0b56f3",
+   "turn": 19,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 + 1 = 2",
+   "chat": "2 = 1 + 1",
+   "line": "1 + 1 = 2",
+   "ltr": "1 + 1 = 2"
+  },
+  {
+   "hash": "fbb6614e62eb18d213ad5d6424234e7d",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۹ = ۳ × ۳",
+   "chat": "۳ × ۳ = ۹",
+   "line": "۹ = ۳ × ۳",
+   "ltr": "۹ = ۳ × ۳"
+  },
+  {
+   "hash": "85a9af19fec7509853efafdced675759",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۱۰۰۰ × ۱۲ × ۱۰٪ = ۱۲۰۰",
+   "chat": "۱۰۰۰ × ۱۲ × ۱۰٪ = ۱۲۰۰",
+   "line": "۱۰۰۰ × ۱۲ × ۱۰٪ = ۱۲۰۰",
+   "ltr": "۱۰۰۰ × ۱۲ × ۱۰٪ = ۱۲۰۰"
+  },
+  {
+   "hash": "85a9af19fec7509853efafdced675759",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۱۲،۰۰۰ × ۲۰۰ = ۲،۴۰۰،۰۰۰",
+   "chat": "۲،۴۰۰،۰۰۰ = ۲۰۰ × ۱۲،۰۰۰",
+   "line": "۲،۴۰۰،۰۰۰ = ۲۰۰ × ۱۲،۰۰۰",
+   "ltr": "۲،۴۰۰،۰۰۰ = ۲۰۰ × ۱۲،۰۰۰"
+  },
+  {
+   "hash": "85a9af19fec7509853efafdced675759",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۱۲۰۰ × ۵۰۰ = ۶۰۰،۰۰۰",
+   "chat": "۶۰۰،۰۰۰ = ۵۰۰ × ۱۲۰۰",
+   "line": "۶۰۰،۰۰۰ = ۵۰۰ × ۱۲۰۰",
+   "ltr": "۶۰۰،۰۰۰ = ۵۰۰ × ۱۲۰۰"
+  },
+  {
+   "hash": "85a9af19fec7509853efafdced675759",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۲،۴۰۰،۰۰۰ + ۶۰۰،۰۰۰ = ۳،۰۰۰،۰۰۰",
+   "chat": "۳،۰۰۰،۰۰۰ = ۶۰۰،۰۰۰ + ۲،۴۰۰،۰۰۰",
+   "line": "۳،۰۰۰،۰۰۰ = ۶۰۰،۰۰۰ + ۲،۴۰۰،۰۰۰",
+   "ltr": "۳،۰۰۰،۰۰۰ = ۶۰۰،۰۰۰ + ۲،۴۰۰،۰۰۰"
+  },
+  {
+   "hash": "85a9af19fec7509853efafdced675759",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۱۲،۰۰۰ × ۲۰٪ = ۲،۴۰۰",
+   "chat": "۲،۴۰۰ = ٪۲۰ × ۱۲،۰۰۰",
+   "line": "۲،۴۰۰ = ٪۲۰ × ۱۲،۰۰۰",
+   "ltr": "۲،۴۰۰ = ٪۲۰ × ۱۲،۰۰۰"
+  },
+  {
+   "hash": "85a9af19fec7509853efafdced675759",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۱٬۰۰۰ × ۲۰٪ = ۲۰۰",
+   "chat": "۲۰۰ = ٪۲۰ × ۱٬۰۰۰",
+   "line": "۲۰۰ = ٪۲۰ × ۱٬۰۰۰",
+   "ltr": "۲۰۰ = ٪۲۰ × ۱٬۰۰۰"
+  },
+  {
+   "hash": "f9c9191b324b08a7ee0b50cf657d4540",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۷۵۰ - ۶۰ = ۶۹۰",
+   "chat": "۶۹۰ = ۶۰ - ۷۵۰",
+   "line": "۶۹۰ = ۶۰ - ۷۵۰",
+   "ltr": "۶۹۰ = ۶۰ - ۷۵۰"
+  },
+  {
+   "hash": "03e7b54fc68e63acb916a0ffdd7eb3bc",
+   "turn": 11,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۶۴ + ۳۶۰ = ۴۲۴",
+   "chat": "۴۲۴ = ۳۶۰ + ۶۴",
+   "line": "۴۲۴ = ۳۶۰ + ۶۴",
+   "ltr": "۴۲۴ = ۳۶۰ + ۶۴"
+  },
+  {
+   "hash": "03e7b54fc68e63acb916a0ffdd7eb3bc",
+   "turn": 17,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۵۶ + ۱۰۰ + ۹۵ + ۳۶۰ + ۱۲۵ + ۹۰ + ۱۰۰ = ۹۲۶",
+   "chat": "۹۲۶ = ۱۰۰ + ۹۰ + ۱۲۵ + ۳۶۰ + ۹۵ + ۱۰۰ + ۵۶",
+   "line": "۹۲۶ = ۱۰۰ + ۹۰ + ۱۲۵ + ۳۶۰ + ۹۵ + ۱۰۰ + ۵۶",
+   "ltr": "۹۲۶ = ۱۰۰ + ۹۰ + ۱۲۵ + ۳۶۰ + ۹۵ + ۱۰۰ + ۵۶"
+  },
+  {
+   "hash": "03e7b54fc68e63acb916a0ffdd7eb3bc",
+   "turn": 19,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۵۶ + ۱۰۰ + ۹۵ + ۳۶۰ + ۱۲۵ + ۹۰ + ۹۰ = ۹۱۶",
+   "chat": "۹۱۶ = ۹۰ + ۹۰ + ۱۲۵ + ۳۶۰ + ۹۵ + ۱۰۰ + ۵۶",
+   "line": "۹۱۶ = ۹۰ + ۹۰ + ۱۲۵ + ۳۶۰ + ۹۵ + ۱۰۰ + ۵۶",
+   "ltr": "۹۱۶ = ۹۰ + ۹۰ + ۱۲۵ + ۳۶۰ + ۹۵ + ۱۰۰ + ۵۶"
+  },
+  {
+   "hash": "03e7b54fc68e63acb916a0ffdd7eb3bc",
+   "turn": 21,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۵۶ + ۱۰۰ + ۹۵ + ۳۲۰ + ۱۲۵ + ۹۰ + ۹۰ = ۸۷۶",
+   "chat": "۸۷۶ = ۹۰ + ۹۰ + ۱۲۵ + ۳۲۰ + ۹۵ + ۱۰۰ + ۵۶",
+   "line": "۸۷۶ = ۹۰ + ۹۰ + ۱۲۵ + ۳۲۰ + ۹۵ + ۱۰۰ + ۵۶",
+   "ltr": "۸۷۶ = ۹۰ + ۹۰ + ۱۲۵ + ۳۲۰ + ۹۵ + ۱۰۰ + ۵۶"
+  },
+  {
+   "hash": "97003050f7914fb94a1911d0d0708ee3",
+   "turn": 23,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "13-8 = 5",
+   "chat": "5 = 8-13",
+   "line": "5 = 8-13",
+   "ltr": "5 = 8-13"
+  },
+  {
+   "hash": "4a2f50b9c82206bf3f123adfe795b6b1",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1,000,000 + 50,000 + 100,000 - 20,000 - 10,000 = 1,120,000",
+   "chat": "1,120,000 = 10,000 - 20,000 - 100,000 + 50,000 + 1,000,000",
+   "line": "1,120,000 = 10,000 - 20,000 - 100,000 + 50,000 + 1,000,000",
+   "ltr": "1,000,000 + 50,000 + 100,000 - 20,000 - 10,000 = 1,120,000"
+  },
+  {
+   "hash": "580ef9028d189c2ff670e31722f0e05a",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "3 + 3 + 1 = 7",
+   "chat": "7 = 1 + 3 + 3",
+   "line": "7 = 1 + 3 + 3",
+   "ltr": "7 = 1 + 3 + 3"
+  },
+  {
+   "hash": "704d65919dab576d8dfed1effb1a3373",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "26 - 8 = 18",
+   "chat": "18 = 8 - 26",
+   "line": "18 = 8 - 26",
+   "ltr": "18 = 8 - 26"
+  },
+  {
+   "hash": "704d65919dab576d8dfed1effb1a3373",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "18 - 9 = 9",
+   "chat": "9 = 9 - 18",
+   "line": "9 = 9 - 18",
+   "ltr": "9 = 9 - 18"
+  },
+  {
+   "hash": "0f5107f3fb371665f2aeeb43eed919b0",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "32 - 28 = 4",
+   "chat": "4 = 28 - 32",
+   "line": "4 = 28 - 32",
+   "ltr": "4 = 28 - 32"
+  },
+  {
+   "hash": "2d8bda8d21b096d602224da30b27beae",
+   "turn": 7,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 + 5 = 6",
+   "chat": "6 = 5 + 1",
+   "line": "6 = 5 + 1",
+   "ltr": "6 = 5 + 1"
+  },
+  {
+   "hash": "2d8bda8d21b096d602224da30b27beae",
+   "turn": 7,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 + 2 = 3",
+   "chat": "3 = 2 + 1",
+   "line": "3 = 2 + 1",
+   "ltr": "3 = 2 + 1"
+  },
+  {
+   "hash": "2d8bda8d21b096d602224da30b27beae",
+   "turn": 11,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 + 2 = 3",
+   "chat": "3 = 2 + 1",
+   "line": "3 = 2 + 1",
+   "ltr": "3 = 2 + 1"
+  },
+  {
+   "hash": "2d8bda8d21b096d602224da30b27beae",
+   "turn": 11,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 + 6 = 7",
+   "chat": "7 = 6 + 1",
+   "line": "7 = 6 + 1",
+   "ltr": "7 = 6 + 1"
+  },
+  {
+   "hash": "2d8bda8d21b096d602224da30b27beae",
+   "turn": 11,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "3 + 4 = 7",
+   "chat": "7 = 4 + 3",
+   "line": "7 = 4 + 3",
+   "ltr": "7 = 4 + 3"
+  },
+  {
+   "hash": "288b2367efbeddfb4fa058b78a72ce96",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "2 + 8 = 10",
+   "chat": "10 = 8 + 2",
+   "line": "10 = 8 + 2",
+   "ltr": "10 = 8 + 2"
+  },
+  {
+   "hash": "288b2367efbeddfb4fa058b78a72ce96",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "1 + 0 = 1",
+   "chat": "1 = 0 + 1",
+   "line": "1 = 0 + 1",
+   "ltr": "1 = 0 + 1"
+  },
+  {
+   "hash": "a5fcdb5418a05546e980456efe3b324d",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۴۵۰۰ - ۲۵۰۰ = ۲۰۰۰",
+   "chat": "۲۰۰۰ = ۲۵۰۰ - ۴۵۰۰",
+   "line": "۲۰۰۰ = ۲۵۰۰ - ۴۵۰۰",
+   "ltr": "۲۰۰۰ = ۲۵۰۰ - ۴۵۰۰"
+  },
+  {
+   "hash": "a5fcdb5418a05546e980456efe3b324d",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۲۰۰۰ x ۷ = ۱۴۰۰۰",
+   "chat": "x ۷ = ۱۴۰۰۰ ۲۰۰۰",
+   "line": "x ۷ = ۱۴۰۰۰ ۲۰۰۰",
+   "ltr": "۲۰۰۰ x ۷ = ۱۴۰۰۰"
+  },
+  {
+   "hash": "a5fcdb5418a05546e980456efe3b324d",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۲۲۵۰ - ۲۰۰۰ = ۲۵۰",
+   "chat": "۲۵۰ = ۲۰۰۰ - ۲۲۵۰",
+   "line": "۲۵۰ = ۲۰۰۰ - ۲۲۵۰",
+   "ltr": "۲۵۰ = ۲۰۰۰ - ۲۲۵۰"
+  },
+  {
+   "hash": "a5fcdb5418a05546e980456efe3b324d",
+   "turn": 13,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۱۵,۷۵۰ - ۱۴,۰۰۰ = ۱,۷۵۰",
+   "chat": "۱,۷۵۰ = ۱۴,۰۰۰ - ۱۵,۷۵۰",
+   "line": "۱,۷۵۰ = ۱۴,۰۰۰ - ۱۵,۷۵۰",
+   "ltr": "۱,۷۵۰ = ۱۴,۰۰۰ - ۱۵,۷۵۰"
+  },
+  {
+   "hash": "de5db827aef13b20d9b9f19a0f40a686",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "۲۹۰ - ۱۶۱ = ۱۲۹",
+   "chat": "۱۲۹ = ۱۶۱ - ۲۹۰",
+   "line": "۱۲۹ = ۱۶۱ - ۲۹۰",
+   "ltr": "۱۲۹ = ۱۶۱ - ۲۹۰"
+  },
+  {
+   "hash": "83f337f881427ad58269317e9a7040da",
+   "turn": 15,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "40 × 100٪ = 4000٪",
+   "chat": "٪4000 = ٪100 × 40",
+   "line": "٪4000 = ٪100 × 40",
+   "ltr": "٪4000 = ٪100 × 40"
+  },
+  {
+   "hash": "83f337f881427ad58269317e9a7040da",
+   "turn": 15,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "30 × 100٪ = 3000٪",
+   "chat": "٪3000 = ٪100 × 30",
+   "line": "٪3000 = ٪100 × 30",
+   "ltr": "٪3000 = ٪100 × 30"
+  },
+  {
+   "hash": "83f337f881427ad58269317e9a7040da",
+   "turn": 15,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "(20٪ + 30٪) / 2 = 25٪",
+   "chat": "٪25 = 2 / (٪30 + ٪20)",
+   "line": "٪25 = 2 / (٪30 + ٪20)",
+   "ltr": "٪25 = 2 / (٪30 + ٪20)"
+  },
+  {
+   "hash": "83f337f881427ad58269317e9a7040da",
+   "turn": 15,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "30 × 250٪ = 7500٪",
+   "chat": "٪7500 = ٪250 × 30",
+   "line": "٪7500 = ٪250 × 30",
+   "ltr": "٪7500 = ٪250 × 30"
+  },
+  {
+   "hash": "83f337f881427ad58269317e9a7040da",
+   "turn": 15,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "3000٪ + 7500٪ = 10500٪",
+   "chat": "٪10500 = ٪7500 + ٪3000",
+   "line": "٪10500 = ٪7500 + ٪3000",
+   "ltr": "10500 = ٪7500 + ٪3000٪"
+  },
+  {
+   "hash": "83f337f881427ad58269317e9a7040da",
+   "turn": 15,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "10500٪ - 4000٪ = 6500٪",
+   "chat": "٪6500 = ٪4000 - ٪10500",
+   "line": "٪6500 = ٪4000 - ٪10500",
+   "ltr": "٪6500 = ٪4000 - ٪10500"
+  },
+  {
+   "hash": "0973200b3bc97216f47acd1195baf9f6",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۶۰ + ۷۵ = ۱۳۵",
+   "chat": "۱۳۵ = ۷۵ + ۶۰",
+   "line": "۱۳۵ = ۷۵ + ۶۰",
+   "ltr": "۱۳۵ = ۷۵ + ۶۰"
+  },
+  {
+   "hash": "ae78291f195f0aa474d0a4f91cbd188b",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۶۰ + ۷۵ = ۱۳۵",
+   "chat": "۱۳۵ = ۷۵ + ۶۰",
+   "line": "۱۳۵ = ۷۵ + ۶۰",
+   "ltr": "۱۳۵ = ۷۵ + ۶۰"
+  },
+  {
+   "hash": "f8a795a035f14e5d6405084a907b549e",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.6 * 5 = 3",
+   "chat": "3 = 5 * 0.6",
+   "line": "3 = 5 * 0.6",
+   "ltr": "3 = 5 * 0.6"
+  },
+  {
+   "hash": "f8a795a035f14e5d6405084a907b549e",
+   "turn": 1,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.2 * 5 = 1",
+   "chat": "1 = 5 * 0.2",
+   "line": "1 = 5 * 0.2",
+   "ltr": "1 = 5 * 0.2"
+  },
+  {
+   "hash": "f8a795a035f14e5d6405084a907b549e",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.0975 * 50 = 4.875",
+   "chat": "4.875 = 50 * 0.0975",
+   "line": "4.875 = 50 * 0.0975",
+   "ltr": "4.875 = 50 * 0.0975"
+  },
+  {
+   "hash": "f8a795a035f14e5d6405084a907b549e",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.333 * 50 = 16.65",
+   "chat": "16.65 = 50 * 0.333",
+   "line": "16.65 = 50 * 0.333",
+   "ltr": "16.65 = 50 * 0.333"
+  },
+  {
+   "hash": "f8a795a035f14e5d6405084a907b549e",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.6 * 16.65 = 9.99",
+   "chat": "9.99 = 16.65 * 0.6",
+   "line": "9.99 = 16.65 * 0.6",
+   "ltr": "9.99 = 16.65 * 0.6"
+  },
+  {
+   "hash": "f8a795a035f14e5d6405084a907b549e",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "0.2 * 16.65 = 3.33",
+   "chat": "3.33 = 16.65 * 0.2",
+   "line": "3.33 = 16.65 * 0.2",
+   "ltr": "3.33 = 16.65 * 0.2"
+  },
+  {
+   "hash": "f8a795a035f14e5d6405084a907b549e",
+   "turn": 9,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "95 - 4.9375 = 90.0625",
+   "chat": "90.0625 = 4.9375 - 95",
+   "line": "90.0625 = 4.9375 - 95",
+   "ltr": "90.0625 = 4.9375 - 95"
+  },
+  {
+   "hash": "add36aa2f293c6ccb323d71582297a82",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "(78 + 85 + 82 + 88 + 75) / 5 = 81.6",
+   "chat": "(78 + 85 + 82 + 88 + 75) / 5 = 81.6",
+   "line": "(78 + 85 + 82 + 88 + 75) / 5 = 81.6",
+   "ltr": "(78 + 85 + 82 + 88 + 75) / 5 = 81.6"
+  },
+  {
+   "hash": "add36aa2f293c6ccb323d71582297a82",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "(92 + 95 + 90 + 85 + 91) / 5 = 90.6",
+   "chat": "(92 + 95 + 90 + 85 + 91) / 5 = 90.6",
+   "line": "(92 + 95 + 90 + 85 + 91) / 5 = 90.6",
+   "ltr": "(92 + 95 + 90 + 85 + 91) / 5 = 90.6"
+  },
+  {
+   "hash": "add36aa2f293c6ccb323d71582297a82",
+   "turn": 3,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "(81 + 83 + 89 + 87 + 84) / 5 = 84.8",
+   "chat": "(81 + 83 + 89 + 87 + 84) / 5 = 84.8",
+   "line": "(81 + 83 + 89 + 87 + 84) / 5 = 84.8",
+   "ltr": "(81 + 83 + 89 + 87 + 84) / 5 = 84.8"
+  },
+  {
+   "hash": "add36aa2f293c6ccb323d71582297a82",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "(22 + 24 + 25 + 23 + 26) / 5 = 24",
+   "chat": "24 = 5 / (26 + 23 + 25 + 24 + 22)",
+   "line": "24 = 5 / (26 + 23 + 25 + 24 + 22)",
+   "ltr": "24 = 5 / (26 + 23 + 25 + 24 + 22)"
+  },
+  {
+   "hash": "add36aa2f293c6ccb323d71582297a82",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "(30 + 32 + 31 + 29 + 33) / 5 = 31",
+   "chat": "31 = 5 / (33 + 29 + 31 + 32 + 30)",
+   "line": "31 = 5 / (33 + 29 + 31 + 32 + 30)",
+   "ltr": "31 = 5 / (33 + 29 + 31 + 32 + 30)"
+  },
+  {
+   "hash": "add36aa2f293c6ccb323d71582297a82",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "(27 + 26 + 28 + 29 + 27) / 5 = 27.4",
+   "chat": "27.4 = 5 / (27 + 29 + 28 + 26 + 27)",
+   "line": "27.4 = 5 / (27 + 29 + 28 + 26 + 27)",
+   "ltr": "27.4 = 5 / (27 + 29 + 28 + 26 + 27)"
+  },
+  {
+   "hash": "add36aa2f293c6ccb323d71582297a82",
+   "turn": 5,
+   "model": "gpt-4o-2024-08-06",
+   "language": "Persian",
+   "sent": "15 - 3 = 12",
+   "chat": "12 = 3 - 15",
+   "line": "12 = 3 - 15",
+   "ltr": "12 = 3 - 15"
+  },
+  {
+   "hash": "0b692e6da3aa2df28084a1ff89e6522b",
+   "turn": 15,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "4 * 0.5 = 2",
+   "chat": "4 * 0.5 = 2",
+   "line": "4 * 0.5 = 2",
+   "ltr": "4 * 0.5 = 2"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۲ × ۱،۰۰۰،۰۰۰ = ۲،۰۰۰،۰۰۰",
+   "chat": "۲،۰۰۰،۰۰۰ = ۱،۰۰۰،۰۰۰ × ۲",
+   "line": "۲،۰۰۰،۰۰۰ = ۱،۰۰۰،۰۰۰ × ۲",
+   "ltr": "۲،۰۰۰،۰۰۰ = ۱،۰۰۰،۰۰۰ × ۲"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۳ × ۱۰۰،۰۰۰ = ۳۰۰،۰۰۰",
+   "chat": "۳۰۰،۰۰۰ = ۱۰۰،۰۰۰ × ۳",
+   "line": "۳۰۰،۰۰۰ = ۱۰۰،۰۰۰ × ۳",
+   "ltr": "۳۰۰،۰۰۰ = ۱۰۰،۰۰۰ × ۳"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۵ × ۱۰،۰۰۰ = ۵۰،۰۰۰",
+   "chat": "۵۰،۰۰۰ = ۱۰،۰۰۰ × ۵",
+   "line": "۵۰،۰۰۰ = ۱۰،۰۰۰ × ۵",
+   "ltr": "۵۰،۰۰۰ = ۱۰،۰۰۰ × ۵"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۶ × ۱،۰۰۰ = ۶،۰۰۰",
+   "chat": "۶،۰۰۰ = ۱،۰۰۰ × ۶",
+   "line": "۶،۰۰۰ = ۱،۰۰۰ × ۶",
+   "ltr": "۶،۰۰۰ = ۱،۰۰۰ × ۶"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۴ × ۱۰۰ = ۴۰۰",
+   "chat": "۴۰۰ = ۱۰۰ × ۴",
+   "line": "۴۰۰ = ۱۰۰ × ۴",
+   "ltr": "۴۰۰ = ۱۰۰ × ۴"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۷ × ۱۰ = ۷۰",
+   "chat": "۷۰ = ۱۰ × ۷",
+   "line": "۷۰ = ۱۰ × ۷",
+   "ltr": "۷۰ = ۱۰ × ۷"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۱ × ۱ = ۱",
+   "chat": "۱ = ۱ × ۱",
+   "line": "۱ = ۱ × ۱",
+   "ltr": "۱ = ۱ × ۱"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۵ × ۱،۰۰۰،۰۰۰ = ۵،۰۰۰،۰۰۰",
+   "chat": "۵،۰۰۰،۰۰۰ = ۱،۰۰۰،۰۰۰ × ۵",
+   "line": "۵،۰۰۰،۰۰۰ = ۱،۰۰۰،۰۰۰ × ۵",
+   "ltr": "۵،۰۰۰،۰۰۰ = ۱،۰۰۰،۰۰۰ × ۵"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۴ × ۱۰۰،۰۰۰ = ۴۰۰،۰۰۰",
+   "chat": "۴۰۰،۰۰۰ = ۱۰۰،۰۰۰ × ۴",
+   "line": "۴۰۰،۰۰۰ = ۱۰۰،۰۰۰ × ۴",
+   "ltr": "۴۰۰،۰۰۰ = ۱۰۰،۰۰۰ × ۴"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۸ × ۱۰،۰۰۰ = ۸۰،۰۰۰",
+   "chat": "۸۰،۰۰۰ = ۱۰،۰۰۰ × ۸",
+   "line": "۸۰،۰۰۰ = ۱۰،۰۰۰ × ۸",
+   "ltr": "۸۰،۰۰۰ = ۱۰،۰۰۰ × ۸"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۲ × ۱،۰۰۰ = ۲،۰۰۰",
+   "chat": "۲،۰۰۰ = ۱،۰۰۰ × ۲",
+   "line": "۲،۰۰۰ = ۱،۰۰۰ × ۲",
+   "ltr": "۲،۰۰۰ = ۱،۰۰۰ × ۲"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۱ × ۱۰۰ = ۱۰۰",
+   "chat": "۱۰۰ = ۱۰۰ × ۱",
+   "line": "۱۰۰ = ۱۰۰ × ۱",
+   "ltr": "۱۰۰ = ۱۰۰ × ۱"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۹ × ۱۰ = ۹۰",
+   "chat": "۹۰ = ۱۰ × ۹",
+   "line": "۹۰ = ۱۰ × ۹",
+   "ltr": "۹۰ = ۱۰ × ۹"
+  },
+  {
+   "hash": "8d82b082c22e9fa75c33f23cfbd5afa2",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "۶ × ۱ = ۶",
+   "chat": "۶ = ۱ × ۶",
+   "line": "۶ = ۱ × ۶",
+   "ltr": "۶ = ۱ × ۶"
+  },
+  {
+   "hash": "a00b31bf5c78313d4ff1f455d07ba14c",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۴۶۷ = ۴۰۰ + ۶۰ + ۷",
+   "chat": "۷ + ۶۰ + ۴۰۰ = ۴۶۷",
+   "line": "۷ + ۶۰ + ۴۰۰ = ۴۶۷",
+   "ltr": "۷ + ۶۰ + ۴۰۰ = ۴۶۷"
+  },
+  {
+   "hash": "a00b31bf5c78313d4ff1f455d07ba14c",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۵۳۲۹ = ۵,۰۰۰ + ۳۰۰ + ۲۰ + ۹",
+   "chat": "۹ + ۲۰ + ۳۰۰ + ۵,۰۰۰ = ۵۳۲۹",
+   "line": "۹ + ۲۰ + ۳۰۰ + ۵,۰۰۰ = ۵۳۲۹",
+   "ltr": "۹ + ۲۰ + ۳۰۰ + ۵,۰۰۰ = ۵۳۲۹"
+  },
+  {
+   "hash": "a00b31bf5c78313d4ff1f455d07ba14c",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۷۰۰ + ۱۴ + ۱ = ۷۱۵",
+   "chat": "۷۱۵ = ۱ + ۱۴ + ۷۰۰",
+   "line": "۷۰۰ + ۱۴ + ۱ = ۷۱۵",
+   "ltr": "۷۰۰ + ۱۴ + ۱ = ۷۱۵"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/4 + 1/5 = 77/60 = 1 + 17/60",
+   "chat": "17/60 + 1 = 77/60 = 1/5 + 1/4 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/4 + 1/5 = 77/60 = 1 + 17/60",
+   "ltr": "1/2 + 1/3 + 1/4 + 1/5 = 77/60 = 1 + 17/60"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/4 + 1/8 = 29/24 = 1 + 5/24",
+   "chat": "5/24 + 1 = 29/24 = 1/8 + 1/4 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/4 + 1/8 = 29/24 = 1 + 5/24",
+   "ltr": "1/2 + 1/3 + 1/4 + 1/8 = 29/24 = 1 + 5/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/4 + 2/3 = 21/12 = 1 + 9/12 = 1 + 3/4",
+   "chat": "3/4 + 1 = 9/12 + 1 = 21/12 = 2/3 + 1/4 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/4 + 2/3 = 21/12 = 1 + 9/12 = 1 + 3/4",
+   "ltr": "1/2 + 1/3 + 1/4 + 2/3 = 21/12 = 1 + 9/12 = 1 + 3/4"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/5 + 1/8 = 139/120 = 1 + 19/120",
+   "chat": "19/120 + 1 = 139/120 = 1/8 + 1/5 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/5 + 1/8 = 139/120 = 1 + 19/120",
+   "ltr": "1/2 + 1/3 + 1/5 + 1/8 = 139/120 = 1 + 19/120"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/5 + 2/3 = 17/10 = 1 + 7/10",
+   "chat": "7/10 + 1 = 17/10 = 2/3 + 1/5 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/5 + 2/3 = 17/10 = 1 + 7/10",
+   "ltr": "1/2 + 1/3 + 1/5 + 2/3 = 17/10 = 1 + 7/10"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/8 + 2/3 = 1 + 5/8",
+   "chat": "5/8 + 1 = 2/3 + 1/8 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/8 + 2/3 = 1 + 5/8",
+   "ltr": "1/2 + 1/3 + 1/8 + 2/3 = 1 + 5/8"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/4 + 1/5 + 1/8 = 43/40 = 1 + 3/40",
+   "chat": "3/40 + 1 = 43/40 = 1/8 + 1/5 + 1/4 + 1/2",
+   "line": "1/2 + 1/4 + 1/5 + 1/8 = 43/40 = 1 + 3/40",
+   "ltr": "1/2 + 1/4 + 1/5 + 1/8 = 43/40 = 1 + 3/40"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/4 + 1/5 + 2/3 = 97/60 = 1 + 37/60",
+   "chat": "37/60 + 1 = 97/60 = 2/3 + 1/5 + 1/4 + 1/2",
+   "line": "1/2 + 1/4 + 1/5 + 2/3 = 97/60 = 1 + 37/60",
+   "ltr": "1/2 + 1/4 + 1/5 + 2/3 = 97/60 = 1 + 37/60"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/4 + 1/8 + 2/3 = 37/24 = 1 + 13/24",
+   "chat": "13/24 + 1 = 37/24 = 2/3 + 1/8 + 1/4 + 1/2",
+   "line": "1/2 + 1/4 + 1/8 + 2/3 = 37/24 = 1 + 13/24",
+   "ltr": "1/2 + 1/4 + 1/8 + 2/3 = 37/24 = 1 + 13/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/5 + 1/8 + 2/3 = 179/120 = 1 + 59/120",
+   "chat": "59/120 + 1 = 179/120 = 2/3 + 1/8 + 1/5 + 1/2",
+   "line": "1/2 + 1/5 + 1/8 + 2/3 = 179/120 = 1 + 59/120",
+   "ltr": "1/2 + 1/5 + 1/8 + 2/3 = 179/120 = 1 + 59/120"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/4 + 1/5 + 1/8 = 109/120",
+   "chat": "109/120 = 1/8 + 1/5 + 1/4 + 1/3",
+   "line": "1/3 + 1/4 + 1/5 + 1/8 = 109/120",
+   "ltr": "1/3 + 1/4 + 1/5 + 1/8 = 109/120"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/4 + 1/5 + 2/3 = 1 + 9/20",
+   "chat": "9/20 + 1 = 2/3 + 1/5 + 1/4 + 1/3",
+   "line": "1/3 + 1/4 + 1/5 + 2/3 = 1 + 9/20",
+   "ltr": "1/3 + 1/4 + 1/5 + 2/3 = 1 + 9/20"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/4 + 1/8 + 2/3 = 1 + 3/8",
+   "chat": "3/8 + 1 = 2/3 + 1/8 + 1/4 + 1/3",
+   "line": "1/3 + 1/4 + 1/8 + 2/3 = 1 + 3/8",
+   "ltr": "1/3 + 1/4 + 1/8 + 2/3 = 1 + 3/8"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/5 + 1/8 + 2/3 = 1 + 13/40",
+   "chat": "13/40 + 1 = 2/3 + 1/8 + 1/5 + 1/3",
+   "line": "1/3 + 1/5 + 1/8 + 2/3 = 1 + 13/40",
+   "ltr": "1/3 + 1/5 + 1/8 + 2/3 = 1 + 13/40"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/4 + 1/5 + 1/8 + 2/3 = 1 + 29/120",
+   "chat": "29/120 + 1 = 2/3 + 1/8 + 1/5 + 1/4",
+   "line": "1/4 + 1/5 + 1/8 + 2/3 = 1 + 29/120",
+   "ltr": "1/4 + 1/5 + 1/8 + 2/3 = 1 + 29/120"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/4 + 1/6 = 1 + 1/4",
+   "chat": "1/4 + 1 = 1/6 + 1/4 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/4 + 1/6 = 1 + 1/4",
+   "ltr": "1/2 + 1/3 + 1/4 + 1/6 = 1 + 1/4"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/5 + 1/6 = 1 + 1/5",
+   "chat": "1/5 + 1 = 1/6 + 1/5 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/5 + 1/6 = 1 + 1/5",
+   "ltr": "1/2 + 1/3 + 1/5 + 1/6 = 1 + 1/5"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/8 + 1/6 = 1 + 1/8",
+   "chat": "1/8 + 1 = 1/6 + 1/8 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/8 + 1/6 = 1 + 1/8",
+   "ltr": "1/2 + 1/3 + 1/8 + 1/6 = 1 + 1/8"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 2/3 + 1/6 = 1 + 2/3",
+   "chat": "2/3 + 1 = 1/6 + 2/3 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 2/3 + 1/6 = 1 + 2/3",
+   "ltr": "1/2 + 1/3 + 2/3 + 1/6 = 1 + 2/3"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/4 + 1/5 + 1/6 = 1 + 7/60",
+   "chat": "7/60 + 1 = 1/6 + 1/5 + 1/4 + 1/2",
+   "line": "1/2 + 1/4 + 1/5 + 1/6 = 1 + 7/60",
+   "ltr": "1/2 + 1/4 + 1/5 + 1/6 = 1 + 7/60"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/4 + 1/8 + 1/6 = 1 + 1/24",
+   "chat": "1/24 + 1 = 1/6 + 1/8 + 1/4 + 1/2",
+   "line": "1/2 + 1/4 + 1/8 + 1/6 = 1 + 1/24",
+   "ltr": "1/2 + 1/4 + 1/8 + 1/6 = 1 + 1/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/4 + 2/3 + 1/6 = 1 + 7/12",
+   "chat": "7/12 + 1 = 1/6 + 2/3 + 1/4 + 1/2",
+   "line": "1/2 + 1/4 + 2/3 + 1/6 = 1 + 7/12",
+   "ltr": "1/2 + 1/4 + 2/3 + 1/6 = 1 + 7/12"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/5 + 1/8 + 1/6 = 119/120",
+   "chat": "119/120 = 1/6 + 1/8 + 1/5 + 1/2",
+   "line": "1/2 + 1/5 + 1/8 + 1/6 = 119/120",
+   "ltr": "1/2 + 1/5 + 1/8 + 1/6 = 119/120"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/5 + 2/3 + 1/6 = 1 + 8/15",
+   "chat": "8/15 + 1 = 1/6 + 2/3 + 1/5 + 1/2",
+   "line": "1/2 + 1/5 + 2/3 + 1/6 = 1 + 8/15",
+   "ltr": "1/2 + 1/5 + 2/3 + 1/6 = 1 + 8/15"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/8 + 2/3 + 1/6 = 1 + 11/24",
+   "chat": "11/24 + 1 = 1/6 + 2/3 + 1/8 + 1/2",
+   "line": "1/2 + 1/8 + 2/3 + 1/6 = 1 + 11/24",
+   "ltr": "1/2 + 1/8 + 2/3 + 1/6 = 1 + 11/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/4 + 1/5 + 1/6 = 19/20",
+   "chat": "19/20 = 1/6 + 1/5 + 1/4 + 1/3",
+   "line": "1/3 + 1/4 + 1/5 + 1/6 = 19/20",
+   "ltr": "1/3 + 1/4 + 1/5 + 1/6 = 19/20"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/4 + 1/8 + 1/6 = 7/8",
+   "chat": "7/8 = 1/6 + 1/8 + 1/4 + 1/3",
+   "line": "1/3 + 1/4 + 1/8 + 1/6 = 7/8",
+   "ltr": "1/3 + 1/4 + 1/8 + 1/6 = 7/8"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/4 + 2/3 + 1/6 = 1 + 5/12",
+   "chat": "5/12 + 1 = 1/6 + 2/3 + 1/4 + 1/3",
+   "line": "1/3 + 1/4 + 2/3 + 1/6 = 1 + 5/12",
+   "ltr": "1/3 + 1/4 + 2/3 + 1/6 = 1 + 5/12"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/5 + 1/8 + 1/6 = 33/40",
+   "chat": "33/40 = 1/6 + 1/8 + 1/5 + 1/3",
+   "line": "1/3 + 1/5 + 1/8 + 1/6 = 33/40",
+   "ltr": "1/3 + 1/5 + 1/8 + 1/6 = 33/40"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/5 + 2/3 + 1/6 = 1 + 11/30",
+   "chat": "11/30 + 1 = 1/6 + 2/3 + 1/5 + 1/3",
+   "line": "1/3 + 1/5 + 2/3 + 1/6 = 1 + 11/30",
+   "ltr": "1/3 + 1/5 + 2/3 + 1/6 = 1 + 11/30"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/8 + 2/3 + 1/6 = 1 + 7/24",
+   "chat": "7/24 + 1 = 1/6 + 2/3 + 1/8 + 1/3",
+   "line": "1/3 + 1/8 + 2/3 + 1/6 = 1 + 7/24",
+   "ltr": "1/3 + 1/8 + 2/3 + 1/6 = 1 + 7/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/4 + 1/5 + 1/8 + 1/6 = 89/120",
+   "chat": "89/120 = 1/6 + 1/8 + 1/5 + 1/4",
+   "line": "1/4 + 1/5 + 1/8 + 1/6 = 89/120",
+   "ltr": "1/4 + 1/5 + 1/8 + 1/6 = 89/120"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/4 + 1/5 + 2/3 + 1/6 = 1 + 17/60",
+   "chat": "17/60 + 1 = 1/6 + 2/3 + 1/5 + 1/4",
+   "line": "1/4 + 1/5 + 2/3 + 1/6 = 1 + 17/60",
+   "ltr": "1/4 + 1/5 + 2/3 + 1/6 = 1 + 17/60"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/4 + 1/8 + 2/3 + 1/6 = 1 + 5/24",
+   "chat": "5/24 + 1 = 1/6 + 2/3 + 1/8 + 1/4",
+   "line": "1/4 + 1/8 + 2/3 + 1/6 = 1 + 5/24",
+   "ltr": "1/4 + 1/8 + 2/3 + 1/6 = 1 + 5/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/5 + 1/8 + 2/3 + 1/6 = 1 + 19/120",
+   "chat": "19/120 + 1 = 1/6 + 2/3 + 1/8 + 1/5",
+   "line": "1/5 + 1/8 + 2/3 + 1/6 = 1 + 19/120",
+   "ltr": "1/5 + 1/8 + 2/3 + 1/6 = 1 + 19/120"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/3 + 1/6 + 1/6 = 1 + 1/6",
+   "chat": "1/6 + 1 = 1/6 + 1/6 + 1/3 + 1/2",
+   "line": "1/2 + 1/3 + 1/6 + 1/6 = 1 + 1/6",
+   "ltr": "1/2 + 1/3 + 1/6 + 1/6 = 1 + 1/6"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/4 + 1/6 + 1/6 = 1 + 1/12",
+   "chat": "1/12 + 1 = 1/6 + 1/6 + 1/4 + 1/2",
+   "line": "1/2 + 1/4 + 1/6 + 1/6 = 1 + 1/12",
+   "ltr": "1/2 + 1/4 + 1/6 + 1/6 = 1 + 1/12"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/5 + 1/6 + 1/6 = 1 + 1/30",
+   "chat": "1/30 + 1 = 1/6 + 1/6 + 1/5 + 1/2",
+   "line": "1/2 + 1/5 + 1/6 + 1/6 = 1 + 1/30",
+   "ltr": "1/2 + 1/5 + 1/6 + 1/6 = 1 + 1/30"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 1/8 + 1/6 + 1/6 = 23/24",
+   "chat": "23/24 = 1/6 + 1/6 + 1/8 + 1/2",
+   "line": "1/2 + 1/8 + 1/6 + 1/6 = 23/24",
+   "ltr": "1/2 + 1/8 + 1/6 + 1/6 = 23/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/2 + 2/3 + 1/6 + 1/6 = 1 + 1/2",
+   "chat": "1/2 + 1 = 1/6 + 1/6 + 2/3 + 1/2",
+   "line": "1/2 + 2/3 + 1/6 + 1/6 = 1 + 1/2",
+   "ltr": "1/2 + 2/3 + 1/6 + 1/6 = 1 + 1/2"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/4 + 1/6 + 1/6 = 11/12",
+   "chat": "11/12 = 1/6 + 1/6 + 1/4 + 1/3",
+   "line": "1/3 + 1/4 + 1/6 + 1/6 = 11/12",
+   "ltr": "1/3 + 1/4 + 1/6 + 1/6 = 11/12"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/5 + 1/6 + 1/6 = 13/15",
+   "chat": "13/15 = 1/6 + 1/6 + 1/5 + 1/3",
+   "line": "1/3 + 1/5 + 1/6 + 1/6 = 13/15",
+   "ltr": "1/3 + 1/5 + 1/6 + 1/6 = 13/15"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 1/8 + 1/6 + 1/6 = 19/24",
+   "chat": "19/24 = 1/6 + 1/6 + 1/8 + 1/3",
+   "line": "1/3 + 1/8 + 1/6 + 1/6 = 19/24",
+   "ltr": "1/3 + 1/8 + 1/6 + 1/6 = 19/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/3 + 2/3 + 1/6 + 1/6 = 1 + 1/3",
+   "chat": "1/3 + 1 = 1/6 + 1/6 + 2/3 + 1/3",
+   "line": "1/3 + 2/3 + 1/6 + 1/6 = 1 + 1/3",
+   "ltr": "1/3 + 2/3 + 1/6 + 1/6 = 1 + 1/3"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/4 + 1/5 + 1/6 + 1/6 = 47/60",
+   "chat": "47/60 = 1/6 + 1/6 + 1/5 + 1/4",
+   "line": "1/4 + 1/5 + 1/6 + 1/6 = 47/60",
+   "ltr": "1/4 + 1/5 + 1/6 + 1/6 = 47/60"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/4 + 1/8 + 1/6 + 1/6 = 17/24",
+   "chat": "17/24 = 1/6 + 1/6 + 1/8 + 1/4",
+   "line": "1/4 + 1/8 + 1/6 + 1/6 = 17/24",
+   "ltr": "1/4 + 1/8 + 1/6 + 1/6 = 17/24"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/4 + 2/3 + 1/6 + 1/6 = 1 + 1/4",
+   "chat": "1/4 + 1 = 1/6 + 1/6 + 2/3 + 1/4",
+   "line": "1/4 + 2/3 + 1/6 + 1/6 = 1 + 1/4",
+   "ltr": "1/4 + 2/3 + 1/6 + 1/6 = 1 + 1/4"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/5 + 1/8 + 1/6 + 1/6 = 79/120",
+   "chat": "79/120 = 1/6 + 1/6 + 1/8 + 1/5",
+   "line": "1/5 + 1/8 + 1/6 + 1/6 = 79/120",
+   "ltr": "1/5 + 1/8 + 1/6 + 1/6 = 79/120"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/5 + 2/3 + 1/6 + 1/6 = 1 + 1/5",
+   "chat": "1/5 + 1 = 1/6 + 1/6 + 2/3 + 1/5",
+   "line": "1/5 + 2/3 + 1/6 + 1/6 = 1 + 1/5",
+   "ltr": "1/5 + 2/3 + 1/6 + 1/6 = 1 + 1/5"
+  },
+  {
+   "hash": "89a9f431f5920d08dbbd66c6b3d3e854",
+   "turn": 1,
+   "model": "o1-preview-2024-09-12",
+   "language": "Persian",
+   "sent": "1/8 + 2/3 + 1/6 + 1/6 = 1 + 1/8",
+   "chat": "1/8 + 1 = 1/6 + 1/6 + 2/3 + 1/8",
+   "line": "1/8 + 2/3 + 1/6 + 1/6 = 1 + 1/8",
+   "ltr": "1/8 + 2/3 + 1/6 + 1/6 = 1 + 1/8"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 25 = 250",
+   "chat": "250 = 25 × 10",
+   "line": "250 = 25 × 10",
+   "ltr": "10 × 25 = 250"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 30 = 300",
+   "chat": "300 = 30 × 10",
+   "line": "300 = 30 × 10",
+   "ltr": "10 × 30 = 300"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "20 × 1 = 20",
+   "chat": "20 = 1 × 20",
+   "line": "20 = 1 × 20",
+   "ltr": "20 × 1 = 20"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "20 × 0.5 = 10",
+   "chat": "10 = 0.5 × 20",
+   "line": "10 = 0.5 × 20",
+   "ltr": "20 × 0.5 = 10"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "2% × 35 = 0.7",
+   "chat": "0.7 = 35 × %2",
+   "line": "0.7 = 35 × %2",
+   "ltr": "0.7 = 35 × %2"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 0.7 = 7",
+   "chat": "7 = 0.7 × 10",
+   "line": "7 = 0.7 × 10",
+   "ltr": "10 × 0.7 = 7"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "2% × 45 = 0.9",
+   "chat": "0.9 = 45 × %2",
+   "line": "0.9 = 45 × %2",
+   "ltr": "0.9 = 45 × %2"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 0.9 = 9",
+   "chat": "9 = 0.9 × 10",
+   "line": "9 = 0.9 × 10",
+   "ltr": "10 × 0.9 = 9"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "23% × 40 = 9.2",
+   "chat": "9.2 = 40 × %23",
+   "line": "9.2 = 40 × %23",
+   "ltr": "9.2 = 40 × %23"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "700,200,000 ÷ 20 = 35,010,000",
+   "chat": "35,010,000 = 20 ÷ 700,200,000",
+   "line": "35,010,000 = 20 ÷ 700,200,000",
+   "ltr": "700,200,000 ÷ 20 = 35,010,000"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 25 = 250",
+   "chat": "250 = 25 × 10",
+   "line": "250 = 25 × 10",
+   "ltr": "250 = 25 × 10"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 30 = 300",
+   "chat": "300 = 30 × 10",
+   "line": "300 = 30 × 10",
+   "ltr": "300 = 30 × 10"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "20 × 1 = 20",
+   "chat": "20 = 1 × 20",
+   "line": "20 = 1 × 20",
+   "ltr": "20 × 1 = 20"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "20 × 0.5 = 10",
+   "chat": "10 = 0.5 × 20",
+   "line": "10 = 0.5 × 20",
+   "ltr": "20 × 0.5 = 10"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "120 × 0.02 = 2.4",
+   "chat": "2.4 = 0.02 × 120",
+   "line": "2.4 = 0.02 × 120",
+   "ltr": "2.4 = 0.02 × 120"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 2.4 = 24",
+   "chat": "24 = 2.4 × 10",
+   "line": "24 = 2.4 × 10",
+   "ltr": "24 = 2.4 × 10"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "180 × 0.02 = 3.6",
+   "chat": "3.6 = 0.02 × 180",
+   "line": "3.6 = 0.02 × 180",
+   "ltr": "3.6 = 0.02 × 180"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 3.6 = 36",
+   "chat": "36 = 3.6 × 10",
+   "line": "36 = 3.6 × 10",
+   "ltr": "36 = 3.6 × 10"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "749,200,000 ÷ 20 = 37,460,000",
+   "chat": "37,460,000 = 20 ÷ 749,200,000",
+   "line": "37,460,000 = 20 ÷ 749,200,000",
+   "ltr": "749,200,000 ÷ 20 = 37,460,000"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "3,000,000,000 - 749,200,000 = 2,250,800,000",
+   "chat": "2,250,800,000 = 749,200,000 - 3,000,000,000",
+   "line": "2,250,800,000 = 749,200,000 - 3,000,000,000",
+   "ltr": "3,000,000,000 - 749,200,000 = 2,250,800,000"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "120 - 37.46 = 82.54",
+   "chat": "82.54 = 37.46 - 120",
+   "line": "82.54 = 37.46 - 120",
+   "ltr": "82.54 = 37.46 - 120"
+  },
+  {
+   "hash": "4fdc67820ee5e22f49410932bdf16614",
+   "turn": 9,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "180 - 37.46 = 142.54",
+   "chat": "142.54 = 37.46 - 180",
+   "line": "142.54 = 37.46 - 180",
+   "ltr": "142.54 = 37.46 - 180"
+  },
+  {
+   "hash": "d30210c61b2055eaa72cb7df98cf46c5",
+   "turn": 31,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "6+6+0=12",
+   "chat": "12=0+6+6",
+   "line": "12=0+6+6",
+   "ltr": "12=0+6+6"
+  },
+  {
+   "hash": "d30210c61b2055eaa72cb7df98cf46c5",
+   "turn": 31,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "1+2=3",
+   "chat": "3=2+1",
+   "line": "3=2+1",
+   "ltr": "3=2+1"
+  },
+  {
+   "hash": "d30210c61b2055eaa72cb7df98cf46c5",
+   "turn": 31,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "1+9=10",
+   "chat": "10=9+1",
+   "line": "10=9+1",
+   "ltr": "10=9+1"
+  },
+  {
+   "hash": "d30210c61b2055eaa72cb7df98cf46c5",
+   "turn": 31,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "2+6+2 = 10",
+   "chat": "10 = 2+6+2",
+   "line": "10 = 2+6+2",
+   "ltr": "10 = 2+6+2"
+  },
+  {
+   "hash": "d30210c61b2055eaa72cb7df98cf46c5",
+   "turn": 39,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "40 + 8 + 40 + 4 = 92",
+   "chat": "92 = 4 + 40 + 8 + 40",
+   "line": "92 = 4 + 40 + 8 + 40",
+   "ltr": "92 = 4 + 40 + 8 + 40"
+  },
+  {
+   "hash": "d30210c61b2055eaa72cb7df98cf46c5",
+   "turn": 39,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "60 + 3 + 1 + 4 = 68",
+   "chat": "68 = 4 + 1 + 3 + 60",
+   "line": "68 = 4 + 1 + 3 + 60",
+   "ltr": "68 = 4 + 1 + 3 + 60"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۵ + ۱ + ۳۰۰ + ۴۰ = ۳۴۶",
+   "chat": "۳۴۶ = ۴۰ + ۳۰۰ + ۱ + ۵",
+   "line": "۳۴۶ = ۴۰ + ۳۰۰ + ۱ + ۵",
+   "ltr": "۳۴۶ = ۴۰ + ۳۰۰ + ۱ + ۵"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۴۰ + ۵ + ۶۰ + ۱ = ۱۰۶",
+   "chat": "۱۰۶ = ۱ + ۶۰ + ۵ + ۴۰",
+   "line": "۱۰۶ = ۱ + ۶۰ + ۵ + ۴۰",
+   "ltr": "۱۰۶ = ۱ + ۶۰ + ۵ + ۴۰"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۳۴۶ - ۱۰۶ = ۲۴۰",
+   "chat": "۲۴۰ = ۱۰۶ - ۳۴۶",
+   "line": "۳۴۶ - ۱۰۶ = ۲۴۰",
+   "ltr": "۳۴۶ - ۱۰۶ = ۲۴۰"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۳۴۶ + ۱۰۶ = ۴۵۲",
+   "chat": "۴۵۲ = ۱۰۶ + ۳۴۶",
+   "line": "۳۴۶ + ۱۰۶ = ۴۵۲",
+   "ltr": "۳۴۶ + ۱۰۶ = ۴۵۲"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۳+۰ = ۳",
+   "chat": "۳ = ۰+۳",
+   "line": "۳ = ۰+۳",
+   "ltr": "۳ = ۰+۳"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۱+۳+۷+۰+۳+۸ = ۲۲",
+   "chat": "۲۲ = ۸+۳+۰+۷+۳+۱",
+   "line": "۲۲ = ۸+۳+۰+۷+۳+۱",
+   "ltr": "۲۲ = ۸+۳+۰+۷+۳+۱"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۲+۲ = ۴",
+   "chat": "۴ = ۲+۲",
+   "line": "۴ = ۲+۲",
+   "ltr": "۴ = ۲+۲"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۳۴۶ + ۱۰۶ = ۴۵۲",
+   "chat": "۴۵۲ = ۱۰۶ + ۳۴۶",
+   "line": "۴۵۲ = ۱۰۶ + ۳۴۶",
+   "ltr": "۴۵۲ = ۱۰۶ + ۳۴۶"
+  },
+  {
+   "hash": "b01a8f289e7d99b3221e06d8d802d507",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۳۴۶ - ۱۰۶ = ۲۴۰",
+   "chat": "۲۴۰ = ۱۰۶ - ۳۴۶",
+   "line": "۲۴۰ = ۱۰۶ - ۳۴۶",
+   "ltr": "۲۴۰ = ۱۰۶ - ۳۴۶"
+  },
+  {
+   "hash": "f0fd45027e56d4a055eeed2e64a98494",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "40 + 8 + 40 + 4 = 92",
+   "chat": "92 = 4 + 40 + 8 + 40",
+   "line": "92 = 4 + 40 + 8 + 40",
+   "ltr": "92 = 4 + 40 + 8 + 40"
+  },
+  {
+   "hash": "f0fd45027e56d4a055eeed2e64a98494",
+   "turn": 5,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "40 + 8 + 40 + 4 + 40 + 5 + 4 + 10 = 151",
+   "chat": "151 = 10 + 4 + 5 + 40 + 4 + 40 + 8 + 40",
+   "line": "151 = 10 + 4 + 5 + 40 + 4 + 40 + 8 + 40",
+   "ltr": "151 = 10 + 4 + 5 + 40 + 4 + 40 + 8 + 40"
+  },
+  {
+   "hash": "f0fd45027e56d4a055eeed2e64a98494",
+   "turn": 5,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "40 + 10 + 50 + 1 = 101",
+   "chat": "101 = 1 + 50 + 10 + 40",
+   "line": "101 = 1 + 50 + 10 + 40",
+   "ltr": "101 = 1 + 50 + 10 + 40"
+  },
+  {
+   "hash": "f0fd45027e56d4a055eeed2e64a98494",
+   "turn": 5,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "151 + 101 = 252",
+   "chat": "252 = 101 + 151",
+   "line": "252 = 101 + 151",
+   "ltr": "252 = 101 + 151"
+  },
+  {
+   "hash": "f0fd45027e56d4a055eeed2e64a98494",
+   "turn": 5,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "252 ÷ 4 = 63",
+   "chat": "63 = 4 ÷ 252",
+   "line": "63 = 4 ÷ 252",
+   "ltr": "252 ÷ 4 = 63"
+  },
+  {
+   "hash": "48100984e87a97b8bdea67cc41f7bc35",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۶ + ۹ + ۸ + ۲ + ۷ = ۳۲",
+   "chat": "۳۲ = ۷ + ۲ + ۸ + ۹ + ۶",
+   "line": "۳۲ = ۷ + ۲ + ۸ + ۹ + ۶",
+   "ltr": "۳۲ = ۷ + ۲ + ۸ + ۹ + ۶"
+  },
+  {
+   "hash": "48100984e87a97b8bdea67cc41f7bc35",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۶ + ۹ + ۸ + ۴ + ۷ = ۳۴",
+   "chat": "۳۴ = ۷ + ۴ + ۸ + ۹ + ۶",
+   "line": "۳۴ = ۷ + ۴ + ۸ + ۹ + ۶",
+   "ltr": "۳۴ = ۷ + ۴ + ۸ + ۹ + ۶"
+  },
+  {
+   "hash": "48100984e87a97b8bdea67cc41f7bc35",
+   "turn": 1,
+   "model": "o1-mini-2024-09-12",
+   "language": "Persian",
+   "sent": "۴ + ۱ + ۸ + ۲ + ۳ = ۱۸",
+   "chat": "۱۸ = ۳ + ۲ + ۸ + ۱ + ۴",
+   "line": "۱۸ = ۳ + ۲ + ۸ + ۱ + ۴",
+   "ltr": "۱۸ = ۳ + ۲ + ۸ + ۱ + ۴"
+  },
+  {
+   "hash": "e98adc0c8ec346640aa42bebd53df861",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "40 + 5 + 60 + 1 = 106",
+   "chat": "106 = 1 + 60 + 5 + 40",
+   "line": "40 + 5 + 60 + 1 = 106",
+   "ltr": "40 + 5 + 60 + 1 = 106"
+  },
+  {
+   "hash": "e98adc0c8ec346640aa42bebd53df861",
+   "turn": 11,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "1 + 0 + 6 = 7",
+   "chat": "7 = 6 + 0 + 1",
+   "line": "1 + 0 + 6 = 7",
+   "ltr": "1 + 0 + 6 = 7"
+  },
+  {
+   "hash": "e98adc0c8ec346640aa42bebd53df861",
+   "turn": 13,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "3 + 0 = 3",
+   "chat": "3 = 0 + 3",
+   "line": "3 + 0 = 3",
+   "ltr": "3 + 0 = 3"
+  },
+  {
+   "hash": "e98adc0c8ec346640aa42bebd53df861",
+   "turn": 25,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "۱ + ۱ + ۴ = ۶",
+   "chat": "۶ = ۴ + ۱ + ۱",
+   "line": "۶ = ۴ + ۱ + ۱",
+   "ltr": "۶ = ۴ + ۱ + ۱"
+  },
+  {
+   "hash": "bea25b6cdc5da3393fbd655e5044e1b7",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "2 * 3 * 5 = 30",
+   "chat": "30 = 5 * 3 * 2",
+   "line": "30 = 5 * 3 * 2",
+   "ltr": "2 * 3 * 5 = 30"
+  },
+  {
+   "hash": "bea25b6cdc5da3393fbd655e5044e1b7",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "2 * 3 * 7 = 42",
+   "chat": "42 = 7 * 3 * 2",
+   "line": "42 = 7 * 3 * 2",
+   "ltr": "2 * 3 * 7 = 42"
+  },
+  {
+   "hash": "bea25b6cdc5da3393fbd655e5044e1b7",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "2 * 5 * 7 = 70",
+   "chat": "70 = 7 * 5 * 2",
+   "line": "70 = 7 * 5 * 2",
+   "ltr": "2 * 5 * 7 = 70"
+  },
+  {
+   "hash": "bea25b6cdc5da3393fbd655e5044e1b7",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "3 * 5 * 7 = 105",
+   "chat": "105 = 7 * 5 * 3",
+   "line": "105 = 7 * 5 * 3",
+   "ltr": "3 * 5 * 7 = 105"
+  },
+  {
+   "hash": "7ac49041094f3c9485eab603d49ae106",
+   "turn": 15,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "۱+۹+۷=۱۷",
+   "chat": "۱۷=۷+۹+۱",
+   "line": "۱۷=۷+۹+۱",
+   "ltr": "۱۷=۷+۹+۱"
+  },
+  {
+   "hash": "c666293eb9da41f9d5a2ae60a95b36ff",
+   "turn": 5,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۳۰۰ × ۰.۷ = ۲۱۰",
+   "chat": "۲۱۰ = ۰.۷ × ۳۰۰",
+   "line": "۲۱۰ = ۰.۷ × ۳۰۰",
+   "ltr": "۲۱۰ = ۰.۷ × ۳۰۰"
+  },
+  {
+   "hash": "0dc8b0039eec422cd6db62192b0e5bce",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۹۰ - ۱۵ = ۷۵",
+   "chat": "۷۵ = ۱۵ - ۹۰",
+   "line": "۷۵ = ۱۵ - ۹۰",
+   "ltr": "۷۵ = ۱۵ - ۹۰"
+  },
+  {
+   "hash": "0dc8b0039eec422cd6db62192b0e5bce",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۹۰ - ۱۵ = ۷۵",
+   "chat": "۷۵ = ۱۵ - ۹۰",
+   "line": "۷۵ = ۱۵ - ۹۰",
+   "ltr": "۷۵ = ۱۵ - ۹۰"
+  },
+  {
+   "hash": "f23e6745c1c14fb9ce81798694a34cfd",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "30 - 10 = 20",
+   "chat": "20 = 10 - 30",
+   "line": "20 = 10 - 30",
+   "ltr": "20 = 10 - 30"
+  },
+  {
+   "hash": "f23e6745c1c14fb9ce81798694a34cfd",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "15 - 5 = 10",
+   "chat": "10 = 5 - 15",
+   "line": "10 = 5 - 15",
+   "ltr": "10 = 5 - 15"
+  },
+  {
+   "hash": "f23e6745c1c14fb9ce81798694a34cfd",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "20 × 0.6 = 12",
+   "chat": "12 = 0.6 × 20",
+   "line": "12 = 0.6 × 20",
+   "ltr": "12 = 0.6 × 20"
+  },
+  {
+   "hash": "f23e6745c1c14fb9ce81798694a34cfd",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "10 × 0.4 = 4",
+   "chat": "4 = 0.4 × 10",
+   "line": "4 = 0.4 × 10",
+   "ltr": "4 = 0.4 × 10"
+  },
+  {
+   "hash": "f23e6745c1c14fb9ce81798694a34cfd",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "12 + 4 = 16",
+   "chat": "16 = 4 + 12",
+   "line": "16 = 4 + 12",
+   "ltr": "16 = 4 + 12"
+  },
+  {
+   "hash": "86788205699cd7a53ad7ffc6090645f8",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "۹۰ − ۹ = ۸۱",
+   "chat": "۸۱ = ۹ − ۹۰",
+   "line": "۸۱ = ۹ − ۹۰",
+   "ltr": "۸۱ = ۹ − ۹۰"
+  },
+  {
+   "hash": "42a13ee5ddd16fc1b3ff71d898c29cd6",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "120,000,000 - 42,920,000 = 77,080,000",
+   "chat": "77,080,000 = 42,920,000 - 120,000,000",
+   "line": "77,080,000 = 42,920,000 - 120,000,000",
+   "ltr": "77,080,000 = 42,920,000 - 120,000,000"
+  },
+  {
+   "hash": "42a13ee5ddd16fc1b3ff71d898c29cd6",
+   "turn": 1,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "180,000,000 - 42,920,000 = 137,080,000",
+   "chat": "137,080,000 = 42,920,000 - 180,000,000",
+   "line": "137,080,000 = 42,920,000 - 180,000,000",
+   "ltr": "137,080,000 = 42,920,000 - 180,000,000"
+  },
+  {
+   "hash": "5c4f240434652b4c07d0338f58fa0622",
+   "turn": 11,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "8 × 4 = 32",
+   "chat": "32 = 4 × 8",
+   "line": "32 = 4 × 8",
+   "ltr": "32 = 4 × 8"
+  },
+  {
+   "hash": "7a8b4788ce665ce207d6ebd43d07de70",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "۱۸۶ × ۱۰۰ = ۱۸۶۰۰",
+   "chat": "۱۸۶۰۰ = ۱۰۰ × ۱۸۶",
+   "line": "۱۸۶۰۰ = ۱۰۰ × ۱۸۶",
+   "ltr": "۱۸۶۰۰ = ۱۰۰ × ۱۸۶"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "14 × 1.5 = 21",
+   "chat": "21 = 1.5 × 14",
+   "line": "21 = 1.5 × 14",
+   "ltr": "14 × 1.5 = 21"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "0.4 × 0.2 = 0.08",
+   "chat": "0.08 = 0.2 × 0.4",
+   "line": "0.08 = 0.2 × 0.4",
+   "ltr": "0.4 × 0.2 = 0.08"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 3,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "3 × 4 = 12",
+   "chat": "12 = 4 × 3",
+   "line": "12 = 4 × 3",
+   "ltr": "3 × 4 = 12"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "50 × 3,000,000 = 150,000,000",
+   "chat": "150,000,000 = 3,000,000 × 50",
+   "line": "150,000,000 = 3,000,000 × 50",
+   "ltr": "50 × 3,000,000 = 150,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "6,500 × 34,000 = 221,000,000",
+   "chat": "221,000,000 = 34,000 × 6,500",
+   "line": "221,000,000 = 34,000 × 6,500",
+   "ltr": "6,500 × 34,000 = 221,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "35 × 4,000,000 = 140,000,000",
+   "chat": "140,000,000 = 4,000,000 × 35",
+   "line": "140,000,000 = 4,000,000 × 35",
+   "ltr": "35 × 4,000,000 = 140,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "250 × 300,000 = 75,000,000",
+   "chat": "75,000,000 = 300,000 × 250",
+   "line": "75,000,000 = 300,000 × 250",
+   "ltr": "250 × 300,000 = 75,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "25 × 400,000 = 10,000,000",
+   "chat": "10,000,000 = 400,000 × 25",
+   "line": "10,000,000 = 400,000 × 25",
+   "ltr": "25 × 400,000 = 10,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "2 × 2,000,000 = 4,000,000",
+   "chat": "4,000,000 = 2,000,000 × 2",
+   "line": "4,000,000 = 2,000,000 × 2",
+   "ltr": "2 × 2,000,000 = 4,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "130 × 600,000 = 78,000,000",
+   "chat": "78,000,000 = 600,000 × 130",
+   "line": "78,000,000 = 600,000 × 130",
+   "ltr": "130 × 600,000 = 78,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "130 × 6,000,000 = 780,000,000",
+   "chat": "780,000,000 = 6,000,000 × 130",
+   "line": "780,000,000 = 6,000,000 × 130",
+   "ltr": "130 × 6,000,000 = 780,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "130 × 2,500,000 = 325,000,000",
+   "chat": "325,000,000 = 2,500,000 × 130",
+   "line": "325,000,000 = 2,500,000 × 130",
+   "ltr": "130 × 2,500,000 = 325,000,000"
+  },
+  {
+   "hash": "e70af5adf9c9129a6dcbc24dcb4459e2",
+   "turn": 7,
+   "model": "gpt-4o-2024-11-20",
+   "language": "Persian",
+   "sent": "130 × 2,000,000 = 260,000,000",
+   "chat": "260,000,000 = 2,000,000 × 130",
+   "line": "260,000,000 = 2,000,000 × 130",
+   "ltr": "130 × 2,000,000 = 260,000,000"
+  },
+  {
+   "hash": "9dd5cef1ba3c09d173ab0e1bdcf3cf95",
+   "turn": 5,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "500 + 1000 + 3000 + 500 = 5000",
+   "chat": "5000 = 500 + 3000 + 1000 + 500",
+   "line": "5000 = 500 + 3000 + 1000 + 500",
+   "ltr": "5000 = 500 + 3000 + 1000 + 500"
+  },
+  {
+   "hash": "00c15b64e572e616290cf278b4753053",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "(70 + 75 + 80 + 85 + 90) / 5 = 80",
+   "chat": "80 = 5 / (90 + 85 + 80 + 75 + 70)",
+   "line": "80 = 5 / (90 + 85 + 80 + 75 + 70)",
+   "ltr": "80 = 5 / (90 + 85 + 80 + 75 + 70)"
+  },
+  {
+   "hash": "46654d7b050a31ddf689b765c2567ef5",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "3 × 4 × 2 = 24",
+   "chat": "24 = 2 × 4 × 3",
+   "line": "24 = 2 × 4 × 3",
+   "ltr": "24 = 2 × 4 × 3"
+  },
+  {
+   "hash": "46654d7b050a31ddf689b765c2567ef5",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "0.4 × 0.2 × 0.2 = 0.016",
+   "chat": "0.016 = 0.2 × 0.2 × 0.4",
+   "line": "0.016 = 0.2 × 0.2 × 0.4",
+   "ltr": "0.016 = 0.2 × 0.2 × 0.4"
+  },
+  {
+   "hash": "46654d7b050a31ddf689b765c2567ef5",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "24 / 0.016 = 1500",
+   "chat": "1500 = 0.016 / 24",
+   "line": "1500 = 0.016 / 24",
+   "ltr": "1500 = 0.016 / 24"
+  },
+  {
+   "hash": "4927a7ddb9b63024b753c39b71285da4",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "1 + 10 + 300 = 311",
+   "chat": "311 = 300 + 10 + 1",
+   "line": "311 = 300 + 10 + 1",
+   "ltr": "311 = 300 + 10 + 1"
+  },
+  {
+   "hash": "4927a7ddb9b63024b753c39b71285da4",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "400 + 10 + 50 + 1 = 461",
+   "chat": "461 = 1 + 50 + 10 + 400",
+   "line": "461 = 1 + 50 + 10 + 400",
+   "ltr": "461 = 1 + 50 + 10 + 400"
+  },
+  {
+   "hash": "4927a7ddb9b63024b753c39b71285da4",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "311 + 461 = 772",
+   "chat": "772 = 461 + 311",
+   "line": "772 = 461 + 311",
+   "ltr": "772 = 461 + 311"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "170 × 1 × 0.7 = 119",
+   "chat": "119 = 0.7 × 1 × 170",
+   "line": "119 = 0.7 × 1 × 170",
+   "ltr": "119 = 0.7 × 1 × 170"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "35,700,000 + 23,800,000 = 59,500,000",
+   "chat": "59,500,000 = 23,800,000 + 35,700,000",
+   "line": "59,500,000 = 23,800,000 + 35,700,000",
+   "ltr": "35,700,000 + 23,800,000 = 59,500,000"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "170 × 1 × 0.15 = 25.5",
+   "chat": "25.5 = 0.15 × 1 × 170",
+   "line": "25.5 = 0.15 × 1 × 170",
+   "ltr": "25.5 = 0.15 × 1 × 170"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "25.5 × 350 = 8925",
+   "chat": "8925 = 350 × 25.5",
+   "line": "8925 = 350 × 25.5",
+   "ltr": "8925 = 350 × 25.5"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "170 × 0.15 = 25.5",
+   "chat": "25.5 = 0.15 × 170",
+   "line": "25.5 = 0.15 × 170",
+   "ltr": "25.5 = 0.15 × 170"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "1710 × 20 = 34,200",
+   "chat": "34,200 = 20 × 1710",
+   "line": "34,200 = 20 × 1710",
+   "ltr": "1710 × 20 = 34,200"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "685 × 170000 = 116,450,000",
+   "chat": "116,450,000 = 170000 × 685",
+   "line": "116,450,000 = 170000 × 685",
+   "ltr": "116,450,000 = 170000 × 685"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "116,450,000 + 30,830,000 = 147,280,000",
+   "chat": "147,280,000 = 30,830,000 + 116,450,000",
+   "line": "147,280,000 = 30,830,000 + 116,450,000",
+   "ltr": "116,450,000 + 30,830,000 = 147,280,000"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "30 × 1 × 0.15 = 4.5",
+   "chat": "4.5 = 0.15 × 1 × 30",
+   "line": "4.5 = 0.15 × 1 × 30",
+   "ltr": "4.5 = 0.15 × 1 × 30"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "4.5 × 350 = 1575",
+   "chat": "1575 = 350 × 4.5",
+   "line": "1575 = 350 × 4.5",
+   "ltr": "1575 = 350 × 4.5"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "31.5 × 170000 = 5,355,000",
+   "chat": "5,355,000 = 170000 × 31.5",
+   "line": "5,355,000 = 170000 × 31.5",
+   "ltr": "5,355,000 = 170000 × 31.5"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "4.5 × 5 = 22.5",
+   "chat": "22.5 = 5 × 4.5",
+   "line": "22.5 = 5 × 4.5",
+   "ltr": "4.5 × 5 = 22.5"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "22.5 × 30000 = 675,000",
+   "chat": "675,000 = 30000 × 22.5",
+   "line": "675,000 = 30000 × 22.5",
+   "ltr": "675,000 = 30000 × 22.5"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "5,355,000 + 675,000 + 1,200,000 + 800,000 = 8,030,000",
+   "chat": "8,030,000 = 800,000 + 1,200,000 + 675,000 + 5,355,000",
+   "line": "8,030,000 = 800,000 + 1,200,000 + 675,000 + 5,355,000",
+   "ltr": "5,355,000 + 675,000 + 1,200,000 + 800,000 = 8,030,000"
+  },
+  {
+   "hash": "97c9b61ede15b9cf4e68e92dd7e47251",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "300 × 600 = 180,000",
+   "chat": "180,000 = 600 × 300",
+   "line": "180,000 = 600 × 300",
+   "ltr": "180,000 = 600 × 300"
+  },
+  {
+   "hash": "d1286f9907d36d87e9b790bd0e7b2da6",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "۱۰,۰۰۰,۰۰۰ * 0.20 = ۲,۰۰۰,۰۰۰",
+   "chat": "۲,۰۰۰,۰۰۰ = 0.20 * ۱۰,۰۰۰,۰۰۰",
+   "line": "۲,۰۰۰,۰۰۰ = 0.20 * ۱۰,۰۰۰,۰۰۰",
+   "ltr": "۲,۰۰۰,۰۰۰ = 0.20 * ۱۰,۰۰۰,۰۰۰"
+  },
+  {
+   "hash": "d1286f9907d36d87e9b790bd0e7b2da6",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "۱۰,۰۰۰,۰۰۰ + ۲,۰۰۰,۰۰۰ = ۱۲,۰۰۰,۰۰۰",
+   "chat": "۱۲,۰۰۰,۰۰۰ = ۲,۰۰۰,۰۰۰ + ۱۰,۰۰۰,۰۰۰",
+   "line": "۱۲,۰۰۰,۰۰۰ = ۲,۰۰۰,۰۰۰ + ۱۰,۰۰۰,۰۰۰",
+   "ltr": "۱۰,۰۰۰,۰۰۰ + ۲,۰۰۰,۰۰۰ = ۱۲,۰۰۰,۰۰۰"
+  },
+  {
+   "hash": "77c3dbc7e11834917fadba31bea6f388",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "2+1+1 = 4",
+   "chat": "4 = 2+1+1",
+   "line": "2+1+1 = 4",
+   "ltr": "2+1+1 = 4"
+  },
+  {
+   "hash": "77c3dbc7e11834917fadba31bea6f388",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "5+2 = 7",
+   "chat": "7 = 5+2",
+   "line": "5+2 = 7",
+   "ltr": "5+2 = 7"
+  },
+  {
+   "hash": "77c3dbc7e11834917fadba31bea6f388",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "2+0+5 = 7",
+   "chat": "7 = 2+0+5",
+   "line": "2+0+5 = 7",
+   "ltr": "2+0+5 = 7"
+  },
+  {
+   "hash": "77c3dbc7e11834917fadba31bea6f388",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "1+2+4+7 = 14",
+   "chat": "14 = 1+2+4+7",
+   "line": "1+2+4+7 = 14",
+   "ltr": "1+2+4+7 = 14"
+  },
+  {
+   "hash": "77c3dbc7e11834917fadba31bea6f388",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "2+2 = 4",
+   "chat": "4 = 2+2",
+   "line": "2+2 = 4",
+   "ltr": "2+2 = 4"
+  },
+  {
+   "hash": "77c3dbc7e11834917fadba31bea6f388",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "4+2+2 = 8",
+   "chat": "8 = 4+2+2",
+   "line": "4+2+2 = 8",
+   "ltr": "4+2+2 = 8"
+  },
+  {
+   "hash": "7826b22d526d543d706f661dd10c38a5",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "2 * 50,000 = 100,000",
+   "chat": "100,000 = 50,000 * 2",
+   "line": "100,000 = 50,000 * 2",
+   "ltr": "100,000 = 50,000 * 2"
+  },
+  {
+   "hash": "7826b22d526d543d706f661dd10c38a5",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "100,000 * 0.95 = 95,000",
+   "chat": "95,000 = 0.95 * 100,000",
+   "line": "95,000 = 0.95 * 100,000",
+   "ltr": "95,000 = 0.95 * 100,000"
+  },
+  {
+   "hash": "7826b22d526d543d706f661dd10c38a5",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "3 * 50,000 = 150,000",
+   "chat": "150,000 = 50,000 * 3",
+   "line": "150,000 = 50,000 * 3",
+   "ltr": "150,000 = 50,000 * 3"
+  },
+  {
+   "hash": "7826b22d526d543d706f661dd10c38a5",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "150,000 * 0.90 = 135,000",
+   "chat": "135,000 = 0.90 * 150,000",
+   "line": "135,000 = 0.90 * 150,000",
+   "ltr": "135,000 = 0.90 * 150,000"
+  },
+  {
+   "hash": "7826b22d526d543d706f661dd10c38a5",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "6 * 50,000 = 300,000",
+   "chat": "300,000 = 50,000 * 6",
+   "line": "300,000 = 50,000 * 6",
+   "ltr": "300,000 = 50,000 * 6"
+  },
+  {
+   "hash": "7826b22d526d543d706f661dd10c38a5",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "300,000 * 0.85 = 255,000",
+   "chat": "255,000 = 0.85 * 300,000",
+   "line": "255,000 = 0.85 * 300,000",
+   "ltr": "255,000 = 0.85 * 300,000"
+  },
+  {
+   "hash": "7826b22d526d543d706f661dd10c38a5",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "12 * 50,000 = 600,000",
+   "chat": "600,000 = 50,000 * 12",
+   "line": "600,000 = 50,000 * 12",
+   "ltr": "600,000 = 50,000 * 12"
+  },
+  {
+   "hash": "7826b22d526d543d706f661dd10c38a5",
+   "turn": 7,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "600,000 * 0.80 = 480,000",
+   "chat": "480,000 = 0.80 * 600,000",
+   "line": "480,000 = 0.80 * 600,000",
+   "ltr": "480,000 = 0.80 * 600,000"
+  },
+  {
+   "hash": "15731b6a03f0d00dc9851dc2140ed798",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "۱,۵۰۰,۰۰۰ + ۱,۰۰۰,۰۰۰ + ۱,۰۰۰,۰۰۰ = ۳,۵۰۰,۰۰۰",
+   "chat": "۳,۵۰۰,۰۰۰ = ۱,۰۰۰,۰۰۰ + ۱,۰۰۰,۰۰۰ + ۱,۵۰۰,۰۰۰",
+   "line": "۳,۵۰۰,۰۰۰ = ۱,۰۰۰,۰۰۰ + ۱,۰۰۰,۰۰۰ + ۱,۵۰۰,۰۰۰",
+   "ltr": "۳,۵۰۰,۰۰۰ = ۱,۰۰۰,۰۰۰ + ۱,۰۰۰,۰۰۰ + ۱,۵۰۰,۰۰۰"
+  },
+  {
+   "hash": "15731b6a03f0d00dc9851dc2140ed798",
+   "turn": 3,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "۱۶,۰۰۰,۰۰۰ + ۲,۶۶۶,۶۶۵ + ۳,۵۰۰,۰۰۰ = ۲۲,۱۶۶,۶۶۵",
+   "chat": "۲۲,۱۶۶,۶۶۵ = ۳,۵۰۰,۰۰۰ + ۲,۶۶۶,۶۶۵ + ۱۶,۰۰۰,۰۰۰",
+   "line": "۲۲,۱۶۶,۶۶۵ = ۳,۵۰۰,۰۰۰ + ۲,۶۶۶,۶۶۵ + ۱۶,۰۰۰,۰۰۰",
+   "ltr": "۲۲,۱۶۶,۶۶۵ = ۳,۵۰۰,۰۰۰ + ۲,۶۶۶,۶۶۵ + ۱۶,۰۰۰,۰۰۰"
+  },
+  {
+   "hash": "0efb2997109566d7b48732192d4f2fbe",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "3:6 = 1:2",
+   "chat": "1:2 = 3:6",
+   "line": "1:2 = 3:6",
+   "ltr": "1:2 = 3:6"
+  },
+  {
+   "hash": "88f783e3fc60392035faff8c43e9907b",
+   "turn": 1,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Hebrew",
+   "sent": "83828 ÷ 25 = 3353.12",
+   "chat": "3353.12 = 25 ÷ 83828",
+   "line": "3353.12 = 25 ÷ 83828",
+   "ltr": "83828 ÷ 25 = 3353.12"
+  },
+  {
+   "hash": "2b27a9725158e292226bf3bc0c449d93",
+   "turn": 11,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "۲۰۰۰ + ۳۰۰۰ = ۵۰۰۰",
+   "chat": "۵۰۰۰ = ۳۰۰۰ + ۲۰۰۰",
+   "line": "۵۰۰۰ = ۳۰۰۰ + ۲۰۰۰",
+   "ltr": "۵۰۰۰ = ۳۰۰۰ + ۲۰۰۰"
+  },
+  {
+   "hash": "2b27a9725158e292226bf3bc0c449d93",
+   "turn": 11,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "(۲۰۰۰ / ۵۰۰۰) * ۱۰۰۰ = ۴۰۰",
+   "chat": "(۲۰۰۰ / ۵۰۰۰) * ۱۰۰۰ = ۴۰۰",
+   "line": "(۲۰۰۰ / ۵۰۰۰) * ۱۰۰۰ = ۴۰۰",
+   "ltr": "(۲۰۰۰ / ۵۰۰۰) * ۱۰۰۰ = ۴۰۰"
+  },
+  {
+   "hash": "2b27a9725158e292226bf3bc0c449d93",
+   "turn": 11,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "(۳۰۰۰ / ۵۰۰۰) * ۱۰۰۰ = ۶۰۰",
+   "chat": "(۳۰۰۰ / ۵۰۰۰) * ۱۰۰۰ = ۶۰۰",
+   "line": "(۳۰۰۰ / ۵۰۰۰) * ۱۰۰۰ = ۶۰۰",
+   "ltr": "(۳۰۰۰ / ۵۰۰۰) * ۱۰۰۰ = ۶۰۰"
+  },
+  {
+   "hash": "2a29366516311d1c09c2acdf38f4ca33",
+   "turn": 13,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "90 + 1 + 30 + 8 = 129",
+   "chat": "129 = 8 + 30 + 1 + 90",
+   "line": "129 = 8 + 30 + 1 + 90",
+   "ltr": "129 = 8 + 30 + 1 + 90"
+  },
+  {
+   "hash": "2a29366516311d1c09c2acdf38f4ca33",
+   "turn": 13,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "8 + 60 + 50 + 10 = 128",
+   "chat": "128 = 10 + 50 + 60 + 8",
+   "line": "128 = 10 + 50 + 60 + 8",
+   "ltr": "128 = 10 + 50 + 60 + 8"
+  },
+  {
+   "hash": "2a29366516311d1c09c2acdf38f4ca33",
+   "turn": 15,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "90 + 1 + 30 + 8 = 129",
+   "chat": "129 = 8 + 30 + 1 + 90",
+   "line": "129 = 8 + 30 + 1 + 90",
+   "ltr": "129 = 8 + 30 + 1 + 90"
+  },
+  {
+   "hash": "2a29366516311d1c09c2acdf38f4ca33",
+   "turn": 15,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "8 + 60 + 50 + 10 = 128",
+   "chat": "128 = 10 + 50 + 60 + 8",
+   "line": "128 = 10 + 50 + 60 + 8",
+   "ltr": "128 = 10 + 50 + 60 + 8"
+  },
+  {
+   "hash": "2a29366516311d1c09c2acdf38f4ca33",
+   "turn": 15,
+   "model": "gpt-4o-mini-2024-07-18",
+   "language": "Persian",
+   "sent": "129 + 128 = 257",
+   "chat": "257 = 128 + 129",
+   "line": "257 = 128 + 129",
+   "ltr": "257 = 128 + 129"
+  },
+  {
+   "hash": "859a41b2050ac170d7ae7df58a8f5059",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "7 + 5 + 200 + 1 = 213",
+   "chat": "213 = 1 + 200 + 5 + 7",
+   "line": "7 + 5 + 200 + 1 = 213",
+   "ltr": "7 + 5 + 200 + 1 = 213"
+  },
+  {
+   "hash": "859a41b2050ac170d7ae7df58a8f5059",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "50 + 100 + 4 + 10 = 164",
+   "chat": "164 = 10 + 4 + 100 + 50",
+   "line": "50 + 100 + 4 + 10 = 164",
+   "ltr": "50 + 100 + 4 + 10 = 164"
+  },
+  {
+   "hash": "859a41b2050ac170d7ae7df58a8f5059",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "213 + 164 = 377",
+   "chat": "377 = 164 + 213",
+   "line": "213 + 164 = 377",
+   "ltr": "213 + 164 = 377"
+  },
+  {
+   "hash": "859a41b2050ac170d7ae7df58a8f5059",
+   "turn": 3,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "90 + 1 + 30 + 8 = 129",
+   "chat": "129 = 8 + 30 + 1 + 90",
+   "line": "129 = 8 + 30 + 1 + 90",
+   "ltr": "129 = 8 + 30 + 1 + 90"
+  },
+  {
+   "hash": "859a41b2050ac170d7ae7df58a8f5059",
+   "turn": 5,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "8 + 60 + 50 + 10 = 128",
+   "chat": "128 = 10 + 50 + 60 + 8",
+   "line": "8 + 60 + 50 + 10 = 128",
+   "ltr": "8 + 60 + 50 + 10 = 128"
+  },
+  {
+   "hash": "859a41b2050ac170d7ae7df58a8f5059",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "3.5 × 0.3 = 1.05",
+   "chat": "1.05 = 0.3 × 3.5",
+   "line": "1.05 = 0.3 × 3.5",
+   "ltr": "1.05 = 0.3 × 3.5"
+  },
+  {
+   "hash": "2cb0e327ee7e7c59c8131ff42b594a31",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "4 × 3 = 12",
+   "chat": "4 × 3 = 12",
+   "line": "4 × 3 = 12",
+   "ltr": "4 × 3 = 12"
+  },
+  {
+   "hash": "2126c40fd619b1f0d07b13d5d91fba21",
+   "turn": 3,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "8.0 - 7.2 = 0.8",
+   "chat": "0.8 = 7.2 - 8.0",
+   "line": "0.8 = 7.2 - 8.0",
+   "ltr": "0.8 = 7.2 - 8.0"
+  },
+  {
+   "hash": "2126c40fd619b1f0d07b13d5d91fba21",
+   "turn": 3,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.8 / 0.8 = 1",
+   "chat": "1 = 0.8 / 0.8",
+   "line": "1 = 0.8 / 0.8",
+   "ltr": "1 = 0.8 / 0.8"
+  },
+  {
+   "hash": "f54357e17f9a4f1e76b6fd5fc543f9ce",
+   "turn": 17,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "۸ ÷ ۴ = ۲",
+   "chat": "۲ = ۴ ÷ ۸",
+   "line": "۸ ÷ ۴ = ۲",
+   "ltr": "۸ ÷ ۴ = ۲"
+  },
+  {
+   "hash": "411d8a97ff883d1cc764792cea30cdff",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "۸ + ۵۹۲ = ۶۰۰",
+   "chat": "۶۰۰ = ۵۹۲ + ۸",
+   "line": "۶۰۰ = ۵۹۲ + ۸",
+   "ltr": "۶۰۰ = ۵۹۲ + ۸"
+  },
+  {
+   "hash": "1623afbe8d0a9efb868d908c6625adf1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "90 + 1000 = 1090",
+   "chat": "1090 = 1000 + 90",
+   "line": "90 + 1000 = 1090",
+   "ltr": "90 + 1000 = 1090"
+  },
+  {
+   "hash": "1623afbe8d0a9efb868d908c6625adf1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1090 + 30 = 1120",
+   "chat": "1120 = 30 + 1090",
+   "line": "1090 + 30 = 1120",
+   "ltr": "1090 + 30 = 1120"
+  },
+  {
+   "hash": "1623afbe8d0a9efb868d908c6625adf1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1120 + 8 = 1128",
+   "chat": "1128 = 8 + 1120",
+   "line": "1120 + 8 = 1128",
+   "ltr": "1120 + 8 = 1128"
+  },
+  {
+   "hash": "1623afbe8d0a9efb868d908c6625adf1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1128 + 8 = 1136",
+   "chat": "1136 = 8 + 1128",
+   "line": "1128 + 8 = 1136",
+   "ltr": "1128 + 8 = 1136"
+  },
+  {
+   "hash": "1623afbe8d0a9efb868d908c6625adf1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1136 + 60 = 1196",
+   "chat": "1196 = 60 + 1136",
+   "line": "1136 + 60 = 1196",
+   "ltr": "1136 + 60 = 1196"
+  },
+  {
+   "hash": "1623afbe8d0a9efb868d908c6625adf1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1196 + 50 = 1246",
+   "chat": "1246 = 50 + 1196",
+   "line": "1196 + 50 = 1246",
+   "ltr": "1196 + 50 = 1246"
+  },
+  {
+   "hash": "1623afbe8d0a9efb868d908c6625adf1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1246 + 10 = 1256",
+   "chat": "1256 = 10 + 1246",
+   "line": "1246 + 10 = 1256",
+   "ltr": "1246 + 10 = 1256"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(180,000,000 + 6,000,000) × 0.8349 = 186,000,000 × 0.8349",
+   "chat": "0.8349 × 186,000,000 = 0.8349 × (6,000,000 + 180,000,000)",
+   "line": "(180,000,000 + 6,000,000) × 0.8349 = 186,000,000 × 0.8349",
+   "ltr": "(180,000,000 + 6,000,000) × 0.8349 = 186,000,000 × 0.8349"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "6,000,000 - 81,637 = 5,918,363",
+   "chat": "5,918,363 = 81,637 - 6,000,000",
+   "line": "6,000,000 - 81,637 = 5,918,363",
+   "ltr": "6,000,000 - 81,637 = 5,918,363"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,758,000 - 5,918,363 = -3,160,363",
+   "chat": "3,160,363- = 5,918,363 - 2,758,000",
+   "line": "3,160,363- = 5,918,363 - 2,758,000",
+   "ltr": "2,758,000 - 5,918,363 = -3,160,363"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "۱۸۰,۰۰۰,۰۰۰ + ۲,۷۵۸,۰۰۰ = ۱۸۲,۷۵۸,۰۰۰",
+   "chat": "۱۸۲,۷۵۸,۰۰۰ = ۲,۷۵۸,۰۰۰ + ۱۸۰,۰۰۰,۰۰۰",
+   "line": "۱۸۲,۷۵۸,۰۰۰ = ۲,۷۵۸,۰۰۰ + ۱۸۰,۰۰۰,۰۰۰",
+   "ltr": "۱۸۲,۷۵۸,۰۰۰ = ۲,۷۵۸,۰۰۰ + ۱۸۰,۰۰۰,۰۰۰"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,758,000 - 591,223 = 2,166,777",
+   "chat": "2,166,777 = 591,223 - 2,758,000",
+   "line": "2,758,000 - 591,223 = 2,166,777",
+   "ltr": "2,758,000 - 591,223 = 2,166,777"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,166,777 - 606,467 = 1,560,310",
+   "chat": "1,560,310 = 606,467 - 2,166,777",
+   "line": "2,166,777 - 606,467 = 1,560,310",
+   "ltr": "2,166,777 - 606,467 = 1,560,310"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,560,310 - 632,865 = 927,445",
+   "chat": "927,445 = 632,865 - 1,560,310",
+   "line": "1,560,310 - 632,865 = 927,445",
+   "ltr": "1,560,310 - 632,865 = 927,445"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "927,445 - 647,012 = 280,433",
+   "chat": "280,433 = 647,012 - 927,445",
+   "line": "927,445 - 647,012 = 280,433",
+   "ltr": "927,445 - 647,012 = 280,433"
+  },
+  {
+   "hash": "5ce4203a04f3fccd3081b446b7df580e",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "280,433 - 660,325 = -379,892",
+   "chat": "379,892- = 660,325 - 280,433",
+   "line": "280,433 - 660,325 = -379,892",
+   "ltr": "280,433 - 660,325 = -379,892"
+  },
+  {
+   "hash": "80aad5ac7a4d307d4fb31b93ee1609dc",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,758,000 - 591,223 = 2,166,777",
+   "chat": "2,166,777 = 591,223 - 2,758,000",
+   "line": "2,758,000 - 591,223 = 2,166,777",
+   "ltr": "2,758,000 - 591,223 = 2,166,777"
+  },
+  {
+   "hash": "80aad5ac7a4d307d4fb31b93ee1609dc",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,166,777 - 606,467 = 1,560,310",
+   "chat": "1,560,310 = 606,467 - 2,166,777",
+   "line": "2,166,777 - 606,467 = 1,560,310",
+   "ltr": "2,166,777 - 606,467 = 1,560,310"
+  },
+  {
+   "hash": "39f6099e6c3b27900c15f6a1dc3805dc",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "۲ × ۱.۶ = ۳.۲",
+   "chat": "۳.۲ = ۱.۶ × ۲",
+   "line": "۳.۲ = ۱.۶ × ۲",
+   "ltr": "۳.۲ = ۱.۶ × ۲"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 5,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.37 × 1.05 = 0.3885",
+   "chat": "0.3885 = 1.05 × 0.37",
+   "line": "0.3885 = 1.05 × 0.37",
+   "ltr": "0.3885 = 1.05 × 0.37"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 5,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.40 × 0.95 = 0.38",
+   "chat": "0.38 = 0.95 × 0.40",
+   "line": "0.38 = 0.95 × 0.40",
+   "ltr": "0.38 = 0.95 × 0.40"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 5,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.38 - 0.3885 = -0.0085",
+   "chat": "0.0085- = 0.3885 - 0.38",
+   "line": "0.0085- = 0.3885 - 0.38",
+   "ltr": "0.0085- = 0.3885 - 0.38"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.37 * 10,000 = 3,700",
+   "chat": "3,700 = 10,000 * 0.37",
+   "line": "3,700 = 10,000 * 0.37",
+   "ltr": "3,700 = 10,000 * 0.37"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "3,700 * 1.05 = 3,885",
+   "chat": "3,885 = 1.05 * 3,700",
+   "line": "3,885 = 1.05 * 3,700",
+   "ltr": "3,885 = 1.05 * 3,700"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.40 * 10,000 = 4,000",
+   "chat": "4,000 = 10,000 * 0.40",
+   "line": "4,000 = 10,000 * 0.40",
+   "ltr": "4,000 = 10,000 * 0.40"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "4,000 * 0.95 = 3,800",
+   "chat": "3,800 = 0.95 * 4,000",
+   "line": "3,800 = 0.95 * 4,000",
+   "ltr": "3,800 = 0.95 * 4,000"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "3,800 - 3,885 = -85",
+   "chat": "85- = 3,885 - 3,800",
+   "line": "85- = 3,885 - 3,800",
+   "ltr": "85- = 3,885 - 3,800"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.22 × 10,000 = 2,200",
+   "chat": "2,200 = 10,000 × 0.22",
+   "line": "2,200 = 10,000 × 0.22",
+   "ltr": "2,200 = 10,000 × 0.22"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,200 + 66.54 = 2,266.54",
+   "chat": "2,266.54 = 66.54 + 2,200",
+   "line": "2,266.54 = 66.54 + 2,200",
+   "ltr": "2,266.54 = 66.54 + 2,200"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.25 × 10,000 = 2,500",
+   "chat": "2,500 = 10,000 × 0.25",
+   "line": "2,500 = 10,000 × 0.25",
+   "ltr": "2,500 = 10,000 × 0.25"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,500 × 5% = 125",
+   "chat": "125 = %5 × 2,500",
+   "line": "125 = %5 × 2,500",
+   "ltr": "125 = %5 × 2,500"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,500 - 125 = 2,375",
+   "chat": "2,375 = 125 - 2,500",
+   "line": "2,375 = 125 - 2,500",
+   "ltr": "2,375 = 125 - 2,500"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2,375 - 2,266.54 = 108.46",
+   "chat": "108.46 = 2,266.54 - 2,375",
+   "line": "108.46 = 2,266.54 - 2,375",
+   "ltr": "2,375 - 2,266.54 = 108.46"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1.75 × 10,000 = 17,500",
+   "chat": "17,500 = 10,000 × 1.75",
+   "line": "17,500 = 10,000 × 1.75",
+   "ltr": "17,500 = 10,000 × 1.75"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "17,500 + 530.25 = 18,030.25",
+   "chat": "18,030.25 = 530.25 + 17,500",
+   "line": "18,030.25 = 530.25 + 17,500",
+   "ltr": "18,030.25 = 530.25 + 17,500"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "3.5 × 10,000 = 35,000",
+   "chat": "35,000 = 10,000 × 3.5",
+   "line": "35,000 = 10,000 × 3.5",
+   "ltr": "35,000 = 10,000 × 3.5"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "35,000 × 0.05 = 1,750",
+   "chat": "1,750 = 0.05 × 35,000",
+   "line": "1,750 = 0.05 × 35,000",
+   "ltr": "1,750 = 0.05 × 35,000"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "35,000 - 1,750 = 33,250",
+   "chat": "33,250 = 1,750 - 35,000",
+   "line": "33,250 = 1,750 - 35,000",
+   "ltr": "33,250 = 1,750 - 35,000"
+  },
+  {
+   "hash": "a303c7b07dc16963f7cc84f22d69820c",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "33,250 - 18,030.25 = 15,219.75",
+   "chat": "15,219.75 = 18,030.25 - 33,250",
+   "line": "15,219.75 = 18,030.25 - 33,250",
+   "ltr": "33,250 - 18,030.25 = 15,219.75"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 3,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.25 * 1.031 = 0.25775",
+   "chat": "0.25 * 1.031 = 0.25775",
+   "line": "0.25 * 1.031 = 0.25775",
+   "ltr": "0.25 * 1.031 = 0.25775"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 3,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.77 * 1.05 = 0.8085",
+   "chat": "0.77 * 1.05 = 0.8085",
+   "line": "0.77 * 1.05 = 0.8085",
+   "ltr": "0.77 * 1.05 = 0.8085"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 3,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.58 * 1.05 = 0.609",
+   "chat": "0.609 = 1.05 * 0.58",
+   "line": "0.609 = 1.05 * 0.58",
+   "ltr": "0.609 = 1.05 * 0.58"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 3,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.99 * 1.05 = 1.0395",
+   "chat": "1.0395 = 1.05 * 0.99",
+   "line": "1.0395 = 1.05 * 0.99",
+   "ltr": "1.0395 = 1.05 * 0.99"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 5,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.77 × 1.05 = 0.8085",
+   "chat": "0.8085 = 1.05 × 0.77",
+   "line": "0.77 × 1.05 = 0.8085",
+   "ltr": "0.77 × 1.05 = 0.8085"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 5,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.58 × 1.05 = 0.6090",
+   "chat": "0.6090 = 1.05 × 0.58",
+   "line": "0.58 × 1.05 = 0.6090",
+   "ltr": "0.58 × 1.05 = 0.6090"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 5,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.6090 - 0.2990) × 300,000 = 93,000",
+   "chat": "93,000 = 300,000 × (0.2990 - 0.6090)",
+   "line": "(0.6090 - 0.2990) × 300,000 = 93,000",
+   "ltr": "(0.6090 - 0.2990) × 300,000 = 93,000"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 5,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.99 × 1.05 = 1.0395",
+   "chat": "1.0395 = 1.05 × 0.99",
+   "line": "0.99 × 1.05 = 1.0395",
+   "ltr": "0.99 × 1.05 = 1.0395"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.40 × 1.05 = 0.4200",
+   "chat": "0.4200 = 1.05 × 0.40",
+   "line": "0.40 × 1.05 = 0.4200",
+   "ltr": "0.40 × 1.05 = 0.4200"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.4200 - 0.2165) × 350,000 = 71,225",
+   "chat": "71,225 = 350,000 × (0.2165 - 0.4200)",
+   "line": "(0.4200 - 0.2165) × 350,000 = 71,225",
+   "ltr": "(0.4200 - 0.2165) × 350,000 = 71,225"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.42 × 1.05 = 0.4410",
+   "chat": "0.4410 = 1.05 × 0.42",
+   "line": "0.42 × 1.05 = 0.4410",
+   "ltr": "0.42 × 1.05 = 0.4410"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.40 × 1.031 = 0.4124",
+   "chat": "0.4124 = 1.031 × 0.40",
+   "line": "0.40 × 1.031 = 0.4124",
+   "ltr": "0.40 × 1.031 = 0.4124"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.52 × 1.05 = 0.5460",
+   "chat": "0.5460 = 1.05 × 0.52",
+   "line": "0.52 × 1.05 = 0.5460",
+   "ltr": "0.52 × 1.05 = 0.5460"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.23 × 1.05 = 0.2415",
+   "chat": "0.2415 = 1.05 × 0.23",
+   "line": "0.23 × 1.05 = 0.2415",
+   "ltr": "0.23 × 1.05 = 0.2415"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.27 × 1.05 = 0.2835",
+   "chat": "0.2835 = 1.05 × 0.27",
+   "line": "0.27 × 1.05 = 0.2835",
+   "ltr": "0.27 × 1.05 = 0.2835"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.96 × 1.05 = 1.0080",
+   "chat": "1.0080 = 1.05 × 0.96",
+   "line": "0.96 × 1.05 = 1.0080",
+   "ltr": "0.96 × 1.05 = 1.0080"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.58 × 1.05 = 0.6090",
+   "chat": "0.6090 = 1.05 × 0.58",
+   "line": "0.58 × 1.05 = 0.6090",
+   "ltr": "0.58 × 1.05 = 0.6090"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.50 × 1.031 = 0.5155",
+   "chat": "0.5155 = 1.031 × 0.50",
+   "line": "0.50 × 1.031 = 0.5155",
+   "ltr": "0.50 × 1.031 = 0.5155"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.60 × 1.05 = 0.6300",
+   "chat": "0.6300 = 1.05 × 0.60",
+   "line": "0.60 × 1.05 = 0.6300",
+   "ltr": "0.60 × 1.05 = 0.6300"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.89 × 1.05 = 0.9345",
+   "chat": "0.9345 = 1.05 × 0.89",
+   "line": "0.89 × 1.05 = 0.9345",
+   "ltr": "0.89 × 1.05 = 0.9345"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 13,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(11.30 - 7.73) × 10,000 = 35,700",
+   "chat": "35,700 = 10,000 × (7.73 - 11.30)",
+   "line": "(11.30 - 7.73) × 10,000 = 35,700",
+   "ltr": "(11.30 - 7.73) × 10,000 = 35,700"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 13,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "14.80 × 1.05 = 15.54",
+   "chat": "15.54 = 1.05 × 14.80",
+   "line": "14.80 × 1.05 = 15.54",
+   "ltr": "14.80 × 1.05 = 15.54"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 13,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(15.54 - 13.15) × 15,000 = 35,850",
+   "chat": "35,850 = 15,000 × (13.15 - 15.54)",
+   "line": "(15.54 - 13.15) × 15,000 = 35,850",
+   "ltr": "(15.54 - 13.15) × 15,000 = 35,850"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 15,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(5.31 - 2.58) × 6,000 = 16,380",
+   "chat": "16,380 = 6,000 × (2.58 - 5.31)",
+   "line": "(5.31 - 2.58) × 6,000 = 16,380",
+   "ltr": "(5.31 - 2.58) × 6,000 = 16,380"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 15,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(5.45 - 5.35) × 6,000 = 600",
+   "chat": "600 = 6,000 × (5.35 - 5.45)",
+   "line": "(5.45 - 5.35) × 6,000 = 600",
+   "ltr": "(5.45 - 5.35) × 6,000 = 600"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 17,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.41 - 0.36) × 470,000 = 23,500",
+   "chat": "23,500 = 470,000 × (0.36 - 0.41)",
+   "line": "(0.41 - 0.36) × 470,000 = 23,500",
+   "ltr": "(0.41 - 0.36) × 470,000 = 23,500"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 17,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.46 - 0.40) × 175,000 = 10,500",
+   "chat": "10,500 = 175,000 × (0.40 - 0.46)",
+   "line": "(0.46 - 0.40) × 175,000 = 10,500",
+   "ltr": "(0.46 - 0.40) × 175,000 = 10,500"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 17,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.55 - 0.45) × 340,000 = 34,000",
+   "chat": "34,000 = 340,000 × (0.45 - 0.55)",
+   "line": "(0.55 - 0.45) × 340,000 = 34,000",
+   "ltr": "(0.55 - 0.45) × 340,000 = 34,000"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 19,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(5.65 - 5.28) × 50,000 = 18,500",
+   "chat": "18,500 = 50,000 × (5.28 - 5.65)",
+   "line": "(5.65 - 5.28) × 50,000 = 18,500",
+   "ltr": "(5.65 - 5.28) × 50,000 = 18,500"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 19,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(5.69 - 5.59) × 90,000 = 9,000",
+   "chat": "9,000 = 90,000 × (5.59 - 5.69)",
+   "line": "(5.69 - 5.59) × 90,000 = 9,000",
+   "ltr": "(5.69 - 5.59) × 90,000 = 9,000"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 25,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.57 - 0.48) × 470,000 = 42,300",
+   "chat": "42,300 = 470,000 × (0.48 - 0.57)",
+   "line": "(0.57 - 0.48) × 470,000 = 42,300",
+   "ltr": "(0.57 - 0.48) × 470,000 = 42,300"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 27,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.58 × 1.05 = 0.609",
+   "chat": "0.609 = 1.05 × 0.58",
+   "line": "0.58 × 1.05 = 0.609",
+   "ltr": "0.58 × 1.05 = 0.609"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 27,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.40 × 1.05 = 0.420",
+   "chat": "0.420 = 1.05 × 0.40",
+   "line": "0.40 × 1.05 = 0.420",
+   "ltr": "0.40 × 1.05 = 0.420"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 27,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.420 - 0.217) × 350,000 = 71,050",
+   "chat": "71,050 = 350,000 × (0.217 - 0.420)",
+   "line": "(0.420 - 0.217) × 350,000 = 71,050",
+   "ltr": "(0.420 - 0.217) × 350,000 = 71,050"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 27,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.57 - 0.48) × 470,000 = 42,300",
+   "chat": "42,300 = 470,000 × (0.48 - 0.57)",
+   "line": "(0.57 - 0.48) × 470,000 = 42,300",
+   "ltr": "(0.57 - 0.48) × 470,000 = 42,300"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 27,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(11.30 - 7.73) × 10,000 = 35,700",
+   "chat": "35,700 = 10,000 × (7.73 - 11.30)",
+   "line": "(11.30 - 7.73) × 10,000 = 35,700",
+   "ltr": "(11.30 - 7.73) × 10,000 = 35,700"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 27,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.23 × 1.05 = 0.2415",
+   "chat": "0.2415 = 1.05 × 0.23",
+   "line": "0.23 × 1.05 = 0.2415",
+   "ltr": "0.23 × 1.05 = 0.2415"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 27,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.41 - 0.36) × 470,000 = 23,500",
+   "chat": "23,500 = 470,000 × (0.36 - 0.41)",
+   "line": "(0.41 - 0.36) × 470,000 = 23,500",
+   "ltr": "(0.41 - 0.36) × 470,000 = 23,500"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 27,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(5.31 - 2.58) × 6,000 = 16,380",
+   "chat": "16,380 = 6,000 × (2.58 - 5.31)",
+   "line": "(5.31 - 2.58) × 6,000 = 16,380",
+   "ltr": "(5.31 - 2.58) × 6,000 = 16,380"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 29,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.96 - 0.70) × 160,000 = 41,600",
+   "chat": "41,600 = 160,000 × (0.70 - 0.96)",
+   "line": "(0.96 - 0.70) × 160,000 = 41,600",
+   "ltr": "(0.96 - 0.70) × 160,000 = 41,600"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 29,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(1.03 - 0.84) × 120,000 = 22,800",
+   "chat": "22,800 = 120,000 × (0.84 - 1.03)",
+   "line": "(1.03 - 0.84) × 120,000 = 22,800",
+   "ltr": "(1.03 - 0.84) × 120,000 = 22,800"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 29,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(1.23 - 1.13) × 210,000 = 21,000",
+   "chat": "21,000 = 210,000 × (1.13 - 1.23)",
+   "line": "(1.23 - 1.13) × 210,000 = 21,000",
+   "ltr": "(1.23 - 1.13) × 210,000 = 21,000"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 31,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.34 × 1.05 = 0.357",
+   "chat": "0.357 = 1.05 × 0.34",
+   "line": "0.34 × 1.05 = 0.357",
+   "ltr": "0.34 × 1.05 = 0.357"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 31,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.34 × 1.05 = 0.357",
+   "chat": "0.357 = 1.05 × 0.34",
+   "line": "0.34 × 1.05 = 0.357",
+   "ltr": "0.34 × 1.05 = 0.357"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 31,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.48 × 1.05 = 0.504",
+   "chat": "0.504 = 1.05 × 0.48",
+   "line": "0.48 × 1.05 = 0.504",
+   "ltr": "0.48 × 1.05 = 0.504"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 31,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.504 - 0.495) × 50,000 = 450",
+   "chat": "450 = 50,000 × (0.495 - 0.504)",
+   "line": "(0.504 - 0.495) × 50,000 = 450",
+   "ltr": "(0.504 - 0.495) × 50,000 = 450"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 33,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "450.00 × 1.031 = 463.95",
+   "chat": "463.95 = 1.031 × 450.00",
+   "line": "450.00 × 1.031 = 463.95",
+   "ltr": "450.00 × 1.031 = 463.95"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 33,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(579.01 - 553.63) × 1500 = 38,070",
+   "chat": "38,070 = 1500 × (553.63 - 579.01)",
+   "line": "(579.01 - 553.63) × 1500 = 38,070",
+   "ltr": "(579.01 - 553.63) × 1500 = 38,070"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 35,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.40 × 1.05 = 0.42",
+   "chat": "0.42 = 1.05 × 0.40",
+   "line": "0.40 × 1.05 = 0.42",
+   "ltr": "0.40 × 1.05 = 0.42"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 35,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.40 × 1.05 = 0.42",
+   "chat": "0.42 = 1.05 × 0.40",
+   "line": "0.40 × 1.05 = 0.42",
+   "ltr": "0.40 × 1.05 = 0.42"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 35,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.42 - 0.402) × 70,000 = 1,260",
+   "chat": "1,260 = 70,000 × (0.402 - 0.42)",
+   "line": "(0.42 - 0.402) × 70,000 = 1,260",
+   "ltr": "(0.42 - 0.402) × 70,000 = 1,260"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 35,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.40 × 1.05 = 0.42",
+   "chat": "0.42 = 1.05 × 0.40",
+   "line": "0.42 = 1.05 × 0.40",
+   "ltr": "0.40 × 1.05 = 0.42"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 37,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "0.90 × 1.05 = 0.945",
+   "chat": "0.945 = 1.05 × 0.90",
+   "line": "0.90 × 1.05 = 0.945",
+   "ltr": "0.90 × 1.05 = 0.945"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 37,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.945 - 0.928) × 90,000 = 1,530",
+   "chat": "1,530 = 90,000 × (0.928 - 0.945)",
+   "line": "(0.945 - 0.928) × 90,000 = 1,530",
+   "ltr": "(0.945 - 0.928) × 90,000 = 1,530"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.809 - 0.258) × 10,000 = 5,510",
+   "chat": "5,510 = 10,000 × (0.258 - 0.809)",
+   "line": "(0.809 - 0.258) × 10,000 = 5,510",
+   "ltr": "(0.809 - 0.258) × 10,000 = 5,510"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.609 - 0.443) × 10,000 = 1,660",
+   "chat": "1,660 = 10,000 × (0.443 - 0.609)",
+   "line": "(0.609 - 0.443) × 10,000 = 1,660",
+   "ltr": "(0.609 - 0.443) × 10,000 = 1,660"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(5.65 - 4.49) × 10,000 = 11,600",
+   "chat": "11,600 = 10,000 × (4.49 - 5.65)",
+   "line": "(5.65 - 4.49) × 10,000 = 11,600",
+   "ltr": "(5.65 - 4.49) × 10,000 = 11,600"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.420 - 0.217) × 10,000 = 2,030",
+   "chat": "2,030 = 10,000 × (0.217 - 0.420)",
+   "line": "(0.420 - 0.217) × 10,000 = 2,030",
+   "ltr": "(0.420 - 0.217) × 10,000 = 2,030"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.746 - 0.206) × 10,000 = 5,400",
+   "chat": "5,400 = 10,000 × (0.206 - 0.746)",
+   "line": "(0.746 - 0.206) × 10,000 = 5,400",
+   "ltr": "(0.746 - 0.206) × 10,000 = 5,400"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.57 - 0.48) × 10,000 = 900",
+   "chat": "900 = 10,000 × (0.48 - 0.57)",
+   "line": "(0.57 - 0.48) × 10,000 = 900",
+   "ltr": "(0.57 - 0.48) × 10,000 = 900"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.96 - 0.70) × 10,000 = 2,600",
+   "chat": "2,600 = 10,000 × (0.70 - 0.96)",
+   "line": "(0.96 - 0.70) × 10,000 = 2,600",
+   "ltr": "(0.96 - 0.70) × 10,000 = 2,600"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(11.30 - 7.73) × 10,000 = 35,700",
+   "chat": "35,700 = 10,000 × (7.73 - 11.30)",
+   "line": "(11.30 - 7.73) × 10,000 = 35,700",
+   "ltr": "(11.30 - 7.73) × 10,000 = 35,700"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.2415 - 0.093) × 10,000 = 1,485",
+   "chat": "1,485 = 10,000 × (0.093 - 0.2415)",
+   "line": "(0.2415 - 0.093) × 10,000 = 1,485",
+   "ltr": "(0.2415 - 0.093) × 10,000 = 1,485"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.41 - 0.36) × 10,000 = 500",
+   "chat": "500 = 10,000 × (0.36 - 0.41)",
+   "line": "(0.41 - 0.36) × 10,000 = 500",
+   "ltr": "(0.41 - 0.36) × 10,000 = 500"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(5.31 - 2.58) × 10,000 = 27,300",
+   "chat": "27,300 = 10,000 × (2.58 - 5.31)",
+   "line": "(5.31 - 2.58) × 10,000 = 27,300",
+   "ltr": "(5.31 - 2.58) × 10,000 = 27,300"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.357 - 0.237) × 10,000 = 1,200",
+   "chat": "1,200 = 10,000 × (0.237 - 0.357)",
+   "line": "(0.357 - 0.237) × 10,000 = 1,200",
+   "ltr": "(0.357 - 0.237) × 10,000 = 1,200"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(579.01 - 463.95) × 10,000 = 1,150,600",
+   "chat": "1,150,600 = 10,000 × (463.95 - 579.01)",
+   "line": "(579.01 - 463.95) × 10,000 = 1,150,600",
+   "ltr": "(579.01 - 463.95) × 10,000 = 1,150,600"
+  },
+  {
+   "hash": "04712f6258bfda7319fbbf5acefc2362",
+   "turn": 39,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "(0.42 - 0.268) × 10,000 = 1,520",
+   "chat": "1,520 = 10,000 × (0.268 - 0.42)",
+   "line": "(0.42 - 0.268) × 10,000 = 1,520",
+   "ltr": "(0.42 - 0.268) × 10,000 = 1,520"
+  },
+  {
+   "hash": "f4fb7542cabb377e6e883afb501c6271",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,000,000 ÷ 10,000 = 100",
+   "chat": "100 = 10,000 ÷ 1,000,000",
+   "line": "100 = 10,000 ÷ 1,000,000",
+   "ltr": "100 = 10,000 ÷ 1,000,000"
+  },
+  {
+   "hash": "f4fb7542cabb377e6e883afb501c6271",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "15 × 100 = 1500",
+   "chat": "1500 = 100 × 15",
+   "line": "1500 = 100 × 15",
+   "ltr": "1500 = 100 × 15"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,050,000 × 8% = 84,000",
+   "chat": "84,000 = 8% × 1,050,000",
+   "line": "1,050,000 × 8% = 84,000",
+   "ltr": "1,050,000 × 8% = 84,000"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,000,000 × 10% = 100,000",
+   "chat": "100,000 = 10% × 1,000,000",
+   "line": "1,000,000 × 10% = 100,000",
+   "ltr": "1,000,000 × 10% = 100,000"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "84,000 - 100,000 = -16,000",
+   "chat": "16,000- = 100,000 - 84,000",
+   "line": "16,000- = 100,000 - 84,000",
+   "ltr": "84,000 - 100,000 = -16,000"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,050,000 - 16,000 = 1,034,000",
+   "chat": "1,034,000 = 16,000 - 1,050,000",
+   "line": "1,050,000 - 16,000 = 1,034,000",
+   "ltr": "1,050,000 - 16,000 = 1,034,000"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,034,000 × 8% = 82,720",
+   "chat": "82,720 = 8% × 1,034,000",
+   "line": "1,034,000 × 8% = 82,720",
+   "ltr": "1,034,000 × 8% = 82,720"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "82,720 - 100,000 = -17,280",
+   "chat": "17,280- = 100,000 - 82,720",
+   "line": "82,720 - 100,000 = -17,280",
+   "ltr": "82,720 - 100,000 = -17,280"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,034,000 - 17,280 = 1,016,720",
+   "chat": "1,016,720 = 17,280 - 1,034,000",
+   "line": "1,034,000 - 17,280 = 1,016,720",
+   "ltr": "1,034,000 - 17,280 = 1,016,720"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "81,338 - 100,000 = -18,662",
+   "chat": "18,662- = 100,000 - 81,338",
+   "line": "81,338 - 100,000 = -18,662",
+   "ltr": "81,338 - 100,000 = -18,662"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,016,720 - 18,662 = 998,058",
+   "chat": "998,058 = 18,662 - 1,016,720",
+   "line": "1,016,720 - 18,662 = 998,058",
+   "ltr": "1,016,720 - 18,662 = 998,058"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "79,845 - 100,000 = -20,155",
+   "chat": "20,155- = 100,000 - 79,845",
+   "line": "79,845 - 100,000 = -20,155",
+   "ltr": "79,845 - 100,000 = -20,155"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "998,058 - 20,155 = 977,903",
+   "chat": "977,903 = 20,155 - 998,058",
+   "line": "998,058 - 20,155 = 977,903",
+   "ltr": "998,058 - 20,155 = 977,903"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "78,232 - 100,000 = -21,768",
+   "chat": "21,768- = 100,000 - 78,232",
+   "line": "78,232 - 100,000 = -21,768",
+   "ltr": "78,232 - 100,000 = -21,768"
+  },
+  {
+   "hash": "87178518d3ddfb5127e33f2051944e14",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "977,903 - 21,768 = 956,135",
+   "chat": "956,135 = 21,768 - 977,903",
+   "line": "956,135 = 21,768 - 977,903",
+   "ltr": "977,903 - 21,768 = 956,135"
+  },
+  {
+   "hash": "5d331ae72312124408955966621350f1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "۱۰,۰۰۰ × ۱۲٪ = ۱,۲۰۰",
+   "chat": "۱,۲۰۰ = ۱۲٪ × ۱۰,۰۰۰",
+   "line": "۱,۲۰۰ = ۱۲٪ × ۱۰,۰۰۰",
+   "ltr": "۱۰,۰۰۰ × ۱۲٪ = ۱,۲۰۰"
+  },
+  {
+   "hash": "5d331ae72312124408955966621350f1",
+   "turn": 1,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "۵۰۰ × ۱,۲۰۰ = ۶۰۰,۰۰۰",
+   "chat": "۶۰۰,۰۰۰ = ۱,۲۰۰ × ۵۰۰",
+   "line": "۶۰۰,۰۰۰ = ۱,۲۰۰ × ۵۰۰",
+   "ltr": "۵۰۰ × ۱,۲۰۰ = ۶۰۰,۰۰۰"
+  },
+  {
+   "hash": "2b5b10cf50b90108031392d9894c930b",
+   "turn": 3,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Hebrew",
+   "sent": "5 × 4 × 3 × 2 × 1 = 120",
+   "chat": "120 = 1 × 2 × 3 × 4 × 5",
+   "line": "5 × 4 × 3 × 2 × 1 = 120",
+   "ltr": "5 × 4 × 3 × 2 × 1 = 120"
+  },
+  {
+   "hash": "2b5b10cf50b90108031392d9894c930b",
+   "turn": 9,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Hebrew",
+   "sent": "12 + 2 + 0 = 14",
+   "chat": "14 = 0 + 2 + 12",
+   "line": "14 = 0 + 2 + 12",
+   "ltr": "14 = 0 + 2 + 12"
+  },
+  {
+   "hash": "2b5b10cf50b90108031392d9894c930b",
+   "turn": 13,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Hebrew",
+   "sent": "8 + 1 + 0 = 9",
+   "chat": "9 = 0 + 1 + 8",
+   "line": "8 + 1 + 0 = 9",
+   "ltr": "8 + 1 + 0 = 9"
+  },
+  {
+   "hash": "a47c43449bd9730797e06e1976d01a3b",
+   "turn": 15,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "۸۰۰ / ۵۰۰۰ = ۰.۱۶",
+   "chat": "۰.۱۶ = ۵۰۰۰ / ۸۰۰",
+   "line": "۰.۱۶ = ۵۰۰۰ / ۸۰۰",
+   "ltr": "۰.۱۶ = ۵۰۰۰ / ۸۰۰"
+  },
+  {
+   "hash": "5cba54d88f157969af144e5dc1e0008b",
+   "turn": 17,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "2.5 × 0.04 = 0.1",
+   "chat": "0.1 = 0.04 × 2.5",
+   "line": "0.1 = 0.04 × 2.5",
+   "ltr": "0.1 = 0.04 × 2.5"
+  },
+  {
+   "hash": "99d16f9f0bc94736ef965fb9e2580989",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "132,666.67 + 900,000 = 1,032,666.67",
+   "chat": "1,032,666.67 = 900,000 + 132,666.67",
+   "line": "132,666.67 + 900,000 = 1,032,666.67",
+   "ltr": "132,666.67 + 900,000 = 1,032,666.67"
+  },
+  {
+   "hash": "99d16f9f0bc94736ef965fb9e2580989",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "663,333.33 + 900,000 = 1,563,333.33",
+   "chat": "1,563,333.33 = 900,000 + 663,333.33",
+   "line": "663,333.33 + 900,000 = 1,563,333.33",
+   "ltr": "663,333.33 + 900,000 = 1,563,333.33"
+  },
+  {
+   "hash": "99d16f9f0bc94736ef965fb9e2580989",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "796,000 + 950,000 = 1,746,000",
+   "chat": "1,746,000 = 950,000 + 796,000",
+   "line": "796,000 + 950,000 = 1,746,000",
+   "ltr": "796,000 + 950,000 = 1,746,000"
+  },
+  {
+   "hash": "99d16f9f0bc94736ef965fb9e2580989",
+   "turn": 11,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Persian",
+   "sent": "1,194,000 + 950,000 = 2,144,000",
+   "chat": "2,144,000 = 950,000 + 1,194,000",
+   "line": "1,194,000 + 950,000 = 2,144,000",
+   "ltr": "1,194,000 + 950,000 = 2,144,000"
+  },
+  {
+   "hash": "ad06e74e61ed1e92de72889ca9f9f911",
+   "turn": 7,
+   "model": "gpt-4.1-mini-2025-04-14",
+   "language": "Hebrew",
+   "sent": "385 * 60 = 23,100",
+   "chat": "23,100 = 60 * 385",
+   "line": "23,100 = 60 * 385",
+   "ltr": "23,100 = 60 * 385"
+  }
+ ]
+}
