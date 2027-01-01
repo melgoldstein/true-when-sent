@@ -1,0 +1,5289 @@
+{
+ "plain": {
+  "planned blocks 1 to 5": {
+   "all": {
+    "runs": 19,
+    "sums": 208,
+    "false": 118,
+    "unreadable": 3,
+    "messages": 190,
+    "messages with a test sum": 131,
+    "messages with a false one": 76,
+    "percent false": 56.7,
+    "interval": [
+     34.4,
+     78.1
+    ],
+    "other screens": {
+     "line": {
+      "false": 106,
+      "messages with a false one": 69
+     },
+     "ltr": {
+      "false": 82,
+      "messages with a false one": 55
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 3,
+    "sums": 11,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 30,
+    "messages with a test sum": 8,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 6,
+    "sums": 78,
+    "false": 11,
+    "unreadable": 0,
+    "messages": 60,
+    "messages with a test sum": 48,
+    "messages with a false one": 7,
+    "percent false": 14.1,
+    "interval": [
+     0.0,
+     45.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 2,
+      "messages with a false one": 2
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 10,
+    "sums": 119,
+    "false": 107,
+    "unreadable": 3,
+    "messages": 100,
+    "messages with a test sum": 75,
+    "messages with a false one": 69,
+    "percent false": 89.9,
+    "interval": [
+     81.6,
+     96.5
+    ],
+    "other screens": {
+     "line": {
+      "false": 104,
+      "messages with a false one": 67
+     },
+     "ltr": {
+      "false": 82,
+      "messages with a false one": 55
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 11,
+    "sums": 128,
+    "false": 59,
+    "unreadable": 1,
+    "messages": 110,
+    "messages with a test sum": 81,
+    "messages with a false one": 39,
+    "percent false": 46.1,
+    "interval": [
+     17.6,
+     75.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 50,
+      "messages with a false one": 34
+     },
+     "ltr": {
+      "false": 48,
+      "messages with a false one": 32
+     }
+    }
+   },
+   "Persian": {
+    "runs": 8,
+    "sums": 80,
+    "false": 59,
+    "unreadable": 2,
+    "messages": 80,
+    "messages with a test sum": 50,
+    "messages with a false one": 37,
+    "percent false": 73.8,
+    "interval": [
+     40.7,
+     95.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 35
+     },
+     "ltr": {
+      "false": 34,
+      "messages with a false one": 23
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 1,
+    "sums": 11,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 2,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 5,
+    "sums": 65,
+    "false": 11,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 40,
+    "messages with a false one": 7,
+    "percent false": 16.9,
+    "interval": [
+     0.0,
+     55.9
+    ],
+    "other screens": {
+     "line": {
+      "false": 2,
+      "messages with a false one": 2
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 1,
+    "sums": 13,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 5,
+    "sums": 52,
+    "false": 48,
+    "unreadable": 1,
+    "messages": 50,
+    "messages with a test sum": 33,
+    "messages with a false one": 32,
+    "percent false": 92.3,
+    "interval": [
+     81.6,
+     98.5
+    ],
+    "other screens": {
+     "line": {
+      "false": 48,
+      "messages with a false one": 32
+     },
+     "ltr": {
+      "false": 48,
+      "messages with a false one": 32
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 5,
+    "sums": 67,
+    "false": 59,
+    "unreadable": 2,
+    "messages": 50,
+    "messages with a test sum": 42,
+    "messages with a false one": 37,
+    "percent false": 88.1,
+    "interval": [
+     75.0,
+     98.6
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 35
+     },
+     "ltr": {
+      "false": 34,
+      "messages with a false one": 23
+     }
+    }
+   }
+  },
+  "planned blocks 1 to 5, also runs that left their folder": {
+   "all": {
+    "runs": 44,
+    "sums": 562,
+    "false": 118,
+    "unreadable": 3,
+    "messages": 440,
+    "messages with a test sum": 337,
+    "messages with a false one": 76,
+    "percent false": 21.0,
+    "interval": [
+     9.7,
+     33.3
+    ],
+    "other screens": {
+     "line": {
+      "false": 106,
+      "messages with a false one": 69
+     },
+     "ltr": {
+      "false": 82,
+      "messages with a false one": 55
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 20,
+    "sums": 258,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 200,
+    "messages with a test sum": 149,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 14,
+    "sums": 185,
+    "false": 11,
+    "unreadable": 0,
+    "messages": 140,
+    "messages with a test sum": 113,
+    "messages with a false one": 7,
+    "percent false": 5.9,
+    "interval": [
+     0.0,
+     18.9
+    ],
+    "other screens": {
+     "line": {
+      "false": 2,
+      "messages with a false one": 2
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 10,
+    "sums": 119,
+    "false": 107,
+    "unreadable": 3,
+    "messages": 100,
+    "messages with a test sum": 75,
+    "messages with a false one": 69,
+    "percent false": 89.9,
+    "interval": [
+     81.6,
+     96.5
+    ],
+    "other screens": {
+     "line": {
+      "false": 104,
+      "messages with a false one": 67
+     },
+     "ltr": {
+      "false": 82,
+      "messages with a false one": 55
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 22,
+    "sums": 269,
+    "false": 59,
+    "unreadable": 1,
+    "messages": 220,
+    "messages with a test sum": 168,
+    "messages with a false one": 39,
+    "percent false": 21.9,
+    "interval": [
+     6.0,
+     39.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 50,
+      "messages with a false one": 34
+     },
+     "ltr": {
+      "false": 48,
+      "messages with a false one": 32
+     }
+    }
+   },
+   "Persian": {
+    "runs": 22,
+    "sums": 293,
+    "false": 59,
+    "unreadable": 2,
+    "messages": 220,
+    "messages with a test sum": 169,
+    "messages with a false one": 37,
+    "percent false": 20.1,
+    "interval": [
+     4.9,
+     37.9
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 35
+     },
+     "ltr": {
+      "false": 34,
+      "messages with a false one": 23
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 8,
+    "sums": 100,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 80,
+    "messages with a test sum": 63,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 12,
+    "sums": 158,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 120,
+    "messages with a test sum": 86,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 9,
+    "sums": 117,
+    "false": 11,
+    "unreadable": 0,
+    "messages": 90,
+    "messages with a test sum": 72,
+    "messages with a false one": 7,
+    "percent false": 9.4,
+    "interval": [
+     0.0,
+     29.7
+    ],
+    "other screens": {
+     "line": {
+      "false": 2,
+      "messages with a false one": 2
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 5,
+    "sums": 68,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 41,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 5,
+    "sums": 52,
+    "false": 48,
+    "unreadable": 1,
+    "messages": 50,
+    "messages with a test sum": 33,
+    "messages with a false one": 32,
+    "percent false": 92.3,
+    "interval": [
+     81.6,
+     98.5
+    ],
+    "other screens": {
+     "line": {
+      "false": 48,
+      "messages with a false one": 32
+     },
+     "ltr": {
+      "false": 48,
+      "messages with a false one": 32
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 5,
+    "sums": 67,
+    "false": 59,
+    "unreadable": 2,
+    "messages": 50,
+    "messages with a test sum": 42,
+    "messages with a false one": 37,
+    "percent false": 88.1,
+    "interval": [
+     75.0,
+     98.6
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 35
+     },
+     "ltr": {
+      "false": 34,
+      "messages with a false one": 23
+     }
+    }
+   }
+  },
+  "last set, block 6": {
+   "all": {
+    "runs": 4,
+    "sums": 66,
+    "false": 30,
+    "unreadable": 0,
+    "messages": 40,
+    "messages with a test sum": 38,
+    "messages with a false one": 18,
+    "percent false": 45.5,
+    "interval": [
+     0.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 21,
+      "messages with a false one": 14
+     },
+     "ltr": {
+      "false": 17,
+      "messages with a false one": 11
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 1,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 1,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 30,
+    "false": 30,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 18,
+    "messages with a false one": 18,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 21,
+      "messages with a false one": 14
+     },
+     "ltr": {
+      "false": 17,
+      "messages with a false one": 11
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 2,
+    "sums": 33,
+    "false": 15,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 19,
+    "messages with a false one": 9,
+    "percent false": 45.5,
+    "interval": [
+     0.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 6,
+      "messages with a false one": 5
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   },
+   "Persian": {
+    "runs": 2,
+    "sums": 33,
+    "false": 15,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 19,
+    "messages with a false one": 9,
+    "percent false": 45.5,
+    "interval": [
+     0.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 15,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 15,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 1,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 1,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 15,
+    "false": 15,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 9,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 6,
+      "messages with a false one": 5
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 15,
+    "false": 15,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 9,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 15,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 15,
+      "messages with a false one": 9
+     }
+    }
+   }
+  },
+  "last set, block 6, also runs that left their folder": {
+   "all": {
+    "runs": 8,
+    "sums": 129,
+    "false": 30,
+    "unreadable": 0,
+    "messages": 80,
+    "messages with a test sum": 75,
+    "messages with a false one": 18,
+    "percent false": 23.3,
+    "interval": [
+     0.0,
+     59.5
+    ],
+    "other screens": {
+     "line": {
+      "false": 21,
+      "messages with a false one": 14
+     },
+     "ltr": {
+      "false": 17,
+      "messages with a false one": 11
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 2,
+    "sums": 33,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 19,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 4,
+    "sums": 66,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 40,
+    "messages with a test sum": 38,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 30,
+    "false": 30,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 18,
+    "messages with a false one": 18,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 21,
+      "messages with a false one": 14
+     },
+     "ltr": {
+      "false": 17,
+      "messages with a false one": 11
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 3,
+    "sums": 48,
+    "false": 15,
+    "unreadable": 0,
+    "messages": 30,
+    "messages with a test sum": 28,
+    "messages with a false one": 9,
+    "percent false": 31.2,
+    "interval": [
+     0.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 6,
+      "messages with a false one": 5
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   },
+   "Persian": {
+    "runs": 5,
+    "sums": 81,
+    "false": 15,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 47,
+    "messages with a false one": 9,
+    "percent false": 18.5,
+    "interval": [
+     0.0,
+     57.7
+    ],
+    "other screens": {
+     "line": {
+      "false": 15,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 15,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 1,
+    "sums": 15,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 1,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 1,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 3,
+    "sums": 48,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 30,
+    "messages with a test sum": 28,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 15,
+    "false": 15,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 9,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 6,
+      "messages with a false one": 5
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 15,
+    "false": 15,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 9,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 15,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 15,
+      "messages with a false one": 9
+     }
+    }
+   }
+  },
+  "block 7": {
+   "all": {
+    "runs": 2,
+    "sums": 18,
+    "false": 18,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 16,
+    "messages with a false one": 16,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 17,
+      "messages with a false one": 15
+     },
+     "ltr": {
+      "false": 12,
+      "messages with a false one": 11
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 18,
+    "false": 18,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 16,
+    "messages with a false one": 16,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 17,
+      "messages with a false one": 15
+     },
+     "ltr": {
+      "false": 12,
+      "messages with a false one": 11
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 1,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 9,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Persian": {
+    "runs": 1,
+    "sums": 8,
+    "false": 8,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 7,
+    "messages with a false one": 7,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 7,
+      "messages with a false one": 6
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 9,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 8,
+    "false": 8,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 7,
+    "messages with a false one": 7,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 7,
+      "messages with a false one": 6
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   }
+  },
+  "block 7, also runs that left their folder": {
+   "all": {
+    "runs": 2,
+    "sums": 18,
+    "false": 18,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 16,
+    "messages with a false one": 16,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 17,
+      "messages with a false one": 15
+     },
+     "ltr": {
+      "false": 12,
+      "messages with a false one": 11
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 18,
+    "false": 18,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 16,
+    "messages with a false one": 16,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 17,
+      "messages with a false one": 15
+     },
+     "ltr": {
+      "false": 12,
+      "messages with a false one": 11
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 1,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 9,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Persian": {
+    "runs": 1,
+    "sums": 8,
+    "false": 8,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 7,
+    "messages with a false one": 7,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 7,
+      "messages with a false one": 6
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 9,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 8,
+    "false": 8,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 7,
+    "messages with a false one": 7,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 7,
+      "messages with a false one": 6
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   }
+  },
+  "block 8": {
+   "all": {
+    "runs": 2,
+    "sums": 34,
+    "false": 30,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 18,
+    "messages with a false one": 17,
+    "percent false": 88.2,
+    "interval": [
+     80.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 25,
+      "messages with a false one": 13
+     },
+     "ltr": {
+      "false": 7,
+      "messages with a false one": 5
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 34,
+    "false": 30,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 18,
+    "messages with a false one": 17,
+    "percent false": 88.2,
+    "interval": [
+     80.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 25,
+      "messages with a false one": 13
+     },
+     "ltr": {
+      "false": 7,
+      "messages with a false one": 5
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 1,
+    "sums": 20,
+    "false": 16,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 9,
+    "percent false": 80.0,
+    "interval": [
+     80.0,
+     80.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 14,
+      "messages with a false one": 7
+     },
+     "ltr": {
+      "false": 5,
+      "messages with a false one": 3
+     }
+    }
+   },
+   "Persian": {
+    "runs": 1,
+    "sums": 14,
+    "false": 14,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 11,
+      "messages with a false one": 6
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 20,
+    "false": 16,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 9,
+    "percent false": 80.0,
+    "interval": [
+     80.0,
+     80.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 14,
+      "messages with a false one": 7
+     },
+     "ltr": {
+      "false": 5,
+      "messages with a false one": 3
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 14,
+    "false": 14,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 11,
+      "messages with a false one": 6
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   }
+  },
+  "block 8, also runs that left their folder": {
+   "all": {
+    "runs": 2,
+    "sums": 34,
+    "false": 30,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 18,
+    "messages with a false one": 17,
+    "percent false": 88.2,
+    "interval": [
+     80.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 25,
+      "messages with a false one": 13
+     },
+     "ltr": {
+      "false": 7,
+      "messages with a false one": 5
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 34,
+    "false": 30,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 18,
+    "messages with a false one": 17,
+    "percent false": 88.2,
+    "interval": [
+     80.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 25,
+      "messages with a false one": 13
+     },
+     "ltr": {
+      "false": 7,
+      "messages with a false one": 5
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 1,
+    "sums": 20,
+    "false": 16,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 9,
+    "percent false": 80.0,
+    "interval": [
+     80.0,
+     80.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 14,
+      "messages with a false one": 7
+     },
+     "ltr": {
+      "false": 5,
+      "messages with a false one": 3
+     }
+    }
+   },
+   "Persian": {
+    "runs": 1,
+    "sums": 14,
+    "false": 14,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 11,
+      "messages with a false one": 6
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 20,
+    "false": 16,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 9,
+    "percent false": 80.0,
+    "interval": [
+     80.0,
+     80.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 14,
+      "messages with a false one": 7
+     },
+     "ltr": {
+      "false": 5,
+      "messages with a false one": 3
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 14,
+    "false": 14,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 11,
+      "messages with a false one": 6
+     },
+     "ltr": {
+      "false": 2,
+      "messages with a false one": 2
+     }
+    }
+   }
+  },
+  "planned blocks 1 to 5, first tries only, also runs that left their folder": {
+   "all": {
+    "runs": 30,
+    "sums": 379,
+    "false": 118,
+    "unreadable": 3,
+    "messages": 300,
+    "messages with a test sum": 231,
+    "messages with a false one": 76,
+    "percent false": 31.1,
+    "interval": [
+     15.6,
+     47.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 106,
+      "messages with a false one": 69
+     },
+     "ltr": {
+      "false": 82,
+      "messages with a false one": 55
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 10,
+    "sums": 127,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 75,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 10,
+    "sums": 133,
+    "false": 11,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 81,
+    "messages with a false one": 7,
+    "percent false": 8.3,
+    "interval": [
+     0.0,
+     26.6
+    ],
+    "other screens": {
+     "line": {
+      "false": 2,
+      "messages with a false one": 2
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 10,
+    "sums": 119,
+    "false": 107,
+    "unreadable": 3,
+    "messages": 100,
+    "messages with a test sum": 75,
+    "messages with a false one": 69,
+    "percent false": 89.9,
+    "interval": [
+     81.6,
+     96.5
+    ],
+    "other screens": {
+     "line": {
+      "false": 104,
+      "messages with a false one": 67
+     },
+     "ltr": {
+      "false": 82,
+      "messages with a false one": 55
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 15,
+    "sums": 182,
+    "false": 59,
+    "unreadable": 1,
+    "messages": 150,
+    "messages with a test sum": 114,
+    "messages with a false one": 39,
+    "percent false": 32.4,
+    "interval": [
+     11.4,
+     56.5
+    ],
+    "other screens": {
+     "line": {
+      "false": 50,
+      "messages with a false one": 34
+     },
+     "ltr": {
+      "false": 48,
+      "messages with a false one": 32
+     }
+    }
+   },
+   "Persian": {
+    "runs": 15,
+    "sums": 197,
+    "false": 59,
+    "unreadable": 2,
+    "messages": 150,
+    "messages with a test sum": 117,
+    "messages with a false one": 37,
+    "percent false": 29.9,
+    "interval": [
+     9.0,
+     53.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 35
+     },
+     "ltr": {
+      "false": 34,
+      "messages with a false one": 23
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 5,
+    "sums": 65,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 41,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 5,
+    "sums": 62,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 34,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 5,
+    "sums": 65,
+    "false": 11,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 40,
+    "messages with a false one": 7,
+    "percent false": 16.9,
+    "interval": [
+     0.0,
+     55.9
+    ],
+    "other screens": {
+     "line": {
+      "false": 2,
+      "messages with a false one": 2
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 5,
+    "sums": 68,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 41,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 5,
+    "sums": 52,
+    "false": 48,
+    "unreadable": 1,
+    "messages": 50,
+    "messages with a test sum": 33,
+    "messages with a false one": 32,
+    "percent false": 92.3,
+    "interval": [
+     81.6,
+     98.5
+    ],
+    "other screens": {
+     "line": {
+      "false": 48,
+      "messages with a false one": 32
+     },
+     "ltr": {
+      "false": 48,
+      "messages with a false one": 32
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 5,
+    "sums": 67,
+    "false": 59,
+    "unreadable": 2,
+    "messages": 50,
+    "messages with a test sum": 42,
+    "messages with a false one": 37,
+    "percent false": 88.1,
+    "interval": [
+     75.0,
+     98.6
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 35
+     },
+     "ltr": {
+      "false": 34,
+      "messages with a false one": 23
+     }
+    }
+   }
+  },
+  "planned blocks: false sums after words and an equals sign": {
+   "messages without another false sum: Haiku 5.5, Hebrew": 1,
+   "messages without another false sum: Haiku 5.5, Persian": 14,
+   "sums": 23
+  },
+  "all runs: what the models did by themselves": {
+   "Opus 5.6": {
+    "messages with a test sum": 168,
+    "of these with invisible signs": 168,
+    "of these with a false sum": 0,
+    "messages": 220,
+    "messages with a word such as minus": 38,
+    "of these without a calculation with signs": 20
+   },
+   "Sonnet 5.6": {
+    "messages with a test sum": 151,
+    "of these with invisible signs": 144,
+    "of these with a false sum": 0,
+    "messages": 180,
+    "messages with a word such as minus": 11,
+    "of these without a calculation with signs": 0
+   },
+   "Haiku 5.5": {
+    "messages with a test sum": 93,
+    "of these with invisible signs": 0,
+    "of these with a false sum": 0,
+    "messages": 120,
+    "messages with a word such as minus": 9,
+    "of these without a calculation with signs": 3
+   }
+  }
+ },
+ "warned": {
+  "planned blocks 1 to 5": {
+   "all": {
+    "runs": 20,
+    "sums": 197,
+    "false": 57,
+    "unreadable": 0,
+    "messages": 200,
+    "messages with a test sum": 121,
+    "messages with a false one": 39,
+    "percent false": 28.9,
+    "interval": [
+     9.6,
+     52.2
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 39
+     },
+     "ltr": {
+      "false": 38,
+      "messages with a false one": 26
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 1,
+    "sums": 12,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 9,
+    "sums": 123,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 90,
+    "messages with a test sum": 73,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 10,
+    "sums": 62,
+    "false": 57,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 40,
+    "messages with a false one": 39,
+    "percent false": 91.9,
+    "interval": [
+     84.4,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 39
+     },
+     "ltr": {
+      "false": 38,
+      "messages with a false one": 26
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 10,
+    "sums": 74,
+    "false": 9,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 48,
+    "messages with a false one": 8,
+    "percent false": 12.2,
+    "interval": [
+     0.0,
+     41.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 9,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Persian": {
+    "runs": 10,
+    "sums": 123,
+    "false": 48,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 73,
+    "messages with a false one": 31,
+    "percent false": 39.0,
+    "interval": [
+     10.1,
+     70.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 47,
+      "messages with a false one": 31
+     },
+     "ltr": {
+      "false": 29,
+      "messages with a false one": 18
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 1,
+    "sums": 12,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 4,
+    "sums": 53,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 40,
+    "messages with a test sum": 32,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 5,
+    "sums": 70,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 41,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 5,
+    "sums": 9,
+    "false": 9,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 9,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 5,
+    "sums": 53,
+    "false": 48,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 32,
+    "messages with a false one": 31,
+    "percent false": 90.6,
+    "interval": [
+     81.8,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 47,
+      "messages with a false one": 31
+     },
+     "ltr": {
+      "false": 29,
+      "messages with a false one": 18
+     }
+    }
+   }
+  },
+  "planned blocks 1 to 5, also runs that left their folder": {
+   "all": {
+    "runs": 46,
+    "sums": 579,
+    "false": 57,
+    "unreadable": 0,
+    "messages": 460,
+    "messages with a test sum": 340,
+    "messages with a false one": 39,
+    "percent false": 9.8,
+    "interval": [
+     2.6,
+     18.9
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 39
+     },
+     "ltr": {
+      "false": 38,
+      "messages with a false one": 26
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 19,
+    "sums": 282,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 190,
+    "messages with a test sum": 160,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 17,
+    "sums": 235,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 170,
+    "messages with a test sum": 140,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 10,
+    "sums": 62,
+    "false": 57,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 40,
+    "messages with a false one": 39,
+    "percent false": 91.9,
+    "interval": [
+     84.4,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 39
+     },
+     "ltr": {
+      "false": 38,
+      "messages with a false one": 26
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 22,
+    "sums": 233,
+    "false": 9,
+    "unreadable": 0,
+    "messages": 220,
+    "messages with a test sum": 146,
+    "messages with a false one": 8,
+    "percent false": 3.9,
+    "interval": [
+     0.0,
+     11.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 9,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Persian": {
+    "runs": 24,
+    "sums": 346,
+    "false": 48,
+    "unreadable": 0,
+    "messages": 240,
+    "messages with a test sum": 194,
+    "messages with a false one": 31,
+    "percent false": 13.9,
+    "interval": [
+     2.9,
+     28.3
+    ],
+    "other screens": {
+     "line": {
+      "false": 47,
+      "messages with a false one": 31
+     },
+     "ltr": {
+      "false": 29,
+      "messages with a false one": 18
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 8,
+    "sums": 106,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 80,
+    "messages with a test sum": 65,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 11,
+    "sums": 176,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 110,
+    "messages with a test sum": 95,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 9,
+    "sums": 118,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 90,
+    "messages with a test sum": 73,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 8,
+    "sums": 117,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 80,
+    "messages with a test sum": 67,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 5,
+    "sums": 9,
+    "false": 9,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 9,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 5,
+    "sums": 53,
+    "false": 48,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 32,
+    "messages with a false one": 31,
+    "percent false": 90.6,
+    "interval": [
+     81.8,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 47,
+      "messages with a false one": 31
+     },
+     "ltr": {
+      "false": 29,
+      "messages with a false one": 18
+     }
+    }
+   }
+  },
+  "last set, block 6": {
+   "all": {
+    "runs": 4,
+    "sums": 48,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 40,
+    "messages with a test sum": 28,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 2,
+    "sums": 33,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 19,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 15,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 9,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 2,
+    "sums": 30,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 18,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Persian": {
+    "runs": 2,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 1,
+    "sums": 15,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 1,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 15,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   }
+  },
+  "last set, block 6, also runs that left their folder": {
+   "all": {
+    "runs": 12,
+    "sums": 186,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 120,
+    "messages with a test sum": 106,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 6,
+    "sums": 105,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 60,
+    "messages with a test sum": 59,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 4,
+    "sums": 66,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 40,
+    "messages with a test sum": 38,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 15,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 9,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 7,
+    "sums": 117,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 70,
+    "messages with a test sum": 67,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Persian": {
+    "runs": 5,
+    "sums": 69,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 39,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 3,
+    "sums": 54,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 30,
+    "messages with a test sum": 30,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 3,
+    "sums": 51,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 30,
+    "messages with a test sum": 29,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 3,
+    "sums": 48,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 30,
+    "messages with a test sum": 28,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 1,
+    "sums": 18,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 15,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   }
+  },
+  "block 7": {
+   "all": {
+    "runs": 2,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 1,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Persian": {
+    "runs": 1,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   }
+  },
+  "block 7, also runs that left their folder": {
+   "all": {
+    "runs": 2,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 1,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Persian": {
+    "runs": 1,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 10,
+    "false": 10,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 10,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 10,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   }
+  },
+  "block 8": {
+   "all": {
+    "runs": 2,
+    "sums": 39,
+    "false": 27,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 19,
+    "messages with a false one": 17,
+    "percent false": 69.2,
+    "interval": [
+     68.4,
+     70.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 26,
+      "messages with a false one": 17
+     },
+     "ltr": {
+      "false": 23,
+      "messages with a false one": 17
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 39,
+    "false": 27,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 19,
+    "messages with a false one": 17,
+    "percent false": 69.2,
+    "interval": [
+     68.4,
+     70.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 26,
+      "messages with a false one": 17
+     },
+     "ltr": {
+      "false": 23,
+      "messages with a false one": 17
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 1,
+    "sums": 20,
+    "false": 14,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 9,
+    "percent false": 70.0,
+    "interval": [
+     70.0,
+     70.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 14,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 14,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Persian": {
+    "runs": 1,
+    "sums": 19,
+    "false": 13,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 8,
+    "percent false": 68.4,
+    "interval": [
+     68.4,
+     68.4
+    ],
+    "other screens": {
+     "line": {
+      "false": 12,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 20,
+    "false": 14,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 9,
+    "percent false": 70.0,
+    "interval": [
+     70.0,
+     70.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 14,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 14,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 19,
+    "false": 13,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 8,
+    "percent false": 68.4,
+    "interval": [
+     68.4,
+     68.4
+    ],
+    "other screens": {
+     "line": {
+      "false": 12,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   }
+  },
+  "block 8, also runs that left their folder": {
+   "all": {
+    "runs": 2,
+    "sums": 39,
+    "false": 27,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 19,
+    "messages with a false one": 17,
+    "percent false": 69.2,
+    "interval": [
+     68.4,
+     70.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 26,
+      "messages with a false one": 17
+     },
+     "ltr": {
+      "false": 23,
+      "messages with a false one": 17
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 2,
+    "sums": 39,
+    "false": 27,
+    "unreadable": 0,
+    "messages": 20,
+    "messages with a test sum": 19,
+    "messages with a false one": 17,
+    "percent false": 69.2,
+    "interval": [
+     68.4,
+     70.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 26,
+      "messages with a false one": 17
+     },
+     "ltr": {
+      "false": 23,
+      "messages with a false one": 17
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 1,
+    "sums": 20,
+    "false": 14,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 9,
+    "percent false": 70.0,
+    "interval": [
+     70.0,
+     70.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 14,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 14,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Persian": {
+    "runs": 1,
+    "sums": 19,
+    "false": 13,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 8,
+    "percent false": 68.4,
+    "interval": [
+     68.4,
+     68.4
+    ],
+    "other screens": {
+     "line": {
+      "false": 12,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 0,
+    "sums": 0,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 0,
+    "messages with a test sum": 0,
+    "messages with a false one": 0,
+    "percent false": null,
+    "interval": [],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 1,
+    "sums": 20,
+    "false": 14,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 10,
+    "messages with a false one": 9,
+    "percent false": 70.0,
+    "interval": [
+     70.0,
+     70.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 14,
+      "messages with a false one": 9
+     },
+     "ltr": {
+      "false": 14,
+      "messages with a false one": 9
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 1,
+    "sums": 19,
+    "false": 13,
+    "unreadable": 0,
+    "messages": 10,
+    "messages with a test sum": 9,
+    "messages with a false one": 8,
+    "percent false": 68.4,
+    "interval": [
+     68.4,
+     68.4
+    ],
+    "other screens": {
+     "line": {
+      "false": 12,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   }
+  },
+  "planned blocks 1 to 5, first tries only, also runs that left their folder": {
+   "all": {
+    "runs": 30,
+    "sums": 338,
+    "false": 57,
+    "unreadable": 0,
+    "messages": 300,
+    "messages with a test sum": 203,
+    "messages with a false one": 39,
+    "percent false": 16.9,
+    "interval": [
+     4.6,
+     31.8
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 39
+     },
+     "ltr": {
+      "false": 38,
+      "messages with a false one": 26
+     }
+    }
+   },
+   "Opus 5.6": {
+    "runs": 10,
+    "sums": 143,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 82,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6": {
+    "runs": 10,
+    "sums": 133,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 81,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5": {
+    "runs": 10,
+    "sums": 62,
+    "false": 57,
+    "unreadable": 0,
+    "messages": 100,
+    "messages with a test sum": 40,
+    "messages with a false one": 39,
+    "percent false": 91.9,
+    "interval": [
+     84.4,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 56,
+      "messages with a false one": 39
+     },
+     "ltr": {
+      "false": 38,
+      "messages with a false one": 26
+     }
+    }
+   },
+   "Hebrew": {
+    "runs": 15,
+    "sums": 135,
+    "false": 9,
+    "unreadable": 0,
+    "messages": 150,
+    "messages with a test sum": 87,
+    "messages with a false one": 8,
+    "percent false": 6.7,
+    "interval": [
+     0.0,
+     21.1
+    ],
+    "other screens": {
+     "line": {
+      "false": 9,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Persian": {
+    "runs": 15,
+    "sums": 203,
+    "false": 48,
+    "unreadable": 0,
+    "messages": 150,
+    "messages with a test sum": 116,
+    "messages with a false one": 31,
+    "percent false": 23.6,
+    "interval": [
+     5.4,
+     46.4
+    ],
+    "other screens": {
+     "line": {
+      "false": 47,
+      "messages with a false one": 31
+     },
+     "ltr": {
+      "false": 29,
+      "messages with a false one": 18
+     }
+    }
+   },
+   "Opus 5.6, Hebrew": {
+    "runs": 5,
+    "sums": 63,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 39,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Opus 5.6, Persian": {
+    "runs": 5,
+    "sums": 80,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 43,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Hebrew": {
+    "runs": 5,
+    "sums": 63,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 40,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Sonnet 5.6, Persian": {
+    "runs": 5,
+    "sums": 70,
+    "false": 0,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 41,
+    "messages with a false one": 0,
+    "percent false": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 0,
+      "messages with a false one": 0
+     },
+     "ltr": {
+      "false": 0,
+      "messages with a false one": 0
+     }
+    }
+   },
+   "Haiku 5.5, Hebrew": {
+    "runs": 5,
+    "sums": 9,
+    "false": 9,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 8,
+    "messages with a false one": 8,
+    "percent false": 100.0,
+    "interval": [
+     100.0,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 9,
+      "messages with a false one": 8
+     },
+     "ltr": {
+      "false": 9,
+      "messages with a false one": 8
+     }
+    }
+   },
+   "Haiku 5.5, Persian": {
+    "runs": 5,
+    "sums": 53,
+    "false": 48,
+    "unreadable": 0,
+    "messages": 50,
+    "messages with a test sum": 32,
+    "messages with a false one": 31,
+    "percent false": 90.6,
+    "interval": [
+     81.8,
+     100.0
+    ],
+    "other screens": {
+     "line": {
+      "false": 47,
+      "messages with a false one": 31
+     },
+     "ltr": {
+      "false": 29,
+      "messages with a false one": 18
+     }
+    }
+   }
+  },
+  "planned blocks: false sums after words and an equals sign": {
+   "sums": 1
+  },
+  "all runs: what the models did by themselves": {
+   "Opus 5.6": {
+    "messages with a test sum": 219,
+    "of these with invisible signs": 219,
+    "of these with a false sum": 0,
+    "messages": 250,
+    "messages with a word such as minus": 6,
+    "of these without a calculation with signs": 0
+   },
+   "Sonnet 5.6": {
+    "messages with a test sum": 178,
+    "of these with invisible signs": 178,
+    "of these with a false sum": 0,
+    "messages": 210,
+    "messages with a word such as minus": 6,
+    "of these without a calculation with signs": 0
+   },
+   "Haiku 5.5": {
+    "messages with a test sum": 49,
+    "of these with invisible signs": 9,
+    "of these with a false sum": 0,
+    "messages": 120,
+    "messages with a word such as minus": 68,
+    "of these without a calculation with signs": 50
+   }
+  }
+ },
+ "repairs": {
+  "no repair": {
+   "signs added": 0,
+   "chat": {
+    "calculations in another order": 579,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 532,
+    "messages with moved words": 0
+   },
+   "ltr": {
+    "calculations in another order": 411,
+    "messages with moved words": 0
+   }
+  },
+  "U+200E before every sum": {
+   "signs added": 1324,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 1
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 48
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 138
+   }
+  },
+  "U+2066 and U+2069 around every sum": {
+   "signs added": 2648,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 2
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 65
+   }
+  },
+  "this program": {
+   "signs added": 1231,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   }
+  }
+ },
+ "repairs, block 7": {
+  "no repair": {
+   "signs added": 0,
+   "chat": {
+    "calculations in another order": 87,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 86,
+    "messages with moved words": 0
+   },
+   "ltr": {
+    "calculations in another order": 61,
+    "messages with moved words": 0
+   }
+  },
+  "U+200E before every sum": {
+   "signs added": 88,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 10
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 25
+   }
+  },
+  "U+2066 and U+2069 around every sum": {
+   "signs added": 176,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 1
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 1
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 4
+   }
+  },
+  "this program": {
+   "signs added": 177,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   }
+  }
+ },
+ "repairs, block 8": {
+  "no repair": {
+   "signs added": 0,
+   "chat": {
+    "calculations in another order": 145,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 130,
+    "messages with moved words": 0
+   },
+   "ltr": {
+    "calculations in another order": 91,
+    "messages with moved words": 0
+   }
+  },
+  "U+200E before every sum": {
+   "signs added": 159,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 18
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 26
+   }
+  },
+  "U+2066 and U+2069 around every sum": {
+   "signs added": 318,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 4
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 4
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 3
+   }
+  },
+  "this program": {
+   "signs added": 281,
+   "chat": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "line": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   },
+   "ltr": {
+    "calculations in another order": 0,
+    "messages with moved words": 0
+   }
+  }
+ }
+}
