@@ -1,0 +1,27 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.11', '3.12', '3.13', '3.14']
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest
+      - name: The saved messages must still give the published numbers
+        shell: bash
+        run: |
+          python experiment/recalculate.py > /dev/null
+          python real-chats/count.py > /dev/null
+          git diff --exit-code
+      - run: python -m true_when_sent demo --out demo.html
